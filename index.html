@@ -85,8 +85,8 @@ main{flex:1;display:grid;grid-template-columns:184px minmax(0,1fr) 348px;min-hei
 .it.nofit .hl{stroke:#c98700;stroke-width:14;fill:#f6b21b38}
 .arming .table:not(.full) .hl{stroke:#16804a;stroke-width:8;stroke-dasharray:20 14}
 .arming .table.few{opacity:.5}.arming .table.few .hl{stroke:none!important}
-.found circle{stroke:#2a1330!important;stroke-width:14!important}.found text{display:block!important}
-.seat.over circle{stroke:#16804a!important;stroke-width:12!important}
+.found .pad{stroke:#2a1330!important;stroke-width:14!important}.found text{display:block!important}
+.seat.over .pad{stroke:#16804a!important;stroke-width:12!important}
 .guide{stroke:#d81f5e;stroke-width:5;stroke-dasharray:18 12}
 .lasso{fill:#d81f5e1c;stroke:#d81f5e;stroke-width:1.5;vector-effect:non-scaling-stroke}
 #ghost{position:fixed;left:0;top:0;z-index:50;pointer-events:none;display:flex;align-items:center;gap:8px;background:var(--card);color:var(--ink);border-radius:13px;padding:8px 14px;font-weight:700;box-shadow:var(--sh)}
@@ -769,11 +769,14 @@ pre.cred{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--s
 .truss{fill:none;stroke:#57485c;stroke-width:9;stroke-dasharray:24 12;opacity:.45}.post{fill:#57485c}
 .tree1{fill:#6fa452}.tree2{fill:#8cbd69}.tree3{fill:#a9d086}.stone{fill:#fffdf8;stroke:#cdbb9a;stroke-width:6}
 .b .ml{fill:#6b5a3c;font-size:62px;font-weight:600;opacity:.8}.door{fill:#fff;stroke:#3a2140;stroke-width:8}
-.sh{fill:#2a1330;opacity:.13}.cloth{fill:#fff;stroke:#cbbccf;stroke-width:4}.seat circle{fill:#fff;stroke:#b7a6bc;stroke-width:4}
-.seat.s0 circle{fill:#f0447a;stroke:#c81e58}.seat.s1 circle{fill:#3b82e8;stroke:#1f5fbd}.seat.s2 circle{fill:#f6b21b;stroke:#c98700}
-.b .seat text{font-size:19px;fill:#fff}.b .seat.s2 text{fill:#3b2600}.b .seat .nm,.b .seat.s2 .nm{font-size:13.5px;fill:#2a1330;font-weight:650;stroke:#fff;stroke-width:4px;paint-order:stroke}
-.b .no{font-size:52px}.b .ct{font-size:25px;font-weight:600;fill:#7d6a83}.b .lb{font-size:25px}
-.z0 .no{font-size:88px;transform:translateY(14px)}.z0 .cocktail .no{transform:none;font-size:60px}.z0 .ct,.z0 .seat text,.z0 .lb.sm,.z1 .seat .nm{display:none}.z0 .lb{font-size:40px}
+.sh{fill:#2a1330;opacity:.13}.cloth{fill:#fff;stroke:#b9a8bd;stroke-width:3;stroke-linejoin:round}.drape{fill:#2a1330;opacity:.07}.folds{fill:none;stroke:#2a1330;stroke-width:2;opacity:.2;stroke-linecap:round}.top{fill:#fff;opacity:.5}
+.seat .pad{fill:#fffaf0;stroke:#a8823f;stroke-width:4;stroke-linejoin:round}.seat .bk{fill:none;stroke:#7d5c24;stroke-width:12;stroke-linecap:round}.seat .bk2{fill:none;stroke:#dcb668;stroke-width:6;stroke-linecap:round}.seat .csh{fill:#2a1330;opacity:.16}
+.seat.s0 .pad{fill:#f0447a}.seat.s1 .pad{fill:#3b82e8}.seat.s2 .pad{fill:#f6b21b}
+.plate{fill:#fff;stroke:#a79bab;stroke-width:2}.rim{fill:#f3edf4;stroke:#d3c8d6;stroke-width:1.2}.cut{fill:none;stroke:#8d8593;stroke-width:2.2;stroke-linecap:round}.glass{fill:#d9eef5;stroke:#7fa9b8;stroke-width:1.6}
+.leaf{fill:#5f9650}.leaf2{fill:#86b870}.bud{fill:#f59ab6}.bud2{fill:#fff3f6;stroke:#e9a9bd;stroke-width:1}.candle{fill:#fff6d8;stroke:#d9b45a;stroke-width:2}.steel{fill:#e6e9ec;stroke:#8c949b;stroke-width:3}.food1{fill:#e2894a}.food2{fill:#8fb85a}.food3{fill:#c9503f}.blk{fill:#231527;stroke:#57485c;stroke-width:3}.cone{fill:#57485c;stroke:#8a7a90;stroke-width:2}.line{fill:none;stroke:#8d5f33;stroke-width:4}.sofa{fill:#f3c3cf;stroke:#b9667f;stroke-width:4}.sofa2{fill:#fbdde5;stroke:#cf8ba0;stroke-width:2}.vein{fill:none;stroke:#3f7433;stroke-width:2.5;stroke-linecap:round}.pot{fill:#b9774e;stroke:#83502f;stroke-width:4}
+.b .seat text{font-size:19px;fill:#fff}.b .seat.s2 text{fill:#3b2600}.b .nm{font-size:13.5px;fill:#2a1330;font-weight:650;stroke:#fff;stroke-width:4px;paint-order:stroke}
+.b .no{font-size:46px;stroke:#fff;stroke-width:6px;stroke-linejoin:round;paint-order:stroke}.b .ct{font-size:20px;font-weight:650;fill:#6b5872;stroke:#fff;stroke-width:5px;stroke-linejoin:round;paint-order:stroke}.far{display:none}.b .lb{font-size:25px}
+.z0 .far{display:block;font-size:84px;stroke-width:12px}.z0 .cocktail .far{font-size:56px}.z0 .near,.z0 .fine,.z0 .seat text,.z0 .lb.sm,.z0 .nm,.z1 .nm,.z1 .round .wr{display:none}.z1 .lb{font-size:32px}.z1 .round .no{font-size:52px}.z1 .round .ct{font-size:26px}.z0 .lb{font-size:40px}
 .full .ct{fill:#16804a}
 .danceb{fill:#4b2a56}.dancew{fill:#7a4d88}.b .ondark{fill:#fff}.obj{fill:#fff;stroke:#3a2140;stroke-width:6}.wood{fill:#d9a871;stroke:#8d5f33;stroke-width:6}.plank{stroke:#b98450;stroke-width:3}.dark{fill:#3a2140}.disc{fill:#f6b21b}.pink{fill:#f0447a}.pink2{fill:#ffb3c8}.cream{fill:#fff1e2;stroke:#e5b98f;stroke-width:4}
 `;
@@ -821,27 +824,119 @@ pre.cred{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--s
         return g.r ? `<circle r="${f(g.r + pad)}"/>` : `<rect x="${f(-g.w / 2 - pad)}" y="${f(-g.d / 2 - pad)}" width="${f(g.w + 2 * pad)}" height="${f(g.d + 2 * pad)}" rx="${pad ? 24 : 8}"/>`;
     }
 
+    /** Birden çok daireyi tek yolda toplar: binlerce ayrı öğe yerine birkaç tane */
+    const n1 = (v) => Math.round(v * 10) / 10;
+    const dots = (list) => list.map(([x, y, r]) => `M${n1(x - r)} ${n1(y)}a${r} ${r} 0 1 0 ${2 * r} 0a${r} ${r} 0 1 0 ${-2 * r} 0`).join('');
+    const path = (c, d) => (d ? `<path class="${c}" d="${d}"/>` : '');
+
+    /* Üstten görünen sandalye: masa +y yönünde, sırtlık -y yönünde */
+    const PAD = 'M-16 -12Q-16 -15 -12 -15H12Q16 -15 16 -12L20 12Q20 18 14 18H-14Q-20 18 -20 12Z';
+    const BACK = 'M-18 -17Q0 -26 18 -17';
+    const CHAIRS = `<path class="csh" transform="translate(4 6)" d="${PAD}"/><path class="pad" d="${PAD}"/><path class="bk" d="${BACK}"/><path class="bk2" d="${BACK}"/>`;
+    const STOOL = `<path class="csh" d="${dots([[3, 5, 15]])}"/><path class="pad" d="${dots([[0, 0, 15]])}"/>`;
+
+    /** Koltuktan masaya bakan birim yön (dönmemiş masa) */
+    function facing(g, p) {
+        if (g.r) { const l = Math.hypot(p.x, p.z) || 1; return [-p.x / l, -p.z / l]; }
+        return Math.abs(p.z) > g.d / 2 ? [0, -Math.sign(p.z)] : [-Math.sign(p.x), 0];
+    }
+
+    /** Masa örtüsü, kat izleri, servisler ve çiçekler. `c` örtü rengi */
+    function tableTop(it, color) {
+        const g = C.shape(it);
+        const spots = C.seatSpots(it);
+        const tint = color ? ` style="fill:${color}"` : '';
+        let s = '';
+        if (g.r) {
+            const r = g.r * U;
+            const n = Math.round(r / 5) + 6;
+            const at = (a, q) => `${n1(Math.cos(a) * q)} ${n1(Math.sin(a) * q)}`;
+            const step = (Math.PI * 2) / n;
+            let edge = `M${at(0, r)}`;
+            let folds = '';
+            for (let i = 0; i < n; i++) { edge += `Q${at((i + 0.5) * step, r + 4)} ${at((i + 1) * step, r)}`; folds += `M${at(i * step, r - 7)}L${at(i * step, r - 1)}`; }
+            s += `<path class="cloth"${tint} d="${edge}Z"/>${path('folds', folds)}<circle class="top" r="${n1(r - 8)}"/>`;
+        } else {
+            const W = g.w * U;
+            const D = g.d * U;
+            const q = 7;
+            let folds = `M${-W / 2} ${-D / 2}l${q} ${q}M${W / 2} ${-D / 2}l${-q} ${q}M${-W / 2} ${D / 2}l${q} ${-q}M${W / 2} ${D / 2}l${-q} ${-q}`;
+            const nx = Math.round(W / 22);
+            const ny = Math.round(D / 22);
+            for (let i = 1; i < nx; i++) { const x = n1(-W / 2 + (i * W) / nx); folds += `M${x} ${-D / 2}v${q - 1}M${x} ${D / 2}v${1 - q}`; }
+            for (let i = 1; i < ny; i++) { const y = n1(-D / 2 + (i * D) / ny); folds += `M${-W / 2} ${y}h${q - 1}M${W / 2} ${y}h${1 - q}`; }
+            s += `<rect class="cloth"${tint} x="${-W / 2}" y="${-D / 2}" width="${W}" height="${D}" rx="6"/>${path('folds', folds)}<rect class="top" x="${-W / 2 + q}" y="${-D / 2 + q}" width="${W - 2 * q}" height="${D - 2 * q}" rx="3"/>`;
+        }
+        const tall = it.type === 'cocktail';
+        const pr = g.r && g.r < 0.7 ? 8.5 : it.type === 'long' || it.type === 'square' ? 10 : 11.5;
+        const plates = [];
+        const glasses = [];
+        let cut = '';
+        for (const p of spots) {
+            const [dx, dz] = facing(g, p);
+            const e = 0.3 * U + pr + 8; // sandalye merkezinden tabağa
+            const x = p.x * U + dx * e;
+            const y = p.z * U + dz * e;
+            if (tall) { glasses.push([p.x * U + dx * 43, p.z * U + dz * 43, 5]); continue; }
+            plates.push([x, y, pr]);
+            if (it.type !== 'long' || Math.abs(x) > 45) for (const k of [-1, 1]) { const b = pr + 4; cut += `M${n1(x - dz * k * b - dx * pr * 0.7)} ${n1(y + dx * k * b - dz * pr * 0.7)}l${n1(dx * pr * 1.4)} ${n1(dz * pr * 1.4)}`; }
+            glasses.push([x - dz * (pr + 2) + dx * (pr + 2), y + dx * (pr + 2) + dz * (pr + 2), 3.6]);
+        }
+        s += path('plate', dots(plates)) + `<g class="fine">${path('rim', dots(plates.map(([x, y, r]) => [x, y, n1(r * 0.6)])))}${path('cut', cut)}${path('glass', dots(glasses))}`;
+        // çiçekler: yuvarlakta numaranın çevresinde çelenk, uzunda orta hat
+        const leaf = [[], [], [], []];
+        const put = (x, y, i, k = 1) => { leaf[i % 2].push([x, y, n1(4.6 * k)]); if (i % 3 === 0) leaf[2 + (i % 2)].push([x, y, n1(3.6 * k)]); };
+        if (g.r >= 0.8) { const q = Math.min(g.r * U - 43, 62); const n = Math.round((q * 6.28) / 7); for (let i = 0; i < n; i++) { const a = (i / n) * Math.PI * 2; const z = q + (i % 2 ? 2 : -2); put(Math.cos(a) * z, Math.sin(a) * z, i); } }
+        else if (it.type === 'long') { const W = g.w * U; const n = Math.floor((W / 2 - 78) / 7); for (let i = 0; i < n; i++) for (const k of [-1, 1]) put(k * (70 + i * 7), i % 2 ? 3 : -3, i); }
+        else if (it.type === 'couple') { const W = g.w * U; const n = Math.round(W / 7); for (let i = 0; i <= n; i++) put(-W / 2 + (i * W) / n, g.d * U / 2 - 3 + (i % 2 ? 3 : -2), i, 1.25); }
+        return `${s}<g class="wr">${leaf.map((l, i) => path(['leaf', 'leaf2', 'bud', 'bud2'][i], dots(l))).join('')}</g></g>`;
+    }
+
     function object(it) {
         const g = C.shape(it);
         const W = g.w * U;
         const D = g.d * U;
-        const R = (x, y, w, h, c, rx = 8) => `<rect class="${c}" x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}"/>`;
+        const R = (x, y, w, h, c, rx = 8) => `<rect class="${c}" x="${n1(x)}" y="${n1(y)}" width="${n1(w)}" height="${n1(h)}" rx="${rx}"/>`;
+        const row = (step, fn) => { const k = Math.max(1, Math.floor(W / step)); return Array.from({ length: k }, (_, i) => fn(-W / 2 + (i + 0.5) * (W / k), i, k)).join(''); };
+        const shadow = g.r ? `<circle class="sh" cx="6" cy="10" r="${g.r * U}"/>` : it.type === 'arch' ? '' : `<rect class="sh" x="${-W / 2 + 6}" y="${-D / 2 + 10}" width="${W}" height="${D}" rx="10"/>`;
         switch (it.type) {
             case 'dance': {
                 const nx = Math.max(2, Math.round(g.w));
                 const nz = Math.max(2, Math.round(g.d));
-                let s = R(-W / 2, -D / 2, W, D, 'danceb', 10);
+                let s = shadow + R(-W / 2, -D / 2, W, D, 'danceb', 10);
                 for (let i = 0; i < nx; i++) for (let j = i % 2; j < nz; j += 2) s += R(-W / 2 + (i * W) / nx, -D / 2 + (j * D) / nz, W / nx, D / nz, 'dancew', 0);
                 return s;
             }
-            case 'stage': return R(-W / 2, -D / 2, W, D, 'wood') + Array.from({ length: Math.floor(g.d / 0.5) - 1 }, (_, i) => `<path class="plank" d="M${-W / 2 + 4} ${-D / 2 + (i + 1) * 50}h${W - 8}"/>`).join('');
-            case 'dj': return R(-W / 2, -D / 2, W, D, 'dark', 12) + [-1, 1].map((k) => `<circle class="disc" cx="${k * W * 0.27}" r="${D * 0.3}"/><circle class="dark" cx="${k * W * 0.27}" r="${D * 0.08}"/>`).join('');
-            case 'bar': return R(-W / 2, -D / 2, W, D, 'dark', 16) + R(-W / 2 + 10, -D / 2 + 10, W - 20, D - 34, 'wood', 8);
-            case 'buffet': return R(-W / 2, -D / 2, W, D, 'obj') + Array.from({ length: Math.max(1, Math.floor(g.w / 0.8)) }, (_, i, a) => `<circle class="${i % 2 ? 'pink2' : 'disc'}" cx="${-W / 2 + (i + 0.5) * (W / Math.max(1, Math.floor(g.w / 0.8)))}" r="26"/>`).join('');
-            case 'photo': return R(-W / 2, -D / 2, W, D, 'cream') + R(-W / 2, -D / 2, W, 22, 'pink', 6);
-            case 'arch': return Array.from({ length: Math.max(3, Math.round(g.w / 0.3)) }, (_, i, a) => { const k = Math.max(3, Math.round(g.w / 0.3)); return `<circle class="${i % 2 ? 'pink2' : 'pink'}" cx="${-W / 2 + (i + 0.5) * (W / k)}" cy="${i % 2 ? 8 : -6}" r="24"/>`; }).join('');
-            case 'cake': return '<circle class="cream" r="60"/><circle class="pink2" r="42"/><circle class="cream" r="26"/><circle class="pink" r="10"/>';
-            default: return `<circle class="tree1" r="45"/><circle class="tree2" cx="-6" cy="-6" r="32"/><circle class="tree3" cx="-11" cy="-12" r="16"/>`;
+            case 'stage': { // ahşap sahne, önünde iki basamak, köşelerde hoparlör
+                const boards = Array.from({ length: Math.floor(D / 25) - 1 }, (_, i) => `M${-W / 2 + 4} ${-D / 2 + (i + 1) * 25}h${W - 8}`).join('');
+                const spk = [-1, 1].map((k) => R(k * (W / 2 - 34) - 24, -D / 2 + 10, 48, 40, 'blk', 5) + `<circle class="cone" cx="${k * (W / 2 - 34)}" cy="${-D / 2 + 30}" r="13"/>`).join('');
+                return `${shadow}${R(-W / 2, -D / 2, W, D, 'wood')}${path('plank', boards)}${R(-45, D / 2 - 34, 90, 34, 'wood', 2)}${path('line', `M-45 ${D / 2 - 17}h90`)}${spk}`;
+            }
+            case 'dj': { // iki pikap, ortada mikser
+                const q = Math.min(D * 0.3, W * 0.15);
+                return shadow + R(-W / 2, -D / 2, W, D, 'blk', 8) + [-1, 1].map((k) => { const x = k * W * 0.3; return R(x - q - 8, -q - 8, 2 * q + 16, 2 * q + 16, 'cone', 5) + `<circle class="dark" cx="${x}" r="${n1(q)}"/><circle class="disc" cx="${x}" r="${n1(q * 0.42)}"/><circle class="dark" cx="${x}" r="4"/>${path('cut', `M${n1(x + q + 2)} ${n1(-q)}L${n1(x + q * 0.6)} ${n1(q * 0.25)}`)}`; }).join('') + R(-W * 0.09, -q, W * 0.18, 2 * q, 'steel', 4) + path('disc', dots([-0.05, 0, 0.05].flatMap((x) => [[x * W, -q * 0.45, 4], [x * W, q * 0.3, 4]])));
+            }
+            case 'bar': { // tezgah, şişeler ve bardaklar
+                return shadow + R(-W / 2, -D / 2, W, D, 'dark', 14) + R(-W / 2 + 8, D / 2 - 46, W - 16, 38, 'wood', 8) + row(26, (x, i) => `<circle class="${['food2', 'food1', 'glass', 'food3'][i % 4]}" cx="${n1(x)}" cy="${-D / 2 + 20}" r="8"/>`) + row(60, (x) => path('glass', dots([[x - 8, D / 2 - 27, 6], [x + 9, D / 2 - 24, 6]])));
+            }
+            case 'buffet': // örtülü masa, üstünde servis tepsileri ve kaseler
+                return `${shadow}${R(-W / 2, -D / 2, W, D, 'cloth', 6)}${R(-W / 2 + 7, -D / 2 + 7, W - 14, D - 14, 'top', 3)}` + row(80, (x, i) => (i % 2 ? `<circle class="steel" cx="${n1(x)}" r="25"/><circle class="food2" cx="${n1(x)}" r="18"/>${path('food3', dots([[x - 6, -5, 4], [x + 7, 3, 4], [x - 2, 9, 4]]))}` : R(x - 31, -22, 62, 44, 'steel', 6) + R(x - 25, -16, 50, 32, i % 4 ? 'food3' : 'food1', 4) + path('cut', `M${n1(x)} -16v32`)));
+            case 'photo': { // arkada çiçekli pano, önünde koltuk
+                const w = Math.min(W * 0.62, 190);
+                const h = Math.min(D * 0.5, 64);
+                const y = -D / 2 + 36;
+                return R(-W / 2, -D / 2, W, D, 'cream') + R(-W / 2, -D / 2, W, 14, 'dark', 4) + row(20, (x, i) => `<circle class="${['pink', 'leaf2', 'pink2'][i % 3]}" cx="${n1(x)}" cy="${-D / 2 + 14 + (i % 2 ? 4 : -2)}" r="12"/>`) + R(-w / 2, y, w, h, 'sofa', 12) + R(-w / 2 + 14, y + 15, w / 2 - 16, h - 18, 'sofa2', 6) + R(2, y + 15, w / 2 - 16, h - 18, 'sofa2', 6);
+            }
+            case 'arch': // kemer üstten: ince direk, iki ayak, üstünde çiçekler
+                return R(-W / 2, -8, W, 16, 'wood', 6) + [-1, 1].map((k) => R(k * (W / 2 - 14) - 14, -28, 28, 56, 'wood', 4)).join('') + row(15, (x, i) => `<circle class="${i % 2 ? 'leaf' : 'leaf2'}" cx="${n1(x)}" cy="${i % 2 ? 13 : -13}" r="12"/>`) + row(22, (x, i) => `<circle class="${['pink', 'bud2', 'pink2'][i % 3]}" cx="${n1(x)}" cy="${i % 2 ? 6 : -6}" r="12"/>`);
+            case 'cake': { // yuvarlak örtülü sehpada üç katlı pasta
+                const ring = (q, n, r) => dots(Array.from({ length: n }, (_, i) => { const a = (i / n) * Math.PI * 2; return [Math.cos(a) * q, Math.sin(a) * q, r]; }));
+                return `${shadow}<circle class="cloth" r="58"/><circle class="steel" r="46"/><circle class="cream" r="41"/>${path('bud', ring(37, 18, 3.5))}<circle class="cream" r="29"/>${path('bud', ring(25, 12, 3.2))}<circle class="cream" r="17"/>${path('pink', dots([[0, -5, 5.5], [5, 4, 5.5], [-5, 4, 5.5]]))}${path('leaf', dots([[8, -5, 3], [-8, -4, 3], [0, 10, 3]]))}`;
+            }
+            default: { // saksı bitkisi: ortadan açılan yapraklar
+                const ray = (n, o, l, w, c) => Array.from({ length: n }, (_, i) => `<path class="${c}" transform="rotate(${n1((i * 360) / n + o)})" d="M0 0Q${w} ${-l * 0.5} 0 ${-l}Q${-w} ${-l * 0.5} 0 0"/>`).join('');
+                return `${shadow}<circle class="pot" r="26"/>${ray(8, 0, 45, 17, 'tree1')}${ray(8, 22, 37, 14, 'tree2')}${ray(6, 10, 24, 10, 'tree3')}`;
+            }
         }
     }
 
@@ -858,18 +953,32 @@ pre.cred{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--s
         const c = Math.cos(a);
         const s = Math.sin(a);
         const R = it.type === 'cocktail' ? 15 : 22;
+        const g0 = C.shape(it);
+        let names = '';
         const seats = C.seatSpots(it).map((p, i) => {
             const g = arr?.[i];
             const x = f(p.x * c - p.z * s);
             const y = f(p.x * s + p.z * c);
-            return `<g class="seat${g ? ` s${g.side}` : ''}" data-seat="${i}"${g ? ` data-g="${esc(g.id)}"` : ''} transform="translate(${x} ${y})"><circle r="${R}"/>${g ? `<text>${esc(initials(g.name))}</text><text class="nm" y="${R + 9}">${esc(first(g.name))}</text>` : ''}</g>`;
+            const [dx, dz] = facing(g0, p);
+            const turn = n1((Math.atan2(dz, dx) * 180) / Math.PI - 90 + (it.r || 0));
+            // İsim, sandalyenin masadan uzak yanında dursun: üst sıradakiler üstte, diğerleri altta
+            if (g) names += `<text class="nm" x="${x}" y="${n1(y + (dx * s + dz * c > 0.5 ? -R - 13 : R + 9))}">${esc(first(g.name))}</text>`;
+            return `<g class="seat${g ? ` s${g.side}` : ''}" data-seat="${i}"${g ? ` data-g="${esc(g.id)}"` : ''} transform="translate(${x} ${y})">${it.type === 'cocktail' ? STOOL : `<g transform="rotate(${turn})">${CHAIRS}</g>`}${g ? `<text>${esc(initials(g.name))}</text>` : ''}</g>`;
         }).join('');
         const used = arr ? arr.filter(Boolean).length : 0;
         const num = /^(?:Masa|Kokteyl) (\d+)$/.exec(it.label);
         const small = it.type === 'cocktail';
         const size = num ? (small ? 36 : 0) : Math.min(34, (C.shape(it).w ?? C.shape(it).r * 1.8) * U * 1.5 / Math.max(5, it.label.length));
-        const label = `<text class="no" ${size ? `style="font-size:${Math.round(size)}px"` : ''} y="${small ? 0 : -13}">${esc(num ? num[1] : it.label)}</text>${small ? '' : `<text class="ct" y="31">${used}/${arr?.length ?? C.seatsOf(it)}</text>`}`;
-        return `<g class="it table ${it.type} ${used && used === arr.length ? 'full ' : ''}${cls}" data-id="${esc(it.id)}" tabindex="0" role="button" aria-label="${esc(it.label)}, ${used} / ${C.seatsOf(it)} dolu" ${pos}><g class="hl" ${rot}>${outline(it, 0.6)}</g><g transform="translate(6 10) rotate(${it.r || 0})" class="sh">${outline(it)}</g><g class="cloth" ${rot}${it.color ? ` style="fill:${COLORS[it.color]}"` : ''}>${outline(it)}</g>${seats}${label}</g>`;
+        // Numara ile doluluk: uzun ve kare masada servislere binmesin diye masanın ekseni boyunca yan yana
+        const ax = it.type === 'long' && num ? [Math.abs(c), Math.abs(s)] : null;
+        const up = it.type === 'couple' ? [-s * 4, c * 4] : [0, 0];
+        const name = esc(num ? num[1] : it.label);
+        const style = size ? ` style="font-size:${Math.round(size)}px"` : it.type === 'square' || ax ? ' style="font-size:38px"' : '';
+        const no = ax ? [-32 * ax[0], -22 * ax[1]] : small ? [0, 0] : [up[0], up[1] + (size ? -8 : -9)];
+        const ct = ax ? [32 * ax[0], 22 * ax[1]] : [up[0], up[1] + (size ? 16 : it.type === 'square' ? 19 : 24)];
+        const far = num ? '' : style;
+        const label = `<g class="near"><text class="no"${style} x="${n1(no[0])}" y="${n1(no[1])}">${name}</text>${small ? '' : `<text class="ct" x="${n1(ct[0])}" y="${n1(ct[1])}">${used}/${arr?.length ?? C.seatsOf(it)}</text>`}</g><text class="no far"${far}>${name}</text>`;
+        return `<g class="it table ${it.type} ${used && used === arr.length ? 'full ' : ''}${cls}" data-id="${esc(it.id)}" tabindex="0" role="button" aria-label="${esc(it.label)}, ${used} / ${C.seatsOf(it)} dolu" ${pos}><g class="hl" ${rot}>${outline(it, 0.6)}</g><g transform="translate(6 10) rotate(${it.r || 0})" class="sh">${outline(it)}</g><g ${rot}>${tableTop(it, it.color ? COLORS[it.color] : '')}</g>${seats}${label}${names}</g>`;
     }
 
     function world(plan, cls = () => '') {
@@ -889,7 +998,7 @@ pre.cred{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--s
         const b = bounds(plan);
         const w = b.x2 - b.x1;
         const h = b.z2 - b.z1;
-        return `<svg xmlns="http://www.w3.org/2000/svg" class="b ${zoom}" width="${width}" height="${Math.round((width * h) / w)}" viewBox="${f(b.x1)} ${f(b.z1)} ${f(w)} ${f(h)}"><style>${CSS}.hl{display:none}</style><rect x="${f(b.x1)}" y="${f(b.z1)}" width="${f(w)}" height="${f(h)}" fill="${bg}"/>${world(plan)}</svg>`;
+        return `<svg xmlns="http://www.w3.org/2000/svg" class="b solo ${zoom}" width="${width}" height="${Math.round((width * h) / w)}" viewBox="${f(b.x1)} ${f(b.z1)} ${f(w)} ${f(h)}"><style>${CSS}.solo .hl{display:none}</style><rect x="${f(b.x1)}" y="${f(b.z1)}" width="${f(w)}" height="${f(h)}" fill="${bg}"/>${world(plan)}</svg>`;
     }
     /** Katalog simgesi */
     function icon(type) {
