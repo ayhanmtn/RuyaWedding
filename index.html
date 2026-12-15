@@ -2048,12 +2048,14 @@ pre.cred{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--s
     function login() {
         me = null;
         App.hide();
+        document.title = 'RuyaWedding';
         gate.innerHTML = `<div class="login"><div class="pic">${picture()}</div><div class="card">${brand}<div><h2>Giriş yapın</h2><p class="mut">Masa ve oturma planınız sizi bekliyor.</p></div><form class="fs" id="lf">${uname('lu')}${pw('lp', 'Şifre', 'current-password')}<button class="btn hot full">Giriş yap</button></form><p class="mut">${Api.demo ?? 'Bilgilerinizi bilmiyorsanız organizasyon yetkilinize sorun.'}</p></div></div>`;
         bind($('#lf'), async () => { await enter(await Api.call('login', { username: $('#lu').value, password: $('#lp').value })); });
         $('#lu').focus();
     }
     function install() {
         App.hide();
+        document.title = 'RuyaWedding';
         gate.innerHTML = `<div class="login"><div class="pic">${picture()}</div><div class="card">${brand}<div><h2>Yönetici hesabı</h2><p class="mut">Kurulum kodu sunucunuzdaki <b>api/data/kurulum-kodu.php</b> dosyasında yazar. Dosyayı hosting panelinizden açın.</p></div><form class="fs" id="inf"><label class="fld">Kurulum kodu<input id="ic" required autocomplete="off" autocapitalize="characters"></label><label class="fld">Adınız<input id="in" required maxlength="120" autocomplete="name"></label>${uname('iu')}${pw('ip', 'Şifre (en az 8 karakter)', 'new-password')}<button class="btn hot full">Hesabı oluştur</button></form></div></div>`;
         bind($('#inf'), async () => { await enter(await Api.call('setup', { code: $('#ic').value.trim(), name: $('#in').value, username: $('#iu').value, password: $('#ip').value })); });
         $('#ic').focus();
@@ -2086,6 +2088,7 @@ pre.cred{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--s
     async function home() {
         if (!await leave()) return;
         App.hide();
+        document.title = 'RuyaWedding';
         gate.innerHTML = `<header class="ahead">${brand}<button class="tb" data-do="account" aria-label="Hesabım" title="Hesabım">${ic('user')}</button></header><div class="awrap"><div class="atop"><h1>Müşteriler</h1><div class="search"><svg><use href="#i-search"/></svg><input id="cq" type="search" placeholder="İsim ya da kullanıcı adı ara" aria-label="Müşteri ara" value="${esc(query)}"></div><button class="btn hot" id="cnew">${ic('addp')}Müşteri ekle</button></div><div class="cl" id="cl"><p class="mut">Yükleniyor</p></div></div>`;
         $('#cq').oninput = (e) => { query = e.target.value; list(); };
         $('#cnew').onclick = () => customer();
@@ -2182,6 +2185,7 @@ ${u ? '<label class="chk"><input type="checkbox" id="creset">Yeni şifre ver</la
             const r = await Api.call('me');
             if (r.user) await enter(r); else if (r.setup) install(); else login();
         } catch (x) {
+            document.title = 'RuyaWedding';
             gate.innerHTML = `<div class="login"><div class="pic">${picture()}</div><div class="card">${brand}<h2>Şu anda açılamıyor</h2><p>${esc(x.message)}</p><button class="btn hot" onclick="location.reload()">Yeniden dene</button></div></div>`;
         }
     })();
