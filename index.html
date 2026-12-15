@@ -1,0 +1,2191 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>RuyaWedding</title>
+<meta name="claude:search" content="Sürükle-bırak 2D masa ve oturma planı uygulaması. Düğün, nişan, kına ve kurumsal davetler için kuşbakışı salon planı kurulur, davetliler masalara ve koltuklara oturtulur, plan kaydedilir ve dışa aktarılır. Also known as: seating chart maker, wedding table planner, floor plan editor. White panels, deep plum bar, raspberry accent.">
+<meta name="description" content="Masaları sürükleyin, davetlileri oturtun, planı paylaşın. Düğün ve davetler için kolay oturma planı.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2b1230">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+PHJlY3Qgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiBmaWxsPSIjMmIxMjMwIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNi40IDYuNCkgc2NhbGUoLjY4KSI+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIzLjYiPjxjaXJjbGUgY3g9IjE1IiBjeT0iMjAiIHI9IjgiIHN0cm9rZT0iI2Y2YjIxYiIvPjxjaXJjbGUgY3g9IjI1IiBjeT0iMjAiIHI9IjgiIHN0cm9rZT0iI2ZmZiIvPjxwYXRoIGQ9Ik0xNy44IDEyLjVhOCA4IDAgMCAxIDQuNiA0LjUiIHN0cm9rZT0iI2Y2YjIxYiIvPjwvZz48ZyBmaWxsPSIjZjA0NDdhIj48Y2lyY2xlIGN4PSIxNSIgY3k9IjYuNSIgcj0iMi4zIi8+PGNpcmNsZSBjeD0iMjUiIGN5PSI2LjUiIHI9IjIuMyIvPjxjaXJjbGUgY3g9IjE1IiBjeT0iMzMuNSIgcj0iMi4zIi8+PGNpcmNsZSBjeD0iMjUiIGN5PSIzMy41IiByPSIyLjMiLz48Y2lyY2xlIGN4PSIyLjgiIGN5PSIyMCIgcj0iMi4zIi8+PGNpcmNsZSBjeD0iMzcuMiIgY3k9IjIwIiByPSIyLjMiLz48L2c+PC9nPjwvc3ZnPgo=" type="image/svg+xml">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--plum:#2b1230;--ink:light-dark(#2a1330,#f6eef7);--mut:light-dark(#6f5c75,#b9a6be);--bg:light-dark(#ebe4ee,#170a1a);--card:light-dark(#fff,#26132b);--soft:light-dark(#f5f0f6,#331c39);--line:light-dark(#e2d8e5,#472b4e);--hot:#d81f5e;--hotink:light-dark(#b8134b,#ff8db2);--s0:#f0447a;--s1:#3b82e8;--s2:#f6b21b;--ok:light-dark(#16804a,#6ddb9d);--sh:0 2px 6px #2a133014,0 12px 34px #2a133026}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%;margin:0;overflow:hidden;overscroll-behavior:none}
+body{display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:500 15px/1.45 Figtree,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-tap-highlight-color:transparent}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;padding:0;touch-action:manipulation}
+button svg,.ic0{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+button:disabled{opacity:.35;cursor:default}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+h2,h3,p{margin:0}h2{font-size:24px;line-height:1.15;font-weight:800;letter-spacing:-.01em}h3{font-size:15px;font-weight:700}
+input:not([type=range],[type=checkbox],[type=radio],[type=file]),select,textarea{width:100%;min-height:44px;padding:9px 12px;font-size:16px;background:var(--card);border:1.5px solid var(--line);border-radius:11px}
+textarea{resize:vertical;min-height:76px;display:block}
+input::placeholder,textarea::placeholder{color:var(--mut);opacity:.85}
+.mut{color:var(--mut);font-size:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 18px;border-radius:12px;background:var(--soft);font-weight:700;white-space:nowrap}
+.btn.hot{background:var(--hot);color:#fff}.btn.full{width:100%}.btn.danger{color:light-dark(#b3261e,#ffb1aa)}
+@media(hover:hover){.btn:hover{filter:brightness(.96)}.btn.hot:hover{filter:brightness(1.08)}}
+
+#top{display:flex;align-items:center;gap:12px;padding:calc(8px + env(safe-area-inset-top)) 14px 8px;background:var(--plum);color:#fff;flex:none}
+.mark{width:36px;height:36px;flex:none}
+.word{font-size:19px;font-weight:800;letter-spacing:-.02em;padding-right:14px;border-right:1px solid #ffffff30}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;color:var(--hotink);margin-bottom:6px}
+.name{flex:1;display:flex;flex-direction:column}
+#title{min-height:0!important;padding:1px 6px!important;background:none!important;border:1.5px solid transparent!important;border-radius:7px!important;font-size:18px!important;font-weight:800;max-width:420px;text-overflow:ellipsis}
+#title:hover{border-color:#ffffff40!important}
+#sub{align-self:flex-start;max-width:100%;padding:0 8px 2px;color:#dccbe0;font-size:13.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:left;text-decoration:underline;text-decoration-color:#ffffff50;text-underline-offset:3px}
+.tools{display:flex;gap:6px;flex:none}
+.tb{display:flex;align-items:center;gap:8px;min-width:44px;height:44px;justify-content:center;border-radius:11px;font-weight:700;color:#fff}
+.tb.wide{padding:0 14px;background:#ffffff1c}.tb.hot{background:var(--hot)}
+.tb.done{color:#a9f0c8}
+
+main{flex:1;display:grid;grid-template-columns:184px minmax(0,1fr) 348px;min-height:0;position:relative}
+#stage{position:relative;overflow:hidden;background:var(--bg)}
+#board{position:absolute;inset:0;width:100%;height:100%;touch-action:none;outline:0;cursor:grab;display:block}
+#board.pan{cursor:grabbing}
+.sheet{background:var(--card);display:flex;flex-direction:column;min-height:0;z-index:3}
+#tray{border-right:1px solid var(--line)}#panel{border-left:1px solid var(--line)}
+.grab{display:none}
+.scroll{overflow-y:auto;overscroll-behavior:contain;flex:1;scrollbar-width:thin}
+#tiles{padding:12px 10px 20px}
+#tiles h3{padding:8px 6px 6px;color:var(--mut);font-size:14px}
+.tg{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:6px}
+.tile{display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 2px 7px;border-radius:12px;background:var(--soft);font-size:13px;font-weight:600;line-height:1.15;text-align:center;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.tile svg{width:50px;height:50px;pointer-events:none;stroke:none}
+.tile:hover{box-shadow:inset 0 0 0 2px var(--hot)}
+
+#info{position:absolute;left:12px;top:12px;display:flex;gap:6px;flex-wrap:wrap;pointer-events:none;max-width:calc(100% - 24px)}
+#info>*{pointer-events:auto;background:var(--card);border-radius:99px;padding:7px 13px;font-size:14px;font-weight:700;box-shadow:var(--sh)}
+#info .warn{background:#ffe9b0;color:#4a3000}
+#zoom{position:absolute;right:12px;bottom:12px;display:grid;background:var(--card);border-radius:13px;box-shadow:var(--sh);overflow:hidden}
+#zoom button{width:44px;height:44px;display:grid;place-items:center}#zoom button+button{border-top:1px solid var(--line)}
+#ctx{position:absolute;left:0;top:0;display:flex;gap:2px;padding:4px;background:var(--plum);color:#fff;border-radius:14px;box-shadow:var(--sh);z-index:2}
+#ctx button{min-width:44px;height:44px;padding:0 10px;border-radius:10px;display:flex;align-items:center;justify-content:center;gap:7px;font-weight:700;font-size:14px}
+#ctx button:hover{background:#ffffff22}#ctx .hot{background:var(--hot)}
+#armed{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);display:flex;align-items:center;gap:6px;background:var(--plum);color:#fff;border-radius:15px;padding:6px 6px 6px 16px;box-shadow:var(--sh);z-index:2;width:max-content;max-width:calc(100% - 24px);font-weight:600}
+#armed button:last-child{flex:none}#armed button{height:44px;padding:0 13px;border-radius:10px;font-weight:700;background:#ffffff1f;white-space:nowrap}
+#toasts{position:fixed;left:50%;top:calc(78px + env(safe-area-inset-top));transform:translateX(-50%);display:grid;gap:8px;justify-items:center;width:calc(100% - 24px);pointer-events:none;z-index:60}
+.toast{display:flex;align-items:center;gap:12px;background:var(--plum);color:#fff;padding:10px 16px;border-radius:13px;box-shadow:var(--sh);pointer-events:auto;max-width:520px;animation:in .2s}
+.toast button{color:#ffb3cb;font-weight:800;min-height:32px;white-space:nowrap}
+@keyframes in{from{opacity:0;transform:translateY(-8px)}}
+
+/* plan üzerindeki durumlar */
+.hl{fill:none;stroke:none}
+.it{cursor:pointer;outline:0}.it.sel{cursor:grab}
+.it.sel .hl{stroke:#d81f5e;stroke-width:10;fill:#d81f5e1c}
+.it:focus-visible .hl{stroke:#2b1230;stroke-width:8;stroke-dasharray:22 14}
+.it.bad .hl{stroke:#c0271d;fill:#c0271d40;stroke-width:12}
+.it.drop .hl{stroke:#16804a;stroke-width:14;fill:#16804a30}
+.it.nofit .hl{stroke:#c98700;stroke-width:14;fill:#f6b21b38}
+.arming .table:not(.full) .hl{stroke:#16804a;stroke-width:8;stroke-dasharray:20 14}
+.arming .table.few{opacity:.5}.arming .table.few .hl{stroke:none!important}
+.found circle{stroke:#2a1330!important;stroke-width:14!important}.found text{display:block!important}
+.seat.over circle{stroke:#16804a!important;stroke-width:12!important}
+.guide{stroke:#d81f5e;stroke-width:5;stroke-dasharray:18 12}
+.lasso{fill:#d81f5e1c;stroke:#d81f5e;stroke-width:1.5;vector-effect:non-scaling-stroke}
+#ghost{position:fixed;left:0;top:0;z-index:50;pointer-events:none;display:flex;align-items:center;gap:8px;background:var(--card);color:var(--ink);border-radius:13px;padding:8px 14px;font-weight:700;box-shadow:var(--sh)}
+#ghost svg{width:56px;height:56px}#ghost.bare{background:none;box-shadow:none;padding:0}
+
+/* davetli paneli */
+.ph{padding:14px 14px 10px;display:grid;gap:10px;flex:none}
+.row{display:flex;align-items:center;gap:8px}.row>.btn{flex:1;padding:0 10px}.sp{justify-content:space-between}
+.meter{height:8px;border-radius:9px;background:var(--soft);overflow:hidden}.meter i{display:block;height:100%;background:var(--ok);border-radius:9px;transition:width .25s}
+.seg{display:flex;background:var(--soft);border-radius:11px;padding:3px}
+.seg button{flex:1;min-height:38px;border-radius:9px;font-weight:700;font-size:14px;color:var(--mut);padding:0 8px}
+.seg [aria-pressed=true],.seg [aria-checked=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 4px #2a133026}
+.search{position:relative}.search svg{position:absolute;left:12px;top:12px;width:20px;height:20px;fill:none;stroke:var(--mut);stroke-width:2;stroke-linecap:round}.search input{padding-left:40px!important}
+#glist{padding:0 8px 16px}
+.gh{display:flex;align-items:center;gap:8px;width:100%;min-height:38px;padding:10px 8px 4px;font-size:14px;font-weight:700;color:var(--mut);text-align:left;cursor:grab;user-select:none;-webkit-user-select:none}
+.gh em{margin-left:auto;font-style:normal;font-weight:700;color:var(--hotink);font-size:13.5px}
+.g{display:flex;align-items:center;border-radius:11px;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.g:hover{background:var(--soft)}.g.on{background:light-dark(#ffe1ea,#5a1c38)}
+.g>.pick{flex:1;display:flex;align-items:center;gap:10px;min-height:48px;padding:4px 4px 4px 8px;text-align:left;cursor:grab}
+.g .nm2{flex:1;line-height:1.2}.g .nm2 b{display:block;font-weight:650;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.g .nm2 small{font-size:13px;color:var(--mut);display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.av{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:12.5px;font-weight:800;flex:none}
+.a0{background:#d32663}.a1{background:#2767c9}.a2{background:var(--s2);color:#3b2600}
+.chip{font-size:13px;font-weight:700;padding:3px 9px;border-radius:99px;background:light-dark(#dcf3e5,#174d30);color:var(--ok);white-space:nowrap}
+.g.no b{text-decoration:line-through;color:var(--mut)}
+.ib{width:40px;height:44px;display:grid;place-items:center;border-radius:10px;color:var(--mut);flex:none}.ib svg{width:19px;height:19px}.ib:hover{background:var(--line);color:var(--ink)}
+.empty{padding:22px 14px;text-align:center;display:grid;gap:12px;justify-items:center}
+.lnk{color:var(--hotink);font-weight:700;min-height:40px}
+
+/* masa kartı */
+.tp{padding:12px 14px 22px;display:grid;gap:16px;align-content:start}
+.step{display:flex;align-items:center;gap:4px;background:var(--soft);border-radius:12px;padding:3px}
+.step button{width:42px;height:42px;border-radius:10px;background:var(--card);display:grid;place-items:center}.step b{min-width:44px;text-align:center;font-size:18px}
+.seats{display:grid;gap:2px}.seats .g .no{width:22px;text-align:right;color:var(--mut);font-size:13.5px;font-weight:700}
+.cols{display:flex;gap:8px}.cols button{width:38px;height:38px;border-radius:50%;border:2px solid var(--line)}.cols [aria-pressed=true]{box-shadow:0 0 0 3px var(--card),0 0 0 6px var(--hot)}
+.fld{display:grid;gap:6px}.fld>span,.fld>label,label.fld{font-weight:700;font-size:14px}
+
+/* pencereler */
+dialog{border:0;padding:0;border-radius:22px;background:var(--card);color:var(--ink);width:min(520px,calc(100vw - 24px));max-height:min(88dvh,820px);box-shadow:0 30px 90px #1a052066;overflow:hidden}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:#1d0b2180}
+.dh{display:flex;align-items:flex-start;gap:12px;padding:20px 20px 10px}.db:focus-visible,.scroll:focus-visible{outline:0}.dh h2{flex:1}
+.x{width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:var(--soft);flex:none;margin:-4px -4px 0 0}
+.db{padding:12px 20px 20px;overflow-y:auto;display:grid;gap:16px;align-content:start}
+.df{display:flex;gap:8px;padding:12px 20px calc(16px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}.df .btn:last-child{flex:1}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:0 15px;border-radius:99px;background:var(--soft);font-weight:700;border:2px solid transparent}
+.chips [aria-checked=true]{background:light-dark(#ffe1ea,#5a1c38);border-color:var(--hot)}
+.big{display:flex;align-items:center;gap:14px}.big input[type=range]{flex:1;accent-color:var(--hot);height:44px;margin:0}.big input[type=number]{width:96px;font-size:22px!important;font-weight:800;text-align:center;padding:4px!important}
+.side{margin:0;left:20px;top:84px;width:400px;max-height:calc(100dvh - 104px)}.side::backdrop{background:#1d0b2138}
+.act{display:flex;align-items:center;gap:14px;width:100%;padding:12px;border-radius:14px;background:var(--soft);text-align:left;min-height:60px}.act b{display:block}.act small{color:var(--mut);font-size:14px;line-height:1.3;display:block}
+.act>svg{color:var(--hotink)}
+.plan{display:flex;align-items:center;gap:6px;border-radius:14px;background:var(--soft);padding:6px}.plan>.go{flex:1;display:flex;gap:12px;align-items:center;text-align:left;min-height:64px;padding:2px 6px}.plan .go b,.plan .go small{display:block}.plan .th{width:72px;height:60px;border-radius:9px;overflow:hidden;background:var(--bg);flex:none}.plan .th svg{width:100%;height:100%;stroke:none;fill:revert}.plan.cur{box-shadow:inset 0 0 0 2px var(--hot)}
+.chk{display:flex;gap:10px;align-items:center;font-weight:600;min-height:44px}.chk input{width:22px;height:22px;accent-color:var(--hot);margin:0;flex:none}
+#dock{display:none}#print{display:none}
+
+
+/* giriş ve müşteri ekranları */
+body:not(.in-app)>:is(#top,main,#dock){display:none!important}.in-app #gate{display:none}
+[data-role=customer] .adm,[data-role=admin] .cus{display:none!important}
+#gate{flex:1;min-height:0;overflow-y:auto;position:relative}
+.login{min-height:100%;display:grid;place-items:center;padding:24px 16px;position:relative;isolation:isolate}
+.login>.pic{position:fixed;inset:0;z-index:-1;overflow:hidden;background:#b6d18f}.login>.pic svg{width:100%;height:100%;display:block}
+.card{width:min(410px,100%);background:var(--card);border-radius:24px;padding:30px 28px;box-shadow:0 30px 90px #1a052066;display:grid;gap:18px}
+.brand{display:flex;align-items:center;gap:10px;font-size:22px;font-weight:800;letter-spacing:-.02em}.brand svg{width:42px;height:42px;background:var(--plum);border-radius:12px;padding:4px}
+form.fs{display:grid;gap:14px}.err{background:light-dark(#fde7e5,#5a1f1c);color:light-dark(#8c1d15,#ffd2cd);border-radius:11px;padding:10px 13px;font-weight:600;font-size:15px}
+.pw{position:relative}.pw input{padding-right:84px!important}.pw button{position:absolute;right:5px;top:5px;height:calc(100% - 10px);padding:0 11px;border-radius:8px;font-size:14px;font-weight:700;color:var(--hotink);background:var(--soft)}
+.ahead{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:12px;padding:calc(10px + env(safe-area-inset-top)) max(16px,calc((100% - 1080px)/2)) 10px;background:var(--plum);color:#fff}.ahead .brand{flex:1;font-size:19px}.ahead .brand svg{padding:0;width:36px;height:36px}
+.awrap{max-width:1112px;margin:0 auto;padding:24px 16px 60px;display:grid;gap:16px}
+.atop{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.atop h1{font-size:30px;line-height:1.1;font-weight:800;margin:0;flex:1 1 200px}.atop .search{flex:1 1 220px;max-width:320px}
+.cl{display:grid;gap:8px}
+.cu{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1.1fr) minmax(0,1fr) auto;gap:16px;align-items:center;background:var(--card);border-radius:16px;padding:12px 12px 12px 18px}
+.cu b{display:block;font-size:17px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.cu small{display:block;color:var(--mut);font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.cu .meter{margin-top:6px}
+.cu.off{opacity:.65}.tag{display:inline-block;font-size:13px;font-weight:700;border-radius:99px;padding:1px 9px;background:#ffe9b0;color:#4a3000;margin-left:6px;vertical-align:1px}
+.cu .row .btn{flex:none;padding:0 16px}
+pre.cred{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--soft);border-radius:14px;padding:16px;font:600 16px/1.6 inherit;font-family:inherit}
+@media(max-width:760px){.cu{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;padding:14px}.cu>:first-child,.cu>.row{grid-column:1/-1}.cu .row .btn{flex:1}}
+
+@media(max-width:1180px) and (min-width:920px){main{grid-template-columns:112px minmax(0,1fr) 316px}}
+@media(max-width:919px){
+ main{grid-template-columns:minmax(0,1fr)}
+ #plansbtn,.tb.acc{display:none}
+ #top{gap:8px;padding-inline:12px}.mark,.word{display:none}
+ .tb.wide{padding:0 12px}
+ .sheet{position:absolute;left:0;right:0;bottom:0;height:min(66%,560px);border:0!important;border-radius:22px 22px 0 0;box-shadow:0 -10px 50px #2a133040;transform:translateY(104%);visibility:hidden;transition:transform .24s,visibility .24s}
+ .sheet.open{transform:none;visibility:visible}
+ .lifting .sheet.open{transform:translateY(calc(100% - 30px))}
+ .grab{display:flex;align-items:center;justify-content:space-between;padding:12px 14px 0;font-size:18px}.grab b{font-weight:800}
+ #tray{height:min(48%,420px)}.tg{grid-template-columns:repeat(auto-fill,minmax(80px,1fr))}
+ #dock{display:grid;grid-template-columns:repeat(4,1fr);background:var(--card);border-top:1px solid var(--line);padding:4px 4px calc(4px + env(safe-area-inset-bottom));flex:none;z-index:5}
+ #dock button{display:grid;justify-items:center;gap:2px;font-size:13px;font-weight:700;min-height:54px;align-content:center;border-radius:12px;position:relative}
+ #badge{position:absolute;top:3px;left:calc(50% + 8px);background:var(--hot);color:#fff;border-radius:99px;font:800 12px/18px Figtree,sans-serif;padding:0 6px}#badge:empty{display:none}
+ #zoom{bottom:84px}#zoom [data-do=zin],#zoom [data-do=zout]{display:none}#zoom button+button{border:0}
+ .side{inset:auto 0 0 0;width:100%;max-width:none;border-radius:22px 22px 0 0;max-height:66dvh}
+}
+@media(max-width:560px){.tb.wide span{display:none}.tb.wide{padding:0;width:44px}.tools{gap:4px}#title{font-size:16px!important}.two.st{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media print{@page{margin:12mm}html,body{height:auto;overflow:visible;background:#fff;color:#000;display:block}body>*:not(#print){display:none!important}#print{display:block}}
+.brand .mark{display:block!important}
+
+.demo{display:grid;gap:8px;font-size:14px;line-height:1.4}.demo b{color:var(--ink)}.demo .lnk{justify-self:start;min-height:32px}
+</style>
+</head>
+<body>
+<header id="top">
+  <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke-width="3.6"><circle cx="15" cy="20" r="8" stroke="#f6b21b"/><circle cx="25" cy="20" r="8" stroke="#fff"/><path d="M17.8 12.5a8 8 0 0 1 4.6 4.5" stroke="#f6b21b"/></g><g fill="#f0447a"><circle cx="15" cy="6.5" r="2.3"/><circle cx="25" cy="6.5" r="2.3"/><circle cx="15" cy="33.5" r="2.3"/><circle cx="25" cy="33.5" r="2.3"/><circle cx="2.8" cy="20" r="2.3"/><circle cx="37.2" cy="20" r="2.3"/></g></svg><b class="word">RuyaWedding</b>
+  <div class="name"><input id="title" aria-label="Plan adı" maxlength="80" autocomplete="off"><button id="sub" data-do="setup" title="Etkinlik, mekan ve kişi sayısını değiştir"></button></div>
+  <div class="tools">
+    <button class="tb" data-do="undo" id="undo" aria-label="Geri al" title="Geri al (Ctrl+Z)"><svg><use href="#i-undo"/></svg></button>
+    <button class="tb" data-do="redo" id="redo" aria-label="Yinele" title="Yinele (Ctrl+Y)"><svg><use href="#i-redo"/></svg></button>
+    <button class="tb wide adm" data-do="home" id="plansbtn"><svg><use href="#i-people"/></svg><span>Müşteriler</span></button>
+    <button class="tb wide" data-do="save" id="save"><svg><use href="#i-check"/></svg><span id="savetxt">Kaydet</span></button>
+    <button class="tb wide hot" data-do="share"><svg><use href="#i-share"/></svg><span>Paylaş</span></button>
+    <button class="tb acc" data-do="account" aria-label="Hesabım" title="Hesabım"><svg><use href="#i-user"/></svg></button>
+  </div>
+</header>
+
+<main>
+  <aside id="tray" class="sheet" aria-label="Plana eklenecekler">
+    <div class="grab"><b>Plana ekle</b><button class="x" data-do="close" aria-label="Kapat"><svg><use href="#i-x"/></svg></button></div>
+    <div class="scroll" id="tiles"></div>
+  </aside>
+
+  <section id="stage" aria-label="2D yerleşim planı">
+    <svg id="board" class="b" tabindex="0" aria-label="Plan. Masayı sürükleyerek taşıyın, dokunarak seçin."><g id="world"></g></svg>
+    <div id="info"></div>
+    <div id="zoom"><button data-do="zin" aria-label="Yakınlaştır"><svg><use href="#i-plus"/></svg></button><button data-do="fit" aria-label="Plana sığdır" title="Plana sığdır"><svg><use href="#i-fit"/></svg></button><button data-do="zout" aria-label="Uzaklaştır"><svg><use href="#i-minus"/></svg></button></div>
+    <div id="ctx" hidden></div>
+    <div id="armed" hidden></div>
+  </section>
+
+  <aside id="panel" class="sheet" aria-label="Davetliler ve masa bilgileri"></aside>
+</main>
+
+<nav id="dock" aria-label="Bölümler">
+  <button data-do="open-tray"><svg><use href="#i-table"/></svg>Masa ekle</button>
+  <button data-do="open-panel"><svg><use href="#i-people"/></svg>Davetliler<i id="badge"></i></button>
+  <button data-do="auto"><svg><use href="#i-wand"/></svg>Oturt</button>
+  <button class="adm" data-do="home"><svg><use href="#i-back"/></svg>Müşteriler</button>
+  <button class="cus" data-do="account"><svg><use href="#i-user"/></svg>Hesabım</button>
+</nav>
+
+<section id="gate"></section>
+<div id="toasts" aria-live="polite"></div>
+<div id="ghost" hidden></div>
+<dialog id="dlg"></dialog>
+<dialog id="setup" class="side"></dialog>
+<div id="print"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="i-undo"><path d="M9 7 4 12l5 5M4 12h10a6 6 0 0 1 0 12h-2" transform="translate(0 -3)"/></g>
+<g id="i-redo"><path d="m15 7 5 5-5 5M20 12H10a6 6 0 0 0 0 12h2" transform="translate(0 -3)"/></g>
+<g id="i-check"><path d="m5 12.5 4.5 4.5L19 7.5"/></g>
+<g id="i-share"><path d="M12 15V4m-4 3.5L12 4l4 3.5M6 11H5v9h14v-9h-1"/></g>
+<g id="i-folder"><path d="M3.5 6.5h6l2 2.5h9v10h-17z"/></g>
+<g id="i-x"><path d="m6 6 12 12M18 6 6 18"/></g>
+<g id="i-plus"><path d="M12 5v14M5 12h14"/></g>
+<g id="i-minus"><path d="M5 12h14"/></g>
+<g id="i-fit"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></g>
+<g id="i-table"><circle cx="12" cy="12" r="5"/><path d="M12 3.5v.01M12 20.5v.01M3.5 12h.01M20.5 12h.01M6 6v.01M18 6v.01M6 18v.01M18 18v.01" stroke-width="3.4"/></g>
+<g id="i-people"><circle cx="9" cy="8.5" r="3.5"/><path d="M2.5 19.5c.6-3.6 3-5.5 6.5-5.5s5.9 1.9 6.5 5.5M16 5.3a3.5 3.5 0 0 1 0 6.4M18 14.5c2 .8 3.2 2.5 3.5 5"/></g>
+<g id="i-wand"><path d="m4 20 10-10M16 3v4M14 5h4M20 10v3M18.5 11.5h3M8 4v2M7 5h2"/></g>
+<g id="i-rot"><path d="M19.5 12a7.5 7.5 0 1 1-2.5-5.6M17.5 2.5v4.5H13"/></g>
+<g id="i-copy"><path d="M8.5 8.5h11v11h-11zM15.5 8.5v-4h-11v11h4"/></g>
+<g id="i-trash"><path d="M4.5 7h15M9.5 7V4.5h5V7M6.5 7l1 13h9l1-13M10.2 10.5v6M13.8 10.5v6"/></g>
+<g id="i-search"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></g>
+<g id="i-edit"><path d="m4.5 19.5 1-4.5L16 4.5 19.5 8 9 18.5z"/></g>
+<g id="i-list"><path d="M8 4.5H5.5v16h13v-16H16M8.5 3h7v3.5h-7zM9 11h6M9 15h6"/></g>
+<g id="i-back"><path d="m14.5 5-7 7 7 7"/></g>
+<g id="i-user"><circle cx="12" cy="8" r="4"/><path d="M4 20.5c.8-4 3.8-6 8-6s7.2 2 8 6"/></g>
+<g id="i-lock"><path d="M5.5 10.5h13v10h-13zM8 10.5V7.5a4 4 0 0 1 8 0v3"/></g>
+<g id="i-addp"><circle cx="10" cy="8" r="3.5"/><path d="M3 19.5c.6-3.6 3.3-5.5 7-5.5M17.5 13v7M14 16.5h7"/></g>
+</defs></svg>
+<script>
+/**
+ * Çekirdek: plan verisi, masa geometrisi, hazır düzen, oturtma ve liste okuma.
+ * Ekrana (DOM) hiç dokunmaz; mobil uygulamada ve sunucuda olduğu gibi kullanılabilir.
+ *
+ * Ölçüler metredir. Merkez (0, 0); x sağa, z aşağı (giriş tarafına) artar. r = derece, saat yönü.
+ *
+ * plan = { v, id, title, event, date, target, venue: {id, w, d},
+ *          items:  [{ id, type, x, z, r, label, seats?, w?, d?, color?, note? }],
+ *          guests: [{ id, name, side, group, tel, menu, rsvp, note, t, s }] }   t: masa kimliği, s: koltuk no
+ */
+(function (root, make) {
+    const api = make();
+    if (typeof module === 'object' && module.exports) module.exports = api;
+    else root.Core = api;
+})(typeof self !== 'undefined' ? self : this, function () {
+    'use strict';
+
+    const CHAIR = 0.3; // masa kenarından sandalye merkezine
+    const MARGIN = 0.55; // sandalye + oturma payı
+    const GAP = 0.04;
+
+    const TYPES = {
+        round: { name: 'Yuvarlak masa', table: true, seats: 10, min: 4, max: 14 },
+        long: { name: 'Uzun masa', table: true, seats: 12, min: 4, max: 24 },
+        square: { name: 'Kare masa', table: true, seats: 4, min: 2, max: 8 },
+        couple: { name: 'Çift masası', table: true, seats: 2, min: 2, max: 6 },
+        cocktail: { name: 'Kokteyl masası', table: true, seats: 4, min: 2, max: 6, standing: true },
+        dance: { name: 'Dans pisti', w: 6, d: 6, min: 3, max: 14 },
+        stage: { name: 'Sahne', w: 6, d: 3, min: 2, max: 14 },
+        dj: { name: 'DJ', w: 2, d: 1, min: 1, max: 4 },
+        bar: { name: 'Bar', w: 3, d: 0.9, min: 1, max: 8 },
+        buffet: { name: 'Açık büfe', w: 3.6, d: 0.9, min: 1, max: 12 },
+        cake: { name: 'Pasta', round: 0.6 },
+        photo: { name: 'Fotoğraf köşesi', w: 2.4, d: 1.2, min: 1, max: 5 },
+        arch: { name: 'Çiçek kemeri', w: 2.4, d: 0.6, min: 1, max: 5 },
+        plant: { name: 'Bitki', round: 0.45 },
+    };
+
+    const EVENTS = {
+        dugun: { name: 'Düğün', title: 'Düğün planımız', sides: ['Gelin tarafı', 'Damat tarafı', 'Ortak'], couple: 'Gelin & Damat', extras: ['couple', 'dance', 'cake', 'dj'] },
+        nisan: { name: 'Nişan', title: 'Nişan planımız', sides: ['Kız tarafı', 'Erkek tarafı', 'Ortak'], couple: 'Nişanlı çift', extras: ['couple', 'dance', 'cake', 'photo'] },
+        kina: { name: 'Kına', title: 'Kına gecemiz', sides: ['Gelin tarafı', 'Damat tarafı', 'Ortak'], couple: 'Gelin', extras: ['couple', 'dance', 'buffet'] },
+        kurumsal: { name: 'Kurumsal', title: 'Kurumsal davet', sides: ['Şirket', 'Konuk', 'Basın & diğer'], extras: ['stage', 'bar', 'buffet'] },
+        dogumgunu: { name: 'Doğum günü', title: 'Doğum günü planı', sides: ['Aile', 'Arkadaş', 'Diğer'], extras: ['cake', 'dance', 'photo'] },
+    };
+
+    const MENUS = ['Standart', 'Vejetaryen', 'Vegan', 'Çocuk menüsü', 'Glutensiz'];
+    const RSVP = { wait: 'Yanıt bekleniyor', yes: 'Geliyor', no: 'Gelmiyor' };
+
+    /* Mekanlar veri olarak tanımlıdır: yeni mekan eklemek için buraya bir kayıt yeterli. */
+    const VENUES = {
+        ruyapark: {
+            name: 'Rüya Park', w: 30, d: 44, fixed: true,
+            zones: [
+                { kind: 'lawn', x1: -13.5, z1: -12, x2: -3.5, z2: 22 },
+                { kind: 'plaza', x1: -3.5, z1: 2.5, x2: 4.5, z2: 15 },
+                { kind: 'lawn', x1: 0.5, z1: -10, x2: 12.5, z2: 2.5 },
+                { kind: 'lawn', x1: 4.5, z1: 2.5, x2: 12.5, z2: 22 },
+            ],
+            paths: [
+                { x1: -3.5, z1: -13, x2: 0.5, z2: 2.5 }, { x1: 0.5, z1: -13, x2: 12.5, z2: -10 }, { x1: -3, z1: -22, x2: 0, z2: -13 },
+                { x1: -15, z1: -12, x2: -13.5, z2: 22 }, { x1: -3.5, z1: 15, x2: 4.5, z2: 22 }, { x1: 12.5, z1: -22, x2: 15, z2: 22 },
+            ],
+            blocks: [[-3.1, 2.8], [4.2, 2.8], [-3.1, 14.7], [4.2, 14.7]].map(([x, z]) => ({ x1: x - 0.32, z1: z - 0.32, x2: x + 0.32, z2: z + 0.32 })),
+            marks: [
+                { t: 'building', x1: -19, z1: -22, x2: -15, z2: 22, name: 'Bina' },
+                { t: 'water', x1: 15, z1: -24, x2: 21, z2: 24, name: 'Göl' },
+                { t: 'ceremony', x1: -2.8, z1: 17.3, x2: 3.8, z2: 21.8, name: 'Tören alanı' },
+                { t: 'truss', x1: -3.1, z1: 2.8, x2: 4.2, z2: 14.7 },
+                { t: 'gazebo', x: 8.2, z: -16, r: 2.7, name: 'Kameriye' },
+                { t: 'door', x: -1.5, z: -22, name: 'Giriş' },
+                ...[[-9, -19], [-12.4, -14], [-6, -15.5], [3.4, -19.5], [4, -15.5], [11.2, -20.5]].map(([x, z], i) => ({ t: 'tree', x, z, r: 1 + (i % 3) * 0.2 })),
+            ],
+            head: { x: 0.5, z: 13, flip: true }, dance: { x: 0.5, z: 6.8 }, side: [[-2.5, 11.8], [3.4, 11.8], [0.5, 11]],
+        },
+        salon: { name: 'Salon', w: 26, d: 18 },
+        bahce: { name: 'Kır bahçesi', w: 34, d: 24, lawn: true },
+        ozel: { name: 'Kendi mekanım', w: 20, d: 14 },
+    };
+
+    let n = 0;
+    const uid = () => (Date.now().toString(36).slice(-6) + (n = (n + 1) % 1296).toString(36).padStart(2, '0') + Math.random().toString(36).slice(2, 5));
+    const r2 = (v) => Math.round(v * 100) / 100;
+    const low = (s) => String(s ?? '').trim().toLocaleLowerCase('tr-TR');
+    const collator = new Intl.Collator('tr', { numeric: true, sensitivity: 'base' });
+
+    /** Planın mekanını tam tanıma çevirir (alanlar, giriş, odak noktaları). */
+    function venueOf(plan) {
+        const id = VENUES[plan.venue?.id] ? plan.venue.id : 'salon';
+        const base = VENUES[id];
+        if (base.fixed) return { id, paths: [], blocks: [], marks: [], ...base };
+        const w = Math.max(6, Math.min(80, Number(plan.venue.w) || base.w));
+        const d = Math.max(6, Math.min(80, Number(plan.venue.d) || base.d));
+        return {
+            id, name: base.name, w, d, paths: [], blocks: [],
+            zones: [{ kind: base.lawn ? 'lawn' : 'floor', x1: -w / 2, z1: -d / 2, x2: w / 2, z2: d / 2 }],
+            marks: [{ t: 'door', x: 0, z: d / 2, name: 'Giriş', bottom: true }],
+            head: { x: 0, z: -d / 2 + 1.5 }, dance: { x: 0, z: -d / 2 + 6.2 }, side: [[-w * 0.2, -d / 2 + 1.5], [w * 0.2, -d / 2 + 1.5], [-w * 0.34, -d / 2 + 1.3], [w * 0.34, -d / 2 + 1.3]],
+        };
+    }
+
+    const isTable = (it) => !!TYPES[it.type]?.table;
+    const seatsOf = (it) => (isTable(it) ? it.seats ?? TYPES[it.type].seats : 0);
+
+    /** Masanın / öğenin kendi şekli (sandalyesiz) */
+    function shape(it) {
+        const s = seatsOf(it);
+        const T = TYPES[it.type];
+        switch (it.type) {
+            case 'round': return { r: Math.max(0.55, s * 0.09) };
+            case 'cocktail': return { r: 0.35 };
+            case 'long': return { w: Math.max(1.3, Math.ceil(s / 2) * 0.62), d: 0.9 };
+            case 'square': { const w = s <= 4 ? 0.95 : 1.5; return { w, d: w }; }
+            case 'couple': return { w: s * 0.75 + 0.3, d: 0.8 };
+            default: return T.round ? { r: T.round } : { w: it.w ?? T.w, d: it.d ?? T.d };
+        }
+    }
+
+    /** Koltukların masa merkezine göre yerleri (dönmemiş) */
+    function seatSpots(it) {
+        const s = seatsOf(it);
+        const g = shape(it);
+        if (!s) return [];
+        if (g.r) return Array.from({ length: s }, (_, i) => { const a = (i / s) * Math.PI * 2 - Math.PI / 2; return { x: Math.cos(a) * (g.r + CHAIR), z: Math.sin(a) * (g.r + CHAIR) }; });
+        const line = (k, side) => Array.from({ length: k }, (_, i) => {
+            const len = side % 2 ? g.d : g.w;
+            const o = ((i + 0.5) / k - 0.5) * len;
+            return [{ x: o, z: -g.d / 2 - CHAIR }, { x: g.w / 2 + CHAIR, z: o }, { x: -o, z: g.d / 2 + CHAIR }, { x: -g.w / 2 - CHAIR, z: -o }][side];
+        });
+        if (it.type === 'couple') return line(s, 0);
+        if (it.type === 'long') return [...line(Math.ceil(s / 2), 0), ...line(Math.floor(s / 2), 2)];
+        return [0, 2, 1, 3].flatMap((side, i) => line(Math.floor((s + 3 - i) / 4), side));
+    }
+
+    /* ---------- Çakışma ve sınırlar ---------- */
+    function foot(it) {
+        const g = shape(it);
+        const m = isTable(it) ? MARGIN : 0;
+        if (g.r) return { x: it.x, z: it.z, r: g.r + m, ex: g.r + m, ez: g.r + m };
+        const a = ((it.r || 0) * Math.PI) / 180;
+        const c = Math.cos(a);
+        const s = Math.sin(a);
+        const sx = it.type === 'long' ? 0.1 : it.type === 'couple' ? 0.1 : m;
+        const hw = g.w / 2 + sx;
+        const hd = g.d / 2 + m;
+        return { x: it.x, z: it.z, hw, hd, c, s, ex: Math.abs(c) * hw + Math.abs(s) * hd, ez: Math.abs(s) * hw + Math.abs(c) * hd };
+    }
+    const box = (b) => ({ x: (b.x1 + b.x2) / 2, z: (b.z1 + b.z2) / 2, hw: (b.x2 - b.x1) / 2, hd: (b.z2 - b.z1) / 2, c: 1, s: 0, ex: (b.x2 - b.x1) / 2, ez: (b.z2 - b.z1) / 2 });
+    function hit(a, b) {
+        const dx = b.x - a.x;
+        const dz = b.z - a.z;
+        if (Math.abs(dx) > a.ex + b.ex + GAP || Math.abs(dz) > a.ez + b.ez + GAP) return false;
+        if (a.r && b.r) return Math.hypot(dx, dz) < a.r + b.r + GAP;
+        if (a.r || b.r) {
+            const [o, q] = a.r ? [a, b] : [b, a];
+            const ux = o.x - q.x;
+            const uz = o.z - q.z;
+            const lx = ux * q.c + uz * q.s;
+            const lz = -ux * q.s + uz * q.c;
+            return Math.hypot(lx - Math.max(-q.hw, Math.min(q.hw, lx)), lz - Math.max(-q.hd, Math.min(q.hd, lz))) < o.r + GAP;
+        }
+        for (const [ax, az] of [[a.c, a.s], [-a.s, a.c], [b.c, b.s], [-b.s, b.c]]) {
+            const pr = (q) => q.hw * Math.abs(q.c * ax + q.s * az) + q.hd * Math.abs(-q.s * ax + q.c * az);
+            if (Math.abs(dx * ax + dz * az) >= pr(a) + pr(b) + GAP) return false;
+        }
+        return true;
+    }
+    function inside(f, zones) {
+        const pts = f.r
+            ? Array.from({ length: 12 }, (_, i) => [f.x + Math.cos((i * Math.PI) / 6) * f.r, f.z + Math.sin((i * Math.PI) / 6) * f.r])
+            : [-1, -0.33, 0.33, 1].flatMap((t) => [[t, -1], [t, 1], [-1, t], [1, t]]).map(([u, v]) => [f.x + u * f.hw * f.c - v * f.hd * f.s, f.z + u * f.hw * f.s + v * f.hd * f.c]);
+        return pts.every(([x, z]) => zones.some((q) => x >= q.x1 - 0.01 && x <= q.x2 + 0.01 && z >= q.z1 - 0.01 && z <= q.z2 + 0.01));
+    }
+    /** Öğe buraya sığıyor mu? (alan içinde, engelsiz, kimseyle çakışmıyor) */
+    function fits(it, items, venue, skip = null) {
+        const f = foot(it);
+        if (!inside(f, venue.zones) || venue.blocks.some((b) => hit(f, box(b)))) return false;
+        return !items.some((o) => o.id !== it.id && !skip?.has(o.id) && hit(f, foot(o)));
+    }
+    /** Verilen noktaya en yakın boş yer */
+    function freeSpot(it, items, venue, near) {
+        for (let ring = 0; ring <= 100; ring++) {
+            const k = ring ? ring * 8 : 1;
+            for (let i = 0; i < k; i++) {
+                const a = (i / k) * Math.PI * 2;
+                const p = { ...it, x: r2(near.x + Math.cos(a) * ring * 0.5), z: r2(near.z + Math.sin(a) * ring * 0.5) };
+                if (fits(p, items, venue)) return { x: p.x, z: p.z };
+            }
+        }
+        return null;
+    }
+
+    function nextLabel(items, type = 'round') {
+        if (type === 'couple') return 'Çift masası';
+        const pre = type === 'cocktail' ? 'Kokteyl' : 'Masa';
+        const used = new Set(items.map((i) => i.label));
+        let k = 1;
+        while (used.has(`${pre} ${k}`)) k++;
+        return `${pre} ${k}`;
+    }
+
+    /* ---------- Hazır düzen ---------- */
+    /**
+     * @param {{style?: 'round'|'long'|'cocktail', seats?: number}} opt
+     * @returns {object[]} hedef kişi sayısına ulaşana (ya da yer bitene) dek yerleştirilmiş öğeler
+     */
+    function autoLayout(plan, { style = 'round', seats = 10 } = {}) {
+        const V = venueOf(plan);
+        const E = EVENTS[plan.event] ?? EVENTS.dugun;
+        const out = [];
+        const put = (type, x, z, more = {}) => {
+            const it = { id: uid(), type, x: r2(x), z: r2(z), r: 0, label: TYPES[type].table ? '' : TYPES[type].name, ...more };
+            if (!fits(it, out, V)) return false;
+            out.push(it);
+            return true;
+        };
+        const sides = [...V.side];
+        for (const type of E.extras) {
+            if (type === 'couple') put('couple', V.head.x, V.head.z, { label: E.couple, r: V.head.flip ? 180 : 0 });
+            else if (type === 'stage') put('stage', V.head.x, V.head.z + (V.head.flip ? 0 : 0.3));
+            else if (type === 'dance') [6, 5, 4].some((s) => put('dance', V.dance.x, V.dance.z - (6 - s) / 2, { w: s, d: s }));
+            else while (sides.length && !put(type, ...sides.shift())) { /* sıradaki yeri dene */ }
+        }
+        const main = style === 'long' ? { type: 'long', seats: Math.max(8, seats) } : { type: 'round', seats };
+        const fill = (proto, want) => {
+            const f = foot({ ...proto, x: 0, z: 0, r: proto.r || 0 });
+            const aisle = proto.type === 'cocktail' ? 0.5 : 0.45;
+            const spots = [];
+            for (const zone of V.zones.filter((q) => q.kind !== 'plaza')) {
+                const axis = (a, b, e) => {
+                    const room = b - a - 2 * e - 0.2;
+                    if (room < 0) return [];
+                    const step = 2 * e + aisle;
+                    const k = Math.floor(room / step + 1e-6) + 1;
+                    const s = k > 1 ? Math.min(step * 1.2, room / (k - 1)) : 0;
+                    return Array.from({ length: k }, (_, i) => (a + b) / 2 + (i - (k - 1) / 2) * s);
+                };
+                for (const x of axis(zone.x1, zone.x2, f.ex)) for (const z of axis(zone.z1, zone.z2, f.ez)) spots.push({ x, z });
+            }
+            const c = V.dance;
+            spots.sort((a, b) => Math.hypot(a.x - c.x, a.z - c.z) - Math.hypot(b.x - c.x, b.z - c.z) || a.x - b.x);
+            let got = 0;
+            for (const p of spots) {
+                if (got >= want) break;
+                if (put(proto.type, p.x, p.z, { seats: proto.seats, r: proto.r || 0 })) got += proto.seats;
+            }
+            return got;
+        };
+        if (style === 'cocktail') {
+            const sit = fill(main, Math.round(plan.target * 0.4));
+            fill({ type: 'cocktail', seats: 4 }, plan.target - sit);
+        } else fill(main, plan.target);
+        return number(out);
+    }
+
+    /** Masaları soldan sağa, yukarıdan aşağı sırayla numaralar */
+    function number(items) {
+        const rows = items.filter((i) => isTable(i) && !i.label).sort((a, b) => Math.round(a.z / 1.6) - Math.round(b.z / 1.6) || a.x - b.x);
+        for (const it of rows) it.label = nextLabel(items, it.type);
+        return items;
+    }
+
+    const maxCache = new Map();
+    /** Bu mekan + etkinlik + düzenle en fazla kaç kişi sığar */
+    function capacity(plan, opt = {}) {
+        const key = JSON.stringify([plan.venue, plan.event, opt]);
+        if (!maxCache.has(key)) maxCache.set(key, stats({ ...plan, guests: [], items: autoLayout({ ...plan, target: 5000 }, opt) }).main);
+        return maxCache.get(key);
+    }
+
+    /* ---------- Davetliler ---------- */
+    function clean(plan) {
+        const cap = new Map(plan.items.map((i) => [i.id, seatsOf(i)]));
+        const taken = new Set();
+        let lost = 0;
+        for (const g of plan.guests) {
+            if (!g.t) continue;
+            const key = `${g.t}:${g.s}`;
+            if (g.rsvp === 'no' || !(g.s >= 0 && g.s < (cap.get(g.t) ?? 0)) || taken.has(key)) {
+                g.t = '';
+                g.s = -1;
+                lost++;
+            } else taken.add(key);
+        }
+        return lost;
+    }
+    function seatMap(plan) {
+        const map = new Map(plan.items.filter(isTable).map((i) => [i.id, new Array(seatsOf(i)).fill(null)]));
+        for (const g of plan.guests) if (g.t && map.get(g.t)) map.get(g.t)[g.s] = g;
+        return map;
+    }
+    /** Davetlileri masaya oturtur. Tek kişi dolu koltuğa bırakılırsa yer değiştirir. @returns yerleşen sayısı */
+    function seat(plan, ids, tableId, at = null) {
+        const arr = seatMap(plan).get(tableId);
+        if (!arr) return 0;
+        let done = 0;
+        for (const id of ids) {
+            const g = plan.guests.find((x) => x.id === id);
+            if (!g || g.rsvp === 'no') continue;
+            if (g.t === tableId && at == null) { done++; continue; }
+            let s = at != null && ids.length === 1 ? at : arr.findIndex((x) => !x);
+            if (at != null && ids.length > 1 && !arr[at + done] && at + done < arr.length) s = at + done;
+            if (s < 0 || s >= arr.length) break;
+            const other = arr[s];
+            if (other && other !== g) { other.t = g.t; other.s = g.s; }
+            if (g.t === tableId) arr[g.s] = other && other !== g ? other : null;
+            g.t = tableId;
+            g.s = s;
+            arr[s] = g;
+            done++;
+        }
+        return done;
+    }
+    /** Düzen yeniden kurulunca herkesi aynı adlı masaya taşır. @returns açıkta kalan sayısı */
+    function replaceItems(plan, items) {
+        const old = new Map(plan.items.map((i) => [i.id, i.label]));
+        const now = new Map(items.filter(isTable).map((i) => [i.label, i.id]));
+        plan.items = items;
+        const before = plan.guests.filter((g) => g.t).length;
+        const moved = plan.guests.filter((g) => g.t).map((g) => ({ g, to: now.get(old.get(g.t)), s: g.s }));
+        for (const { g } of moved) { g.t = ''; g.s = -1; }
+        for (const { g, to } of moved) if (to) seat(plan, [g.id], to);
+        return before - plan.guests.filter((g) => g.t).length;
+    }
+    /** Grupları bölmeden, aynı tarafı aynı masalarda tutarak masasızları yerleştirir. */
+    function autoSeat(plan) {
+        const map = seatMap(plan);
+        const sides = new Map([...map].map(([id, a]) => [id, new Set(a.filter(Boolean).map((g) => g.side))]));
+        const left = plan.items.filter((i) => isTable(i) && i.type !== 'couple').sort((a, b) => (a.type === 'cocktail') - (b.type === 'cocktail') || collator.compare(a.label, b.label)).map((i) => i.id);
+        const free = (id) => map.get(id).filter((x) => !x).length;
+        const groups = new Map();
+        for (const g of plan.guests) {
+            if (g.t || g.rsvp === 'no') continue;
+            const key = g.group ? `${g.side}|${low(g.group)}` : `${g.side}|#${g.id}`;
+            groups.set(key, [...(groups.get(key) ?? []), g]);
+        }
+        let placed = 0;
+        let split = 0;
+        const take = (id, list) => {
+            const arr = map.get(id);
+            for (let i = 0; i < arr.length && list.length; i++) if (!arr[i]) { const g = list.shift(); arr[i] = g; g.t = id; g.s = i; sides.get(id).add(g.side); placed++; }
+        };
+        for (const list of [...groups.values()].sort((a, b) => b.length - a.length || a[0].side - b[0].side)) {
+            const all = [...list];
+            while (list.length) {
+                const open = left.filter((id) => free(id) > 0);
+                if (!open.length) break;
+                const whole = open.filter((id) => free(id) >= list.length);
+                const mixed = (id) => ([...sides.get(id)].some((s) => s !== list[0].side) ? 50 : 0);
+                const id = whole.length
+                    ? whole.reduce((b, t) => (free(t) + mixed(t) < free(b) + mixed(b) ? t : b))
+                    : open.reduce((b, t) => (free(t) > free(b) ? t : b));
+                take(id, list);
+            }
+            if (all.length > 1 && new Set(all.map((g) => g.t).filter(Boolean)).size > 1) split++;
+        }
+        return { placed, open: plan.guests.filter((g) => !g.t && g.rsvp !== 'no').length, split };
+    }
+
+    function stats(plan) {
+        const tables = plan.items.filter(isTable);
+        const coming = plan.guests.filter((g) => g.rsvp !== 'no');
+        const all = tables.reduce((s, i) => s + seatsOf(i), 0);
+        const menus = {};
+        for (const g of coming) menus[g.menu || MENUS[0]] = (menus[g.menu || MENUS[0]] ?? 0) + 1;
+        return {
+            tables: tables.filter((i) => i.type !== 'couple').length,
+            seats: all,
+            main: tables.filter((i) => i.type !== 'couple').reduce((s, i) => s + seatsOf(i), 0),
+            guests: coming.length, seated: coming.filter((g) => g.t).length, out: plan.guests.length - coming.length, menus,
+        };
+    }
+
+    /* ---------- Liste okuma ---------- */
+    const SIDE_WORDS = [['gelin', 'kız', 'kiz', 'şirket', 'aile', 'aile tarafı'], ['damat', 'erkek', 'konuk', 'arkadaş'], ['ortak', 'basın', 'diğer']];
+    function sideFrom(text, event) {
+        const v = low(text).replace(/\s*taraf[ıi]$/, '');
+        if (!v) return -1;
+        const own = (EVENTS[event] ?? EVENTS.dugun).sides.findIndex((s) => low(s).replace(/\s*taraf[ıi]$/, '') === v);
+        if (own >= 0) return own;
+        const strict = ['dugun', 'nisan', 'kina', undefined].includes(event) ? ['gelin', 'kız', 'kiz', 'damat', 'erkek', 'ortak'] : null;
+        return SIDE_WORDS.findIndex((l) => l.includes(v) && (!strict || strict.includes(v)));
+    }
+    const menuFrom = (t) => { const v = low(t); return v ? MENUS.find((m) => low(m) === v || low(m).split(' ')[0] === v) : null; };
+    const COLS = { name: /^(ad|isim|ad[ıi]?\s*soyad[ıi]?|davetli|name)$/, last: /^soyad[ıi]?$/, side: /^taraf$/, group: /^grup$/, menu: /^men[üu]$/, tel: /^(tel|telefon|gsm|cep)$/, note: /^not$/, table: /^masa$/ };
+
+    /** "Ayşe Yılmaz; Aile; Kız tarafı", "Ahmet Can +2", Excel sütunları ya da başlıklı CSV okur. */
+    function parseList(text, event) {
+        const rows = String(text).replace(/^﻿/, '').split(/\r?\n/).map((l) => l.trim()).filter(Boolean)
+            .map((l) => l.split(/\t|;|\||,/).map((c) => c.trim().replace(/^"|"$/g, '').replace(/^'(?=[=+\-@])/, '')));
+        if (!rows.length) return [];
+        let head = null;
+        const first = rows[0].map((c) => Object.keys(COLS).find((k) => COLS[k].test(low(c))));
+        if (first.includes('name')) { head = first; rows.shift(); }
+        const out = [];
+        for (const cells of rows) {
+            const g = { name: '', side: 2, group: '', tel: '', menu: '', note: '', table: '' };
+            if (head) {
+                head.forEach((k, i) => {
+                    const v = cells[i];
+                    if (!k || !v) return;
+                    if (k === 'last') g.name += ` ${v}`;
+                    else if (k === 'side') g.side = Math.max(0, sideFrom(v, event) < 0 ? 2 : sideFrom(v, event));
+                    else if (k === 'menu') g.menu = menuFrom(v) ?? '';
+                    else g[k] = v;
+                });
+            } else {
+                g.name = cells.shift().replace(/^(\d+\s*[.)-]|[-*•])\s*/, '');
+                const one = (s) => /^[\p{L}'-]+$/u.test(s);
+                if (cells.length > 1 && one(g.name) && one(cells[0]) && sideFrom(cells[0], event) < 0 && !menuFrom(cells[0])) g.name += ` ${cells.shift()}`;
+                for (const c of cells) {
+                    if (!c) continue;
+                    if (sideFrom(c, event) >= 0) g.side = sideFrom(c, event);
+                    else if (/^\+?[\d\s()/-]{10,}$/.test(c)) g.tel = c;
+                    else if (menuFrom(c)) g.menu = menuFrom(c);
+                    else if (!g.group) g.group = c;
+                    else g.note = g.note ? `${g.note}, ${c}` : c;
+                }
+            }
+            let extra = 0;
+            g.name = g.name.replace(/\s*(?:\+\s*(\d{1,2})|\(?\s*(\d{1,2})\s*kişi(?:lik)?\s*\)?)\s*$/i, (_, p, t) => { extra = p ? +p : Math.max(0, t - 1); return ''; }).replace(/\s+/g, ' ').trim().slice(0, 80);
+            if (g.name.length < 2) continue;
+            g.group = g.group.slice(0, 40);
+            if (extra && !g.group) g.group = g.name;
+            out.push(g);
+            for (let i = 1; i <= Math.min(extra, 20); i++) out.push({ ...g, name: `${g.name} +${i}`, tel: '', note: '', menu: '' });
+        }
+        return out;
+    }
+    const guest = (g) => ({ id: uid(), name: g.name, side: [0, 1, 2].includes(g.side) ? g.side : 2, group: g.group || '', tel: g.tel || '', menu: MENUS.includes(g.menu) && g.menu !== MENUS[0] ? g.menu : '', rsvp: RSVP[g.rsvp] ? g.rsvp : 'wait', note: g.note || '', t: '', s: -1 });
+
+    function toCsv(plan) {
+        const cell = (v) => { let s = String(v ?? ''); if (/^[=+\-@]/.test(s)) s = `'${s}`; return /[;"\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
+        const E = EVENTS[plan.event];
+        const label = new Map(plan.items.map((i) => [i.id, i.label]));
+        const rows = [...plan.guests].sort((a, b) => collator.compare(label.get(a.t) || 'zz', label.get(b.t) || 'zz') || a.s - b.s || collator.compare(a.name, b.name));
+        return '﻿' + [['Masa', 'Koltuk', 'Ad Soyad', 'Taraf', 'Grup', 'Telefon', 'Menü', 'Katılım', 'Not'], ...rows.map((g) => [label.get(g.t) ?? '', g.t ? g.s + 1 : '', g.name, E.sides[g.side], g.group, g.tel, g.menu || MENUS[0], RSVP[g.rsvp], g.note])]
+            .map((r) => r.map(cell).join(';')).join('\r\n');
+    }
+
+    /* ---------- Plan oluşturma ve dışarıdan gelen veriyi temizleme ---------- */
+    function newPlan({ event = 'dugun', venue = { id: 'ruyapark' }, target = 160, date = '', title = '', ...opt } = {}) {
+        const plan = { v: 1, id: uid(), title: title || EVENTS[event].title, event, date, target, venue: { ...venue }, items: [], guests: [], at: Date.now() };
+        plan.items = autoLayout(plan, opt);
+        return plan;
+    }
+    function sanitize(raw) {
+        if (!raw || typeof raw !== 'object' || !Array.isArray(raw.items)) return null;
+        const str = (v, k) => (typeof v === 'string' ? v.slice(0, k) : '');
+        const num = (v, a, b, d) => (Number.isFinite(+v) && v !== null && v !== '' ? Math.max(a, Math.min(b, +v)) : d);
+        const id = (v) => (typeof v === 'string' && /^[\w-]{1,24}$/.test(v) ? v : uid());
+        const event = Object.hasOwn(EVENTS, raw.event) ? raw.event : 'dugun';
+        const vid = Object.hasOwn(VENUES, raw.venue?.id) ? raw.venue.id : 'salon';
+        const plan = {
+            v: 1, id: id(raw.id), title: str(raw.title, 80) || EVENTS[event].title, event, date: /^\d{4}-\d\d-\d\d$/.test(raw.date) ? raw.date : '',
+            target: num(raw.target, 2, 2000, 100), venue: VENUES[vid].fixed ? { id: vid } : { id: vid, w: num(raw.venue.w, 6, 80, VENUES[vid].w), d: num(raw.venue.d, 6, 80, VENUES[vid].d) },
+            items: [], guests: [], at: num(raw.at, 0, 9e15, Date.now()),
+        };
+        const seen = new Set();
+        for (const i of raw.items.slice(0, 600)) {
+            if (!i || !Object.hasOwn(TYPES, i.type)) continue;
+            const T = TYPES[i.type];
+            const it = { id: id(i.id), type: i.type, x: num(i.x, -60, 60, 0), z: num(i.z, -60, 60, 0), r: num(i.r, -360, 360, 0), label: str(i.label, 30) };
+            if (seen.has(it.id)) it.id = uid();
+            seen.add(it.id);
+            if (T.table) it.seats = Math.round(num(i.seats, T.min, T.max, T.seats));
+            else if (T.w) { it.w = num(i.w, T.min, T.max, T.w); it.d = num(i.d, 0.5, T.max, T.d); }
+            if (i.color) it.color = Math.round(num(i.color, 0, 5, 0));
+            if (i.note) it.note = str(i.note, 400);
+            plan.items.push(it);
+        }
+        const gs = new Set();
+        for (const g of (Array.isArray(raw.guests) ? raw.guests : []).slice(0, 2000)) {
+            const name = str(g?.name, 80).trim();
+            if (!name) continue;
+            const o = { ...guest({ ...g, name, group: str(g.group, 40), tel: str(g.tel, 30), note: str(g.note, 300) }), id: id(g.id), t: str(g.t, 24), s: Number.isInteger(g.s) ? g.s : -1 };
+            if (gs.has(o.id)) o.id = uid();
+            gs.add(o.id);
+            plan.guests.push(o);
+        }
+        clean(plan);
+        return plan;
+    }
+
+    return { TYPES, EVENTS, VENUES, MENUS, RSVP, uid, r2, low, collator, venueOf, isTable, seatsOf, shape, seatSpots, foot, fits, freeSpot, nextLabel, autoLayout, capacity, clean, seatMap, seat, replaceItems, autoSeat, stats, sideFrom, parseList, guest, toCsv, newPlan, sanitize };
+});
+</script>
+<script>
+/**
+ * Plan çizimi: planı SVG metnine çevirir (ekran, görsel ve yazdırma aynı çizimi kullanır).
+ * 1 metre = 100 birim. Yakınlaştıkça ayrıntı artar: z0 numara, z1 baş harf ve doluluk, z2 isimler.
+ */
+(function (root) {
+    'use strict';
+    const C = root.Core;
+    const U = 100;
+    const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+    const f = (v) => Math.round(v * U * 10) / 10;
+    const COLORS = ['', '#ffd9e2', '#d8e6ff', '#ffeab8', '#d5f0dc', '#e7dcfb'];
+
+    const CSS = `
+.b{font-family:Figtree,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-rendering:geometricPrecision}
+.b text{fill:#2a1330;text-anchor:middle;dominant-baseline:central;font-weight:700;pointer-events:none;user-select:none;-webkit-user-select:none}
+.floor{fill:#fbf6ee;stroke:#3a2140;stroke-width:16}.lawn{fill:#cfe6ae}.lawn2{fill:#c3dda0}.plaza{fill:#fffdf8;stroke:#e4d6bd;stroke-width:5}.path{fill:#f3ece0}.ground{fill:#b6d18f}
+.bld{fill:#e3cfb4}.bld2{fill:#d3ba99}.water{fill:#9ed6e8}.wave{fill:none;stroke:#c9ebf4;stroke-width:9;stroke-linecap:round}
+.truss{fill:none;stroke:#57485c;stroke-width:9;stroke-dasharray:24 12;opacity:.45}.post{fill:#57485c}
+.tree1{fill:#6fa452}.tree2{fill:#8cbd69}.tree3{fill:#a9d086}.stone{fill:#fffdf8;stroke:#cdbb9a;stroke-width:6}
+.b .ml{fill:#6b5a3c;font-size:62px;font-weight:600;opacity:.8}.door{fill:#fff;stroke:#3a2140;stroke-width:8}
+.sh{fill:#2a1330;opacity:.13}.cloth{fill:#fff;stroke:#cbbccf;stroke-width:4}.seat circle{fill:#fff;stroke:#b7a6bc;stroke-width:4}
+.seat.s0 circle{fill:#f0447a;stroke:#c81e58}.seat.s1 circle{fill:#3b82e8;stroke:#1f5fbd}.seat.s2 circle{fill:#f6b21b;stroke:#c98700}
+.b .seat text{font-size:19px;fill:#fff}.b .seat.s2 text{fill:#3b2600}.b .seat .nm,.b .seat.s2 .nm{font-size:13.5px;fill:#2a1330;font-weight:650;stroke:#fff;stroke-width:4px;paint-order:stroke}
+.b .no{font-size:52px}.b .ct{font-size:25px;font-weight:600;fill:#7d6a83}.b .lb{font-size:25px}
+.z0 .no{font-size:88px;transform:translateY(14px)}.z0 .cocktail .no{transform:none;font-size:60px}.z0 .ct,.z0 .seat text,.z0 .lb.sm,.z1 .seat .nm{display:none}.z0 .lb{font-size:40px}
+.full .ct{fill:#16804a}
+.danceb{fill:#4b2a56}.dancew{fill:#7a4d88}.b .ondark{fill:#fff}.obj{fill:#fff;stroke:#3a2140;stroke-width:6}.wood{fill:#d9a871;stroke:#8d5f33;stroke-width:6}.plank{stroke:#b98450;stroke-width:3}.dark{fill:#3a2140}.disc{fill:#f6b21b}.pink{fill:#f0447a}.pink2{fill:#ffb3c8}.cream{fill:#fff1e2;stroke:#e5b98f;stroke-width:4}
+`;
+
+    function tree(x, z, r) {
+        return `<g transform="translate(${f(x)} ${f(z)})"><circle class="sh" cx="14" cy="18" r="${f(r)}"/><circle class="tree1" r="${f(r)}"/><circle class="tree2" cx="${f(-r * 0.15)}" cy="${f(-r * 0.15)}" r="${f(r * 0.72)}"/><circle class="tree3" cx="${f(-r * 0.25)}" cy="${f(-r * 0.28)}" r="${f(r * 0.38)}"/></g>`;
+    }
+    const rect = (q, c, rx = 0) => `<rect class="${c}" x="${f(q.x1)}" y="${f(q.z1)}" width="${f(q.x2 - q.x1)}" height="${f(q.z2 - q.z1)}"${rx ? ` rx="${rx}"` : ''}/>`;
+
+    function venue(V) {
+        const { w, d } = V;
+        let s = '';
+        const stripes = (q) => { let o = ''; for (let z = q.z1; z < q.z2 - 0.01; z += 4) o += rect({ ...q, z1: z + 2 > q.z2 ? q.z2 : z + 2, z2: Math.min(q.z2, z + 4) }, 'lawn2'); return o; };
+        if (V.fixed) s += rect({ x1: -w / 2, z1: -d / 2, x2: w / 2, z2: d / 2 }, 'ground');
+        for (const p of V.paths) s += rect(p, 'path');
+        for (const q of V.zones) s += q.kind === 'lawn' ? rect(q, 'lawn') + stripes(q) : rect(q, q.kind === 'plaza' ? 'plaza' : 'floor');
+        if (!V.fixed && V.zones[0].kind === 'lawn') s += `<rect x="${f(-w / 2)}" y="${f(-d / 2)}" width="${f(w)}" height="${f(d)}" fill="none" stroke="#6fa452" stroke-width="16"/>`;
+        for (const m of V.marks) {
+            const cx = m.x1 != null ? (m.x1 + m.x2) / 2 : m.x;
+            const cz = m.z1 != null ? (m.z1 + m.z2) / 2 : m.z;
+            const label = (cls = 'ml', rot = 0, dy = 0) => `<text class="${cls}" transform="translate(${f(cx)} ${f(cz + dy)}) rotate(${rot})">${esc(m.name)}</text>`;
+            if (m.t === 'building') s += rect(m, 'bld') + rect({ ...m, x1: m.x2 - 0.7 }, 'bld2') + label('ml', -90);
+            else if (m.t === 'water') {
+                s += rect(m, 'water');
+                for (let z = m.z1 + 2; z < m.z2 - 1; z += 3.2) { const x = m.x1 + 1 + ((z * 7) % 3); s += `<path class="wave" d="M${f(x)} ${f(z)}q25 -22 50 0t50 0t50 0"/>`; }
+                s += label('ml', 90);
+            } else if (m.t === 'ceremony') {
+                s += rect(m, 'stone', 12) + rect({ x1: m.x1 + 0.5, x2: m.x2 - 0.5, z1: m.z1 + 0.5, z2: m.z2 - 0.5 }, 'stone', 12);
+                for (const x of [m.x1 + 0.9, m.x2 - 0.9]) for (const z of [m.z1 + 0.9, m.z2 - 0.9]) s += `<circle class="pink2" cx="${f(x)}" cy="${f(z)}" r="34"/><circle class="pink" cx="${f(x)}" cy="${f(z)}" r="17"/>`;
+                s += label();
+            } else if (m.t === 'truss') s += rect(m, 'truss') + `<path class="truss" d="M${f(m.x1)} ${f(m.z1)}L${f(m.x2)} ${f(m.z2)}M${f(m.x2)} ${f(m.z1)}L${f(m.x1)} ${f(m.z2)}"/>` + [[m.x1, m.z1], [m.x2, m.z1], [m.x1, m.z2], [m.x2, m.z2]].map(([x, z]) => `<rect class="post" x="${f(x) - 20}" y="${f(z) - 20}" width="40" height="40" rx="6"/>`).join('');
+            else if (m.t === 'gazebo') {
+                s += `<circle class="stone" cx="${f(m.x)}" cy="${f(m.z)}" r="${f(m.r)}"/><path class="truss" d="${[0, 1, 2, 3].map((i) => { const a = (i * Math.PI) / 4; const X = Math.cos(a) * m.r * U; const Y = Math.sin(a) * m.r * U; return `M${f(m.x) - X} ${f(m.z) - Y}l${2 * X} ${2 * Y}`; }).join('')}"/>` + label('ml', 0, m.r + 0.6);
+            } else if (m.t === 'door') s += `<rect class="door" x="${f(m.x) - 100}" y="${f(m.z) - 12}" width="200" height="24" rx="8"/><text class="ml" x="${f(m.x)}" y="${f(m.z + (m.z > 0 ? 0.65 : -0.65))}">${esc(m.name)}</text>`;
+            else if (m.t === 'tree') s += tree(m.x, m.z, m.r);
+        }
+        return s;
+    }
+
+    const initials = (n) => { const p = n.trim().split(/\s+/); if (/^\+\d/.test(p[p.length - 1])) return p[p.length - 1]; return (p[0][0] + (p.length > 1 ? p[p.length - 1][0] : '')).toLocaleUpperCase('tr-TR'); };
+    const first = (n) => { const w = n.trim().split(/\s+/); const t = /^\+\d/.test(w[w.length - 1]) ? `${w[0].slice(0, 6)} ${w[w.length - 1]}` : w[0]; return t.length > 9 ? `${t.slice(0, 8)}.` : t; };
+
+    function outline(it, pad = 0) {
+        const g = C.shape(it);
+        return g.r ? `<circle r="${f(g.r + pad)}"/>` : `<rect x="${f(-g.w / 2 - pad)}" y="${f(-g.d / 2 - pad)}" width="${f(g.w + 2 * pad)}" height="${f(g.d + 2 * pad)}" rx="${pad ? 24 : 8}"/>`;
+    }
+
+    function object(it) {
+        const g = C.shape(it);
+        const W = g.w * U;
+        const D = g.d * U;
+        const R = (x, y, w, h, c, rx = 8) => `<rect class="${c}" x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}"/>`;
+        switch (it.type) {
+            case 'dance': {
+                const nx = Math.max(2, Math.round(g.w));
+                const nz = Math.max(2, Math.round(g.d));
+                let s = R(-W / 2, -D / 2, W, D, 'danceb', 10);
+                for (let i = 0; i < nx; i++) for (let j = i % 2; j < nz; j += 2) s += R(-W / 2 + (i * W) / nx, -D / 2 + (j * D) / nz, W / nx, D / nz, 'dancew', 0);
+                return s;
+            }
+            case 'stage': return R(-W / 2, -D / 2, W, D, 'wood') + Array.from({ length: Math.floor(g.d / 0.5) - 1 }, (_, i) => `<path class="plank" d="M${-W / 2 + 4} ${-D / 2 + (i + 1) * 50}h${W - 8}"/>`).join('');
+            case 'dj': return R(-W / 2, -D / 2, W, D, 'dark', 12) + [-1, 1].map((k) => `<circle class="disc" cx="${k * W * 0.27}" r="${D * 0.3}"/><circle class="dark" cx="${k * W * 0.27}" r="${D * 0.08}"/>`).join('');
+            case 'bar': return R(-W / 2, -D / 2, W, D, 'dark', 16) + R(-W / 2 + 10, -D / 2 + 10, W - 20, D - 34, 'wood', 8);
+            case 'buffet': return R(-W / 2, -D / 2, W, D, 'obj') + Array.from({ length: Math.max(1, Math.floor(g.w / 0.8)) }, (_, i, a) => `<circle class="${i % 2 ? 'pink2' : 'disc'}" cx="${-W / 2 + (i + 0.5) * (W / Math.max(1, Math.floor(g.w / 0.8)))}" r="26"/>`).join('');
+            case 'photo': return R(-W / 2, -D / 2, W, D, 'cream') + R(-W / 2, -D / 2, W, 22, 'pink', 6);
+            case 'arch': return Array.from({ length: Math.max(3, Math.round(g.w / 0.3)) }, (_, i, a) => { const k = Math.max(3, Math.round(g.w / 0.3)); return `<circle class="${i % 2 ? 'pink2' : 'pink'}" cx="${-W / 2 + (i + 0.5) * (W / k)}" cy="${i % 2 ? 8 : -6}" r="24"/>`; }).join('');
+            case 'cake': return '<circle class="cream" r="60"/><circle class="pink2" r="42"/><circle class="cream" r="26"/><circle class="pink" r="10"/>';
+            default: return `<circle class="tree1" r="45"/><circle class="tree2" cx="-6" cy="-6" r="32"/><circle class="tree3" cx="-11" cy="-12" r="16"/>`;
+        }
+    }
+
+    function item(it, arr, cls = '') {
+        const rot = `transform="rotate(${it.r || 0})"`;
+        const pos = `transform="translate(${f(it.x)} ${f(it.z)})"`;
+        if (!C.isTable(it)) {
+            const g = C.shape(it);
+            const big = (g.w ?? 0) >= 2.8 && g.d >= 2;
+            const ez = C.foot(it).ez;
+            return `<g class="it obj-it ${cls}" data-id="${esc(it.id)}" ${pos}><g class="hl" ${rot}>${outline(it, 0.15)}</g><g ${rot}>${object(it)}</g><text class="lb ${big ? (it.type === 'dance' ? 'ondark' : '') : 'sm'}" y="${big ? 0 : f(ez) + 20}">${esc(it.label || C.TYPES[it.type].name)}</text></g>`;
+        }
+        const a = ((it.r || 0) * Math.PI) / 180;
+        const c = Math.cos(a);
+        const s = Math.sin(a);
+        const R = it.type === 'cocktail' ? 15 : 22;
+        const seats = C.seatSpots(it).map((p, i) => {
+            const g = arr?.[i];
+            const x = f(p.x * c - p.z * s);
+            const y = f(p.x * s + p.z * c);
+            return `<g class="seat${g ? ` s${g.side}` : ''}" data-seat="${i}"${g ? ` data-g="${esc(g.id)}"` : ''} transform="translate(${x} ${y})"><circle r="${R}"/>${g ? `<text>${esc(initials(g.name))}</text><text class="nm" y="${R + 9}">${esc(first(g.name))}</text>` : ''}</g>`;
+        }).join('');
+        const used = arr ? arr.filter(Boolean).length : 0;
+        const num = /^(?:Masa|Kokteyl) (\d+)$/.exec(it.label);
+        const small = it.type === 'cocktail';
+        const size = num ? (small ? 36 : 0) : Math.min(34, (C.shape(it).w ?? C.shape(it).r * 1.8) * U * 1.5 / Math.max(5, it.label.length));
+        const label = `<text class="no" ${size ? `style="font-size:${Math.round(size)}px"` : ''} y="${small ? 0 : -13}">${esc(num ? num[1] : it.label)}</text>${small ? '' : `<text class="ct" y="31">${used}/${arr?.length ?? C.seatsOf(it)}</text>`}`;
+        return `<g class="it table ${it.type} ${used && used === arr.length ? 'full ' : ''}${cls}" data-id="${esc(it.id)}" tabindex="0" role="button" aria-label="${esc(it.label)}, ${used} / ${C.seatsOf(it)} dolu" ${pos}><g class="hl" ${rot}>${outline(it, 0.6)}</g><g transform="translate(6 10) rotate(${it.r || 0})" class="sh">${outline(it)}</g><g class="cloth" ${rot}${it.color ? ` style="fill:${COLORS[it.color]}"` : ''}>${outline(it)}</g>${seats}${label}</g>`;
+    }
+
+    function world(plan, cls = () => '') {
+        const map = C.seatMap(plan);
+        const order = [...plan.items].sort((a, b) => C.isTable(a) - C.isTable(b));
+        return `<g class="venue">${venue(C.venueOf(plan))}</g><g class="items">${order.map((it) => item(it, map.get(it.id), cls(it))).join('')}</g><g class="over"></g>`;
+    }
+    /** Çizimin sınırları (metre) */
+    function bounds(plan) {
+        const V = C.venueOf(plan);
+        const b = { x1: -V.w / 2 - 1, z1: -V.d / 2 - 1.2, x2: V.w / 2 + 1, z2: V.d / 2 + 1.2 };
+        if (V.fixed) { b.x1 -= 2; b.x2 += 2; }
+        return b;
+    }
+    /** Tek başına açılabilen SVG (görsel indirme, yazdırma) */
+    function standalone(plan, { width = 2400, zoom = 'z1', bg = '#ffffff' } = {}) {
+        const b = bounds(plan);
+        const w = b.x2 - b.x1;
+        const h = b.z2 - b.z1;
+        return `<svg xmlns="http://www.w3.org/2000/svg" class="b ${zoom}" width="${width}" height="${Math.round((width * h) / w)}" viewBox="${f(b.x1)} ${f(b.z1)} ${f(w)} ${f(h)}"><style>${CSS}.hl{display:none}</style><rect x="${f(b.x1)}" y="${f(b.z1)}" width="${f(w)}" height="${f(h)}" fill="${bg}"/>${world(plan)}</svg>`;
+    }
+    /** Katalog simgesi */
+    function icon(type) {
+        const it = { id: 'i', type, x: 0, z: 0, r: 0, label: '' };
+        const e = C.foot(it);
+        const k = Math.max(e.ex, e.ez, 0.75) * U * 1.08;
+        return `<svg class="b z0" viewBox="${-k} ${-k} ${2 * k} ${2 * k}" aria-hidden="true"><g class="ic">${item(it, C.isTable(it) ? new Array(C.seatsOf(it)).fill(null) : null).replace(/<text.*?<\/text>/g, '').replace(/ (tabindex|role|aria-label|data-id)="[^"]*"/g, '')}</g></svg>`;
+    }
+
+    root.Board = { U, CSS, COLORS, esc, initials, world, bounds, standalone, icon };
+})(self);
+</script>
+<script>
+/** Önizleme için deneme sunucusu: api/index.php ile aynı işlemler, veriler yalnızca bu tarayıcıda. Gerçek sürümde kullanılmaz. */
+(function (root) {
+    'use strict';
+    const C = root.Core;
+    const KEY = 'rw.demo.v1';
+    const fail = (status, m) => { throw Object.assign(new Error(m), { status }); };
+    const copy = (v) => JSON.parse(JSON.stringify(v));
+    const now = () => Math.floor(Date.now() / 1000);
+    let d = null;
+    try { d = JSON.parse(localStorage.getItem(KEY)); } catch { /* boş */ }
+    if (!d?.users) {
+        const A = ['Ayşe', 'Mehmet', 'Zeynep', 'Ali', 'Fatma', 'Can', 'Elif', 'Murat', 'Selin', 'Emre', 'Derya', 'Hakan', 'Ece', 'Burak', 'Nur', 'Okan', 'Defne', 'Kaan', 'İrem', 'Tolga'];
+        const G = [['Yılmaz ailesi', 0, 'Yılmaz', 8], ['Teyzemler', 0, 'Arslan', 6], ['Üniversite', 0, '', 9], ['Demir ailesi', 1, 'Demir', 9], ['Amcamlar', 1, 'Koç', 7], ['Halı saha', 1, '', 8], ['İş arkadaşları', 2, '', 10], ['Komşular', 2, '', 6], ['Kaya ailesi', 1, 'Kaya', 5], ['Lise', 0, '', 7]];
+        const S = ['Şahin', 'Çelik', 'Aydın', 'Öztürk', 'Kurt', 'Polat', 'Aksoy', 'Güneş', 'Taş', 'Erdem'];
+        const later = (n) => { const t = new Date(Date.now() + n * 864e5); return `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, '0')}-${String(t.getDate()).padStart(2, '0')}`; };
+        const p = C.newPlan({ target: 120, title: 'Elif & Kerem', date: later(180) });
+        let k = 0;
+        for (const [group, side, last, n] of G) for (let i = 0; i < n; i++, k++) p.guests.push(C.guest({ name: `${A[(k * 7) % 20]} ${last || S[(k * 3) % 10]}`, side, group, menu: k % 13 === 4 ? 'Vejetaryen' : k % 17 === 6 ? 'Çocuk menüsü' : '', rsvp: k % 4 ? 'yes' : 'wait' }));
+        C.autoSeat(p);
+        for (const g of p.guests) if (['Lise', 'Kaya ailesi'].includes(g.group)) { g.t = ''; g.s = -1; }
+        const u = (id, username, name, plan) => ({ id, role: plan ? 'customer' : 'admin', username, pass: 'deneme123', name, phone: '', note: '', active: true, locked: false, plan, rev: 1, login_at: 0 });
+        d = { uid: 0, next: 10, users: [u(1, 'yonetici', 'Yönetici'), u(2, 'elif.kerem', 'Elif & Kerem', p), u(3, 'selin.mert', 'Selin & Mert', C.newPlan({ event: 'nisan', target: 80, title: 'Selin & Mert', date: later(95), venue: { id: 'salon', w: 26, d: 18 } }))] };
+        // Önceki önizlemede kaydedilmiş planlar kaybolmasın
+        try { for (let i = 0; i < localStorage.length; i++) { const key = localStorage.key(i); if (!key.startsWith('yy.plan.')) continue; const old = C.sanitize(JSON.parse(localStorage.getItem(key))); if (old) { const id = d.next++; d.users.push(u(id, `eski.plan.${id}`, old.title, old)); } } } catch { /* kapalı */ }
+    }
+    const keep = () => { try { localStorage.setItem(KEY, JSON.stringify(d)); } catch { /* yalnızca bellekte */ } };
+    const me = () => d.users.find((u) => u.id === d.uid && u.active);
+    const pub = (u) => ({ id: u.id, role: u.role, username: u.username, name: u.name, locked: u.locked });
+    const sum = (p) => { const g = p.guests.filter((x) => x.rsvp !== 'no'); return { title: p.title, event: p.event, date: p.date, target: p.target, guests: g.length, seated: g.filter((x) => x.t).length }; };
+    const card = (u) => ({ ...pub(u), phone: u.phone, note: u.note, active: u.active, summary: sum(u.plan), login_at: u.login_at });
+    const need = () => me() ?? fail(401, 'Oturumunuz sona erdi. Yeniden giriş yapın.');
+    const admin = () => { if (need().role !== 'admin') fail(403, 'Bu işlem için yetkiniz yok.'); };
+    const cust = (id) => d.users.find((u) => u.id === +id && u.role === 'customer') ?? fail(404, 'Müşteri bulunamadı.');
+    const target = (b) => (need().role === 'admin' ? cust(b.id) : need());
+    const run = {
+        me: () => ({ user: me() ? pub(me()) : null, setup: false }),
+        login(b) {
+            const u = d.users.find((x) => x.username === b.username.trim().toLowerCase());
+            if (!u || u.pass !== b.password) fail(403, 'Kullanıcı adı ya da şifre yanlış.');
+            if (!u.active) fail(403, 'Bu hesap kapatılmış. Organizasyon yetkilinizle görüşün.');
+            d.uid = u.id; u.login_at = now();
+            return { user: pub(u) };
+        },
+        logout: () => { d.uid = 0; return {}; },
+        password(b) { const u = need(); if (u.pass !== b.old) fail(422, 'Şu anki şifreniz yanlış.'); if (b.password.length < 8) fail(422, 'Şifre en az 8 karakter olmalı.'); u.pass = b.password; return {}; },
+        'plan.get'(b) { const u = target(b); return b.rev === u.rev ? { same: true, locked: u.locked } : { account: pub(u), rev: u.rev, plan: u.plan }; },
+        'plan.save'(b) {
+            const u = target(b);
+            if (need().role !== 'admin' && u.locked) fail(423, 'Planınız kilitlendi. Değişiklik için organizasyon yetkilinizle görüşün.');
+            if (!b.force && b.rev !== u.rev) fail(409, 'Plan başka bir ekranda değiştirilmiş.');
+            u.plan = b.plan; u.rev++;
+            return { rev: u.rev };
+        },
+        users: () => { admin(); return { users: d.users.filter((u) => u.role === 'customer').map(card) }; },
+        'user.save'(b) {
+            admin();
+            if (!/^[a-z0-9][a-z0-9._-]{2,39}$/.test(b.username)) fail(422, 'Kullanıcı adı 3–40 karakter olmalı; küçük harf, rakam, nokta ve tire kullanılabilir.');
+            if (d.users.some((u) => u.username === b.username && u.id !== b.id)) fail(409, 'Bu kullanıcı adı başka bir müşteride var.');
+            let u = b.id ? cust(b.id) : null;
+            if (!u) { u = { id: d.next++, role: 'customer', plan: b.plan, rev: 1, login_at: 0 }; d.users.push(u); }
+            for (const k of ['username', 'name', 'phone', 'note', 'active', 'locked']) u[k] = b[k];
+            if (b.password) u.pass = b.password;
+            return { user: card(u) };
+        },
+        'user.delete'(b) { admin(); const u = cust(b.id); d.users = d.users.filter((x) => x !== u); return {}; },
+    };
+    document.addEventListener('click', (e) => {
+        const b = e.target.closest('[data-demo],[data-demo-reset]');
+        if (!b) return;
+        if (b.dataset.demo) {
+            const u = d.users.find((x) => x.username === b.dataset.demo);
+            if (!u) return;
+            document.querySelector('#lu').value = u.username;
+            document.querySelector('#lp').value = u.pass;
+            document.querySelector('#lf').requestSubmit();
+        } else { try { localStorage.removeItem(KEY); } catch { /* yok */ } location.reload(); }
+    });
+    root.Api = {
+        demo: '<span class="demo"><b>Sunum demosu</b><button type="button" class="btn full" data-demo="yonetici">Yönetici olarak gir</button><button type="button" class="btn full" data-demo="elif.kerem">Müşteri olarak gir (Elif & Kerem)</button>Veriler yalnızca bu tarayıcıda durur, gerçek kişi bilgisi girmeyin. <button type="button" class="lnk" data-demo-reset>Demoyu başa al</button></span>',
+        async call(a, b = {}) { const r = copy(run[a](copy(b))); keep(); return r; },
+    };
+})(self);
+</script>
+<script>
+/** Plan ekranı: sürükleme, davetli paneli, masa kartı, sunucuya kaydetme ve dışa aktarma. */
+(function () {
+    'use strict';
+    const C = Core;
+    const B = Board;
+    const { U, esc } = B;
+    const $ = (s, r = document) => r.querySelector(s);
+    const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+    const ic = (n) => `<svg class="ic0" aria-hidden="true"><use href="#i-${n}"/></svg>`;
+    const board = $('#board');
+    const world = $('#world');
+    const stage = $('#stage');
+    const PREVIEW = !!window.claude; // Claude içindeki önizleme: doğrudan yazdırma kapalıdır
+    document.head.append(Object.assign(document.createElement('style'), { textContent: B.CSS }));
+
+    /* ---------- Durum ---------- */
+    let plan = null;
+    let preview = null; // kurulum penceresindeki canlı önizleme
+    let past = [];
+    let future = [];
+    const sel = new Set();
+    const arm = new Set();
+    let found = null;
+    const ui = { tab: 'open', q: '' };
+    const cam = { x: 0, y: 0, k: 0.2 };
+    const narrow = () => matchMedia('(max-width:919px)').matches;
+    const itemOf = (id) => plan.items.find((i) => i.id === id);
+    const guestOf = (id) => plan.guests.find((g) => g.id === id);
+    const theOne = () => (sel.size === 1 ? itemOf([...sel][0]) : null);
+
+    /* ---------- Kayıt (sunucuda) ---------- */
+    let acct = null; // planı açık olan hesap: { id, name, locked }
+    let me = null; // giriş yapan kullanıcı
+    let rev = 0; // sunucudaki sürüm; başka ekranda yapılan değişikliğin üzerine yazmayı önler
+    let dirty = false;
+    let saving = null;
+    let saveTimer = 0;
+    const LOCKED = 'Planınız kilitli, yalnızca görüntüleyebilirsiniz.';
+    let blockedAt = -1e9;
+    const readOnly = () => !!acct?.locked && me?.role !== 'admin';
+    function status(text, done = false) {
+        $('#savetxt').textContent = text;
+        $('#save').classList.toggle('done', done);
+        $('#save').setAttribute('aria-label', text);
+    }
+    function queueSave() {
+        dirty = true;
+        status('Kaydet');
+        clearTimeout(saveTimer);
+        saveTimer = setTimeout(flush, 900);
+    }
+    /** Bekleyen değişiklikleri gönderir. @returns {Promise<boolean>} her şey kaydedildi mi */
+    async function flush({ force = false } = {}) {
+        clearTimeout(saveTimer);
+        if (saving) await saving;
+        if (!acct || (!dirty && !force)) return true;
+        dirty = false;
+        status('Kaydediliyor');
+        const id = acct.id;
+        let ok = false;
+        saving = Api.call('plan.save', { id, rev, plan, force }).then((r) => {
+            rev = r.rev;
+            ok = true;
+            if (!dirty) status('Kaydedildi', true);
+        }, (err) => {
+            dirty = true;
+            status('Kaydedilemedi');
+            if (err.status === 401 || err.status === 419) Account.expired(flush);
+            else if (err.status === 409) conflict();
+            else if (err.status === 423) { dirty = false; toast(err.message); reload(); } else {
+                toast(err.status ? err.message : 'Bağlantı yok. Bağlantı gelince kaydedilecek, sayfayı kapatmayın.');
+                saveTimer = setTimeout(flush, 8000);
+            }
+        }).finally(() => { saving = null; });
+        await saving;
+        return ok && !dirty;
+    }
+    let asking = false;
+    async function conflict() {
+        if (asking) return;
+        asking = true;
+        clearTimeout(saveTimer);
+        const mine = await ask('Plan başka bir ekranda değişti', 'Bu plan siz çalışırken başka bir cihazda ya da yetkiliniz tarafından değiştirildi. Sizin son değişikliklerinizi mi kaydedelim, yoksa güncel planı mı açalım?', 'Benimkini kaydet', 'Güncel planı aç');
+        asking = false;
+        if (mine) flush({ force: true }); else reload();
+    }
+    async function reload() {
+        try { const r = await Api.call('plan.get', { id: acct.id }); dirty = false; show(r, { keep: true }); } catch (err) { toast(err.message); }
+    }
+    addEventListener('beforeunload', (e) => { if (dirty || saving) e.preventDefault(); });
+    document.addEventListener('visibilitychange', async () => {
+        if (!acct) return;
+        if (document.hidden) { if (dirty) flush(); return; }
+        if (dirty || saving || drag || document.querySelector('dialog[open]')) return;
+        // Geri dönünce başka cihazdaki değişiklikleri al
+        try { const r = await Api.call('plan.get', { id: acct.id, rev }); if (!r.same && !dirty) { show(r, { keep: true }); toast('Plan güncellendi.'); } else if (r.same && r.locked !== acct.locked) { acct.locked = r.locked; render(); } } catch { /* sonraki kayıtta anlaşılır */ }
+    });
+
+    function commit(fn, { panel = true } = {}) {
+        if (readOnly()) { toast(LOCKED); blockedAt = performance.now(); render(); return 0; }
+        const before = JSON.stringify(plan);
+        const out = fn(plan);
+        C.clean(plan);
+        if (JSON.stringify(plan) !== before) {
+            past.push(before);
+            if (past.length > 100) past.shift();
+            future = [];
+            queueSave();
+        }
+        render({ panel });
+        return out;
+    }
+    function travel(from, to) {
+        if (!from.length || readOnly()) return;
+        to.push(JSON.stringify(plan));
+        plan = JSON.parse(from.pop());
+        queueSave();
+        render();
+    }
+    const undo = () => travel(past, future);
+    const redo = () => travel(future, past);
+
+    /** Sunucudan gelen planı ekrana açar. */
+    function show(r, { keep = false } = {}) {
+        acct = r.account;
+        rev = r.rev;
+        plan = C.sanitize(r.plan) ?? C.newPlan();
+        dirty = false;
+        past = [];
+        future = [];
+        sel.clear();
+        arm.clear();
+        found = null;
+        preview = null;
+        ui.q = '';
+        status('Kaydedildi', true);
+        render();
+        if (!keep) { sheet(null); fit(false); }
+    }
+
+    /* ---------- Bildirim ve pencereler ---------- */
+    function toast(text, act = null) {
+        if (performance.now() - blockedAt < 60) return; // kilit uyarısının üstüne yazma
+        const t = document.createElement('div');
+        t.className = 'toast';
+        t.append(Object.assign(document.createElement('span'), { textContent: text }));
+        if (act) t.append(Object.assign(document.createElement('button'), { textContent: act[0], onclick: () => { t.remove(); act[1](); } }));
+        $('#toasts').replaceChildren(t); // tek bildirim: “Geri al” hep son işleme ait olsun
+        setTimeout(() => t.remove(), act ? 6500 : 4200);
+    }
+    const undoable = (text) => toast(text, ['Geri al', undo]);
+    const dlg = $('#dlg');
+    function openDlg(title, body, foot = '') {
+        dlg.innerHTML = `<div class="dh"><h2 id="dlgt">${title}</h2><button class="x" data-do="dlg-close" aria-label="Kapat">${ic('x')}</button></div><div class="db">${body}</div>${foot ? `<div class="df">${foot}</div>` : ''}`;
+        dlg.setAttribute('aria-labelledby', 'dlgt');
+        dlg.onclose = null;
+        if (!dlg.open) dlg.showModal();
+    }
+    function ask(title, text, yes, no = 'Vazgeç') {
+        return new Promise((res) => {
+            let ok = false;
+            openDlg(esc(title), `<p>${esc(text)}</p>`, `<button class="btn" data-do="dlg-close">${esc(no)}</button><button class="btn hot" id="yes">${esc(yes)}</button>`);
+            $('#yes').onclick = () => { ok = true; dlg.close(); };
+            dlg.onclose = () => res(ok);
+        });
+    }
+    for (const d of [dlg, $('#setup')]) d.addEventListener('pointerdown', (e) => { if (e.target === d) { const r = d.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) d.close(); } });
+
+    function sheet(name) {
+        $('#tray').classList.toggle('open', name === 'tray');
+        $('#panel').classList.toggle('open', name === 'panel');
+        place();
+    }
+
+    /* ---------- Kamera ---------- */
+    let frame = 0;
+    function place() {
+        if (frame) return;
+        frame = requestAnimationFrame(() => {
+            frame = 0;
+            world.setAttribute('transform', `translate(${cam.x} ${cam.y}) scale(${cam.k})`);
+            const z = cam.k * U < 34 ? 'z0' : cam.k * U < 84 ? 'z1' : 'z2';
+            if (!board.classList.contains(z)) { board.classList.remove('z0', 'z1', 'z2'); board.classList.add(z); }
+            placeCtx();
+        });
+    }
+    const toWorld = (x, y) => { const r = board.getBoundingClientRect(); return { x: (x - r.left - cam.x) / cam.k / U, z: (y - r.top - cam.y) / cam.k / U }; };
+    function zoomAt(x, y, f) {
+        const k = Math.max(0.06, Math.min(3, cam.k * f));
+        cam.x = x - ((x - cam.x) * k) / cam.k;
+        cam.y = y - ((y - cam.y) * k) / cam.k;
+        cam.k = k;
+        place();
+    }
+    let tween = 0;
+    function flyTo(box, animate = true, max = 1.3) {
+        const r = stage.getBoundingClientRect();
+        if (!r.width) return;
+        const low = narrow() && $('#setup').open ? r.height * 0.5 : narrow() && $('.sheet.open') ? $('.sheet.open').offsetHeight - 10 : 0;
+        const pad = { t: 56, b: 24 + low, l: 14, r: 14 };
+        if (!narrow() && $('#setup').open) pad.l = Math.max(14, 430 - r.left);
+        const w = (box.x2 - box.x1) * U;
+        const h = (box.z2 - box.z1) * U;
+        const k = Math.max(0.06, Math.min(max, (r.width - pad.l - pad.r) / w, Math.max(120, r.height - pad.t - pad.b) / h));
+        const to = { k, x: pad.l + (r.width - pad.l - pad.r) / 2 - ((box.x1 + box.x2) / 2) * U * k, y: pad.t + (r.height - pad.t - pad.b) / 2 - ((box.z1 + box.z2) / 2) * U * k };
+        cancelAnimationFrame(tween);
+        if (!animate || matchMedia('(prefers-reduced-motion:reduce)').matches) { Object.assign(cam, to); place(); return; }
+        const from = { ...cam };
+        const t0 = performance.now();
+        const run = (now) => {
+            const t = Math.min(1, (now - t0) / 260);
+            const e = 1 - (1 - t) ** 3;
+            for (const p of ['x', 'y', 'k']) cam[p] = from[p] + (to[p] - from[p]) * e;
+            place();
+            if (t < 1) tween = requestAnimationFrame(run);
+        };
+        tween = requestAnimationFrame(run);
+    }
+    function boxOf(items, pad) {
+        const b = { x1: 1e9, z1: 1e9, x2: -1e9, z2: -1e9 };
+        for (const i of items) { const f = C.foot(i); b.x1 = Math.min(b.x1, i.x - f.ex - pad); b.x2 = Math.max(b.x2, i.x + f.ex + pad); b.z1 = Math.min(b.z1, i.z - f.ez - pad); b.z2 = Math.max(b.z2, i.z + f.ez + pad); }
+        return b;
+    }
+    let wholeNext = false;
+    /** Sığdır: önce kullanılan bölge, tekrar basınca tüm mekan */
+    function fit(animate = true, whole = false) {
+        const p = preview ?? plan;
+        const all = B.bounds(p);
+        if (whole || !p.items.length) return flyTo(all, animate);
+        const b = boxOf(p.items, 1.5);
+        flyTo({ x1: Math.max(all.x1, b.x1), z1: Math.max(all.z1, b.z1), x2: Math.min(all.x2, b.x2), z2: Math.min(all.z2, b.z2) }, animate);
+    }
+    new ResizeObserver(() => { if (plan) { const r = board.getBoundingClientRect(); if (Math.abs(r.width - (cam.w ?? 0)) > 60) fit(false); cam.w = r.width; place(); } }).observe(stage);
+
+    /* ---------- Çizim ---------- */
+    function render({ panel = true } = {}) {
+        const p = preview ?? plan;
+        for (const id of [...sel]) if (!itemOf(id)) sel.delete(id);
+        for (const id of [...arm]) if (!guestOf(id) || guestOf(id).rsvp === 'no') arm.delete(id);
+        const focus = document.activeElement?.closest?.('#world .it')?.dataset.id;
+        world.innerHTML = B.world(p, (i) => (sel.has(i.id) && !preview ? 'sel' : ''));
+        if (focus) world.querySelector(`[data-id="${CSS.escape(focus)}"]`)?.focus({ preventScroll: true });
+        mark();
+        const s = C.stats(p);
+        const V = C.venueOf(p);
+        const t = $('#title');
+        if (document.activeElement !== t) t.value = plan.title;
+        $('#sub').textContent = `${C.EVENTS[p.event].name} · ${V.name}${p.date ? ` · ${day(p.date)}` : ''} · ${p.target} kişi`;
+        document.title = `${plan.title} · RuyaWedding`;
+        const left = s.guests - s.seated;
+        const over = s.guests - s.main;
+        $('#info').innerHTML = `<span>${s.tables} masa · ${s.main} koltuk</span>${over > 0 ? `<button class="warn" data-do="setup">${over} koltuk eksik</button>` : ''}${readOnly() ? '<span class="warn">Yalnızca görüntüleme</span>' : ''}${me?.role === 'admin' ? `<span>${esc(acct.name)}</span>` : ''}`;
+        $('#badge').textContent = left || '';
+        $('#undo').disabled = !past.length;
+        $('#redo').disabled = !future.length;
+        if (panel && !preview) renderPanel();
+        place();
+    }
+    const day = (d) => new Date(`${d}T12:00`).toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' });
+    /** Seçili davetli / bulunan koltuk işaretleri */
+    function mark() {
+        board.classList.toggle('arming', arm.size > 0);
+        $$('.found', world).forEach((n) => n.classList.remove('found'));
+        if (found) world.querySelector(`[data-g="${CSS.escape(found)}"]`)?.classList.add('found');
+        const a = $('#armed');
+        a.hidden = !arm.size;
+        for (const n of $$('.table.few', world)) n.classList.remove('few');
+        const hit = !arm.size && found ? guestOf(found) : null;
+        if (hit?.t) {
+            a.hidden = false;
+            a.innerHTML = `<span><b>${esc(hit.name)}</b> · ${esc(itemOf(hit.t).label)}, ${hit.s + 1}. koltuk</span><button data-do="move-found">Yerini değiştir</button><button data-do="disarm" aria-label="Kapat">${ic('x')}</button>`;
+        }
+        if (arm.size) {
+            for (const [id, seats] of C.seatMap(plan)) if (seats.filter((g) => !g || arm.has(g.id)).length < arm.size) nodeOf(id)?.classList.add('few');
+            const one = arm.size === 1 ? guestOf([...arm][0]) : null;
+            a.innerHTML = `<span>${one ? esc(one.name) : `${arm.size} kişi`} seçildi. Masaya dokunun.</span><button data-do="disarm">Vazgeç</button>`;
+        }
+        placeCtx();
+    }
+    function placeCtx() {
+        const box = $('#ctx');
+        if (!sel.size || arm.size || preview || drag?.on || (narrow() && $('.sheet.open'))) { box.hidden = true; return; }
+        const one = theOne();
+        const html = `${one && C.isTable(one) ? `<button class="hot" data-do="seat-here">${ic('addp')}Davetli oturt</button>` : ''}${one && !C.isTable(one) && C.TYPES[one.type].w ? `<button data-do="resize">Boyut</button>` : ''}<button data-do="rotate" aria-label="Döndür" title="Döndür (R)">${ic('rot')}</button><button data-do="copy" aria-label="Çoğalt" title="Çoğalt (Ctrl+D)">${ic('copy')}</button><button data-do="del" aria-label="Sil" title="Sil (Delete)">${ic('trash')}</button>`;
+        if (box.dataset.k !== html) { box.innerHTML = html; box.dataset.k = html; }
+        box.hidden = false;
+        const b = boxOf([...sel].map(itemOf), 0.2);
+        const r = stage.getBoundingClientRect();
+        const X = (v) => cam.x + v * U * cam.k;
+        const Y = (v) => cam.y + v * U * cam.k;
+        const w = box.offsetWidth;
+        const h = box.offsetHeight;
+        let y = Y(b.z1) - h - 8;
+        if (y < 56) y = Math.min(r.height - h - 8, Y(b.z2) + 8);
+        y = Math.max(56, y);
+        const z = $('#zoom'); // yakınlaştırma düğmelerinin üstüne binmesin
+        const right = y + h > z.offsetTop - 6 && y < z.offsetTop + z.offsetHeight + 6 ? z.offsetLeft - 8 : r.width - 8;
+        box.style.transform = `translate(${Math.max(8, Math.min(right - w, (X(b.x1) + X(b.x2)) / 2 - w / 2))}px, ${y}px)`;
+    }
+    function select(ids, { add = false } = {}) {
+        if (!add) sel.clear();
+        for (const id of ids) { if (add && sel.has(id)) sel.delete(id); else sel.add(id); }
+        for (const n of $$('.it', world)) n.classList.toggle('sel', sel.has(n.dataset.id));
+        found = null;
+        mark();
+        renderPanel();
+    }
+
+    /* ---------- Plan üzerinde sürükleme ---------- */
+    let drag = null;
+    const pts = new Map();
+    let pinch = null;
+    const nodeOf = (id) => world.querySelector(`.it[data-id="${CSS.escape(id)}"]`);
+
+    board.addEventListener('pointerdown', (e) => {
+        if (preview && !$('#setup').open) return;
+        cancelAnimationFrame(tween);
+        board.setPointerCapture(e.pointerId);
+        pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+        if (pts.size === 2) {
+            cancelDrag();
+            const [a, b] = [...pts.values()];
+            pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 };
+            return;
+        }
+        if (pts.size > 2 || e.button > 1) return;
+        const touch = e.pointerType !== 'mouse';
+        const it = e.button === 1 ? null : e.target.closest('.it');
+        const id = it?.dataset.id;
+        const gid = !board.classList.contains('z0') && !arm.size ? e.target.closest('[data-g]')?.dataset.g : null;
+        drag = { id, gid, x: e.clientX, y: e.clientY, sx: cam.x, sy: cam.y, on: false, touch, shift: e.shiftKey, kind: 'pan', pid: e.pointerId, seat: e.target.closest('[data-seat]')?.dataset.seat };
+        if (preview) return;
+        if (e.shiftKey && !id) drag.kind = 'lasso';
+        else if (gid && (!touch || sel.has(id))) drag.kind = 'guest';
+        else if (id && !arm.size && (!touch || sel.has(id))) drag.kind = 'item';
+        // Parmakla: seçili olmayan masaya basılı tutunca da taşınır; kısa kaydırma planı gezdirir
+        else if (id && touch && !arm.size) drag.hold = setTimeout(() => { if (drag && !drag.on) { drag.kind = 'item'; select([id]); navigator.vibrate?.(12); startItems(); } }, 280);
+    });
+    function startItems() {
+        if (!sel.has(drag.id)) select([drag.id]);
+        drag.on = true;
+        drag.from = new Map([...sel].map((id) => { const i = itemOf(id); return [id, { x: i.x, z: i.z }]; }));
+        drag.good = { x: 0, z: 0 };
+        placeCtx();
+    }
+    board.addEventListener('pointermove', (e) => {
+        if (!pts.has(e.pointerId)) return;
+        pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+        if (pinch && pts.size >= 2) {
+            const [a, b] = [...pts.values()];
+            const d = Math.hypot(a.x - b.x, a.y - b.y);
+            const m = { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 };
+            const r = board.getBoundingClientRect();
+            cam.x += m.x - pinch.x;
+            cam.y += m.y - pinch.y;
+            zoomAt(m.x - r.left, m.y - r.top, d / (pinch.d || 1));
+            pinch = { d, ...m };
+            return;
+        }
+        if (!drag || e.pointerId !== drag.pid) return;
+        const dx = e.clientX - drag.x;
+        const dy = e.clientY - drag.y;
+        if (!drag.on) {
+            if (Math.hypot(dx, dy) < (drag.touch ? 8 : 4)) return;
+            clearTimeout(drag.hold);
+            if (drag.kind === 'item') startItems();
+            else if (drag.kind === 'guest') startGhost([drag.gid]);
+            drag.on = true;
+            if (drag.kind === 'pan') board.classList.add('pan');
+        }
+        if (drag.kind === 'pan') { cam.x = drag.sx + dx; cam.y = drag.sy + dy; place(); }
+        else if (drag.kind === 'lasso') lasso(e);
+        else if (drag.kind === 'guest') moveGhost(e.clientX, e.clientY, 1);
+        else moveItems(dx / cam.k / U, dy / cam.k / U, e.altKey);
+    });
+    function moveItems(dx, dz, free) {
+        const V = C.venueOf(plan);
+        const lead = drag.from.get(drag.id);
+        let x = lead.x + dx;
+        let z = lead.z + dz;
+        const lines = [];
+        if (!free) {
+            // Önce komşu masaların hizası, yoksa 25 cm ızgara
+            const others = plan.items.filter((i) => !sel.has(i.id));
+            const near = (k, v) => others.filter((o) => Math.abs(o[k] - v) < 0.2).sort((a, b) => Math.abs(a[k] - v) - Math.abs(b[k] - v))[0];
+            const a = near('x', x);
+            const b = near('z', z);
+            x = a ? a.x : Math.round(x * 4) / 4;
+            z = b ? b.z : Math.round(z * 4) / 4;
+            const l = (x1, z1, x2, z2) => `<line class="guide" x1="${x1 * U}" y1="${z1 * U}" x2="${x2 * U}" y2="${z2 * U}"/>`;
+            if (a) lines.push(l(x, Math.min(a.z, z) - 1.5, x, Math.max(a.z, z) + 1.5));
+            if (b) lines.push(l(Math.min(b.x, x) - 1.5, z, Math.max(b.x, x) + 1.5, z));
+        }
+        const d = { x: C.r2(x - lead.x), z: C.r2(z - lead.z) };
+        const ok = [...drag.from].every(([id, p]) => C.fits({ ...itemOf(id), x: p.x + d.x, z: p.z + d.z }, plan.items, V, sel));
+        if (ok) drag.good = d;
+        drag.bad = !ok;
+        drag.want = d;
+        for (const [id, p] of drag.from) {
+            const n = nodeOf(id);
+            n.setAttribute('transform', `translate(${(p.x + d.x) * U} ${(p.z + d.z) * U})`);
+            n.classList.toggle('bad', !ok);
+        }
+        $('.over', world).innerHTML = lines.join('');
+    }
+    function lasso(e) {
+        const a = toWorld(drag.x, drag.y);
+        const b = toWorld(e.clientX, e.clientY);
+        const q = { x1: Math.min(a.x, b.x), x2: Math.max(a.x, b.x), z1: Math.min(a.z, b.z), z2: Math.max(a.z, b.z) };
+        $('.over', world).innerHTML = `<rect class="lasso" x="${q.x1 * U}" y="${q.z1 * U}" width="${(q.x2 - q.x1) * U}" height="${(q.z2 - q.z1) * U}"/>`;
+        drag.pick = plan.items.filter((i) => i.x > q.x1 && i.x < q.x2 && i.z > q.z1 && i.z < q.z2).map((i) => i.id);
+        for (const n of $$('.it', world)) n.classList.toggle('sel', drag.pick.includes(n.dataset.id));
+    }
+    function cancelDrag() {
+        if (!drag) return;
+        clearTimeout(drag.hold);
+        const was = drag;
+        drag = null;
+        endGhost();
+        board.classList.remove('pan');
+        if (was.on && was.kind !== 'pan') render({ panel: false });
+    }
+    function up(e, cancelled) {
+        pts.delete(e.pointerId);
+        if (pinch) { if (pts.size < 2) pinch = null; return; }
+        if (!drag || e.pointerId !== drag.pid) return;
+        const d = drag;
+        if (cancelled) { cancelDrag(); return; }
+        clearTimeout(d.hold);
+        drag = null;
+        board.classList.remove('pan');
+        if (!d.on) { if (!preview) tap(d); return; }
+        if (d.kind === 'item') {
+            const bad = d.bad;
+            if (bad && d.from.size === 1) {
+                // Dolu yere bırakılırsa en yakın boş yere kayar
+                const [[id, f]] = d.from;
+                const it = itemOf(id);
+                const s = C.freeSpot(it, plan.items, C.venueOf(plan), { x: f.x + d.want.x, z: f.z + d.want.z });
+                if (s && Math.hypot(s.x - f.x - d.want.x, s.z - f.z - d.want.z) < 3.2) d.good = { x: s.x - f.x, z: s.z - f.z };
+            }
+            commit((p) => { for (const [id, f] of d.from) { const i = p.items.find((q) => q.id === id); i.x = C.r2(f.x + d.good.x); i.z = C.r2(f.z + d.good.z); } });
+            if (bad) toast('Orası dolu ya da alan dışında. En yakın boş yere kondu.');
+        } else if (d.kind === 'lasso') { select(d.pick ?? []); $('.over', world).innerHTML = ''; }
+        else if (d.kind === 'guest') dropGuests([d.gid], e.clientX, e.clientY, true);
+    }
+    board.addEventListener('pointerup', (e) => up(e, false));
+    board.addEventListener('pointercancel', (e) => up(e, true));
+    let lastTap = {};
+    function tap(d) {
+        if (arm.size) {
+            if (d.id && C.isTable(itemOf(d.id))) seatThem([...arm], d.id, d.seat != null && !board.classList.contains('z0') ? +d.seat : null);
+            else toast('Oturtmak için bir masaya dokunun.');
+            return;
+        }
+        if (!d.id) { if (sel.size || found) select([]); if (narrow()) sheet(null); return; }
+        const twice = lastTap.id === d.id && performance.now() - lastTap.t < 380;
+        lastTap = { id: d.id, t: performance.now() };
+        select([d.id], { add: d.shift && !twice });
+        // Çift dokunma: masaya yaklaş, isimler görünsün
+        if (twice) { if (narrow() && C.isTable(itemOf(d.id))) sheet('panel'); flyTo(boxOf([itemOf(d.id)], 1)); }
+    }
+    board.addEventListener('wheel', (e) => {
+        e.preventDefault();
+        cancelAnimationFrame(tween);
+        const r = board.getBoundingClientRect();
+        zoomAt(e.clientX - r.left, e.clientY - r.top, Math.exp(-e.deltaY * (e.deltaMode ? 0.05 : e.ctrlKey ? 0.01 : 0.0016)));
+    }, { passive: false });
+
+    /* ---------- Davetli ve katalog sürükleme ---------- */
+    const ghost = $('#ghost');
+    let over = null;
+    let ghostIds = [];
+    function startGhost(ids, html = null) {
+        ghostIds = ids;
+        ghost.className = html ? 'bare' : '';
+        const g = guestOf(ids[0]);
+        ghost.innerHTML = html ?? (ids.length > 1 ? `<span class="av a${g.side}">${ids.length}</span>${esc(g.group || 'kişi')}` : `<span class="av a${g.side}">${esc(B.initials(g.name))}</span>${esc(g.name)}`);
+        ghost.hidden = false;
+        document.body.classList.add('lifting');
+    }
+    function hitTable(x, y) {
+        const n = document.elementsFromPoint(x, y);
+        if (!n[0]?.closest('#stage')) return null;
+        for (const q of n) { const t = q.closest?.('.table'); if (t) return { node: t, id: t.dataset.id, seat: board.classList.contains('z0') ? null : q.closest('[data-seat]') }; }
+        // Yakındaki masayı da kabul et: küçük ekranda tam isabet gerekmesin
+        const w = toWorld(x, y);
+        const near = plan.items.filter(C.isTable).map((i) => ({ i, d: Math.hypot(i.x - w.x, i.z - w.z) - C.foot(i).ex })).filter((q) => q.d < 0.25).sort((a, b) => a.d - b.d)[0];
+        return near ? { node: nodeOf(near.i.id), id: near.i.id, seat: null } : null;
+    }
+    function clearOver() { over?.node.classList.remove('drop', 'nofit'); over?.seat?.classList.remove('over'); over = null; }
+    function moveGhost(x, y, guests) {
+        ghost.style.transform = `translate(${x + (guests ? 12 : -28)}px, ${y + (guests ? -46 : -28)}px)`;
+        if (!guests) return;
+        clearOver();
+        over = hitTable(x, y);
+        if (!over) return;
+        const free = C.seatMap(plan).get(over.id).filter((g) => !g || ghostIds.includes(g.id)).length;
+        over.node.classList.add(free >= ghostIds.length || over.seat ? 'drop' : 'nofit');
+        over.seat?.classList.add('over');
+    }
+    function endGhost() { clearOver(); ghost.hidden = true; document.body.classList.remove('lifting'); }
+    function dropGuests(ids, x, y, fromSeat = false) {
+        const h = hitTable(x, y);
+        endGhost();
+        if (h) seatThem(ids, h.id, h.seat ? +h.seat.dataset.seat : null);
+        else if (document.elementFromPoint(x, y)?.closest('#panel') || fromSeat) unseat(ids);
+    }
+    /** Davetlileri oturtur; sığmayanları söyler. */
+    function seatThem(ids, tableId, at = null) {
+        const t = itemOf(tableId);
+        const n = commit((p) => C.seat(p, ids, tableId, at));
+        arm.clear();
+        if (!n) toast(`${t.label} dolu. Koltuk sayısını artırabilir ya da başka masa seçebilirsiniz.`);
+        else if (n < ids.length) undoable(`${t.label}: ${n} kişi oturdu, ${ids.length - n} kişiye yer kalmadı.`);
+        render();
+        const node = nodeOf(tableId);
+        node?.classList.add('drop');
+        setTimeout(() => node?.classList.remove('drop'), 450);
+    }
+    function unseat(ids) {
+        const was = ids.filter((id) => guestOf(id)?.t).length;
+        if (!was) return;
+        commit((p) => { for (const g of p.guests) if (ids.includes(g.id)) { g.t = ''; g.s = -1; } });
+        undoable(was === 1 ? `${guestOf(ids[0]).name} masadan kalktı.` : `${was} kişi masadan kalktı.`);
+    }
+    /**
+     * Listeden plana sürükleme. Fareyle hemen, parmakla kısa basılı tutunca başlar (liste kaydırılabilsin).
+     */
+    function lift(e, { begin, move, end }) {
+        if (e.button) return;
+        const touch = e.pointerType !== 'mouse';
+        const s = { x: e.clientX, y: e.clientY, on: false };
+        const start = () => { s.on = true; begin(); move(s.x, s.y); navigator.vibrate?.(12); };
+        const timer = touch ? setTimeout(start, 230) : 0;
+        const mv = (q) => {
+            if (q.pointerId !== e.pointerId) return;
+            const d = Math.hypot(q.clientX - s.x, q.clientY - s.y);
+            if (!s.on) { if (touch) { if (d > 9) stop(); return; } if (d < 5) return; start(); }
+            move(q.clientX, q.clientY);
+        };
+        const noScroll = (q) => { if (s.on && q.cancelable) q.preventDefault(); };
+        const stop = () => { clearTimeout(timer); removeEventListener('pointermove', mv); removeEventListener('pointerup', fin); removeEventListener('pointercancel', can); document.removeEventListener('touchmove', noScroll); };
+        const fin = (q) => { if (q.pointerId !== e.pointerId) return; stop(); if (s.on) { const eat = (c) => { c.stopPropagation(); c.preventDefault(); }; addEventListener('click', eat, true); setTimeout(() => removeEventListener('click', eat, true), 60); end(q.clientX, q.clientY); } };
+        const can = () => { const on = s.on; stop(); if (on) endGhost(); };
+        addEventListener('pointermove', mv);
+        addEventListener('pointerup', fin);
+        addEventListener('pointercancel', can);
+        document.addEventListener('touchmove', noScroll, { passive: false });
+    }
+
+    /* Katalog */
+    const names = { round: 'Yuvarlak', long: 'Uzun', square: 'Kare', couple: 'Çift', cocktail: 'Kokteyl' };
+    const tiles = (types) => `<div class="tg">${types.map((t) => `<button class="tile" data-tile="${t}">${B.icon(t)}${names[t] ?? C.TYPES[t].name}</button>`).join('')}</div>`;
+    $('#tiles').innerHTML = `<h3>Masalar</h3>${tiles(['round', 'long', 'square', 'couple', 'cocktail'])}<h3>Alanlar ve süs</h3>${tiles(['dance', 'stage', 'dj', 'bar', 'buffet', 'cake', 'photo', 'arch', 'plant'])}`;
+    const blank = (type) => { const T = C.TYPES[type]; const last = [...plan.items].reverse().find((i) => i.type === type); return { id: C.uid(), type, x: 0, z: 0, r: 0, label: T.table ? '' : T.name, ...(T.table ? { seats: last?.seats ?? T.seats } : T.w ? { w: T.w, d: T.d } : {}) }; };
+    function add(type, at = null) {
+        const it = blank(type);
+        const r = stage.getBoundingClientRect();
+        const near = at ?? toWorld(r.left + r.width / 2, r.top + (narrow() && $('.sheet.open') ? 160 : r.height / 2));
+        const spot = C.freeSpot(it, plan.items, C.venueOf(plan), { x: Math.round(near.x * 4) / 4, z: Math.round(near.z * 4) / 4 });
+        if (!spot) { toast(`${C.TYPES[type].name} için boş yer kalmadı.`); return; }
+        commit((p) => { p.items.push({ ...it, ...spot, label: it.label || C.nextLabel(p.items, type) }); });
+        select([it.id]);
+        const n = nodeOf(it.id)?.getBoundingClientRect();
+        if (n && (n.left < r.left || n.right > r.right || n.top < r.top || n.bottom > r.bottom)) fit();
+    }
+    $('#tiles').addEventListener('pointerdown', (e) => {
+        const type = e.target.closest('.tile')?.dataset.tile;
+        if (!type) return;
+        lift(e, {
+            begin: () => startGhost([], B.icon(type)),
+            move: (x, y) => moveGhost(x, y, 0),
+            end: (x, y) => { const inside = document.elementFromPoint(x, y)?.closest('#stage'); endGhost(); if (inside) add(type, toWorld(x, y)); },
+        });
+    });
+    $('#tiles').addEventListener('click', (e) => { const t = e.target.closest('.tile'); if (t) add(t.dataset.tile); });
+
+    /* ---------- Sağ panel ---------- */
+    const panelEl = $('#panel');
+    function renderPanel() {
+        const act = document.activeElement;
+        const keep = panelEl.contains(act) && act.id ? { id: act.id, a: act.selectionStart, b: act.selectionEnd } : null;
+        const top = $('.scroll', panelEl)?.scrollTop ?? 0;
+        const mode = panelEl.dataset.mode;
+        const it = theOne();
+        const next = it && C.isTable(it) ? `t${it.id}` : 'list';
+        panelEl.innerHTML = it && C.isTable(it) ? tablePanel(it) : listPanel();
+        panelEl.dataset.mode = next;
+        if (mode === next) $('.scroll', panelEl).scrollTop = top;
+        if (keep) { const n = document.getElementById(keep.id); if (n) { n.focus({ preventScroll: true }); try { n.setSelectionRange(keep.a, keep.b); } catch { /* sayı alanı */ } } }
+    }
+    const sub = (g) => [g.group, g.menu, g.note].filter(Boolean).join(' · ');
+    const avatar = (g) => `<span class="av a${g.side}">${esc(B.initials(g.name))}</span>`;
+    function listPanel() {
+        const s = C.stats(plan);
+        const head = `<div class="grab"><b>Davetliler</b><button class="x" data-do="close" aria-label="Kapat">${ic('x')}</button></div>`;
+        if (!plan.guests.length) return `${head}<div class="scroll"><div class="empty"><h2>Kimler geliyor?</h2><p class="mut">Listenizi Excel’den ya da WhatsApp’tan yapıştırın. Taraf, grup ve “+2” gibi ekleri kendisi anlar.</p><button class="btn hot full" data-do="paste">${ic('list')}Liste yapıştır</button><form class="full" id="qf" style="width:100%"><input id="quick" placeholder="ya da bir isim yazıp Enter" aria-label="Davetli ekle" autocomplete="off" enterkeyhint="done"></form></div></div>`;
+        const q = C.low(ui.q);
+        const open = s.guests - s.seated;
+        const list = plan.guests.filter((g) => (q ? C.low(`${g.name} ${g.group} ${g.tel}`).includes(q) : ui.tab === 'all' || (!g.t && g.rsvp !== 'no')));
+        const groups = new Map();
+        for (const g of list.sort((a, b) => C.collator.compare(a.name, b.name))) { const k = C.low(g.group); groups.set(k, [...(groups.get(k) ?? []), g]); }
+        const labels = new Map(plan.items.map((i) => [i.id, i.label]));
+        let left = 400;
+        const body = [...groups].sort(([a], [b]) => !a - !b || C.collator.compare(a, b)).map(([k, gs]) => {
+            if (left <= 0) return '';
+            const show = gs.slice(0, left);
+            left -= show.length;
+            const free = gs.filter((g) => !g.t && g.rsvp !== 'no').length;
+            return `${k || groups.size > 1 ? `<button class="gh" data-group="${esc(k)}" ${free ? '' : 'disabled style="opacity:1"'}><span>${k ? esc(gs[0].group) : 'Grupsuz'} · ${gs.length}</span>${free > 1 ? `<em>${k ? 'Grubu seç' : 'Hepsini seç'}</em>` : ''}</button>` : ''}${show.map((g) => `<div class="g ${arm.has(g.id) || found === g.id ? 'on' : ''} ${g.rsvp === 'no' ? 'no' : ''}"><button class="pick" data-pick="${g.id}" aria-pressed="${arm.has(g.id)}">${avatar(g)}<span class="nm2"><b>${esc(g.name)}</b><small>${esc([g.menu, g.rsvp === 'no' ? 'Gelmiyor' : '', g.note].filter(Boolean).join(' · ') || C.EVENTS[plan.event].sides[g.side])}</small></span>${g.t ? `<span class="chip">${esc(labels.get(g.t))}</span>` : ''}</button><button class="ib" data-edit="${g.id}" aria-label="${esc(g.name)} bilgilerini düzenle">${ic('edit')}</button></div>`).join('')}`;
+        }).join('');
+        return `${head}<div class="ph"><div class="row sp"><h2>${s.seated}<span class="mut" style="font-size:16px;font-weight:600"> / ${s.guests} kişi oturdu</span></h2><button class="lnk" data-do="guest-new">+ Davetli</button></div><div class="meter"><i style="width:${s.guests ? (s.seated / s.guests) * 100 : 0}%"></i></div><div class="row"><button class="btn" data-do="paste">${ic('list')}Liste yapıştır</button><button class="btn ${open ? 'hot' : ''}" data-do="auto" ${open ? '' : 'disabled'}>${ic('wand')}Otomatik oturt</button></div><div class="search"><svg><use href="#i-search"/></svg><input id="q" type="search" placeholder="İsim, grup ya da telefon ara" aria-label="Davetli ara" value="${esc(ui.q)}" autocomplete="off"></div>${q ? '' : `<div class="seg"><button data-tab="open" aria-pressed="${ui.tab === 'open'}">Oturmayan ${open}</button><button data-tab="all" aria-pressed="${ui.tab === 'all'}">Tümü ${plan.guests.length}</button></div>`}</div><div class="scroll" id="glist">${body || `<div class="empty"><p class="mut">${q ? 'Bu aramayla eşleşen davetli yok.' : 'Herkes yerini buldu.'}</p>${q ? '' : `<button class="btn hot" data-do="share">${ic('share')}Planı paylaş</button>`}</div>`}${left <= 0 ? '<p class="mut" style="padding:12px">İlk 400 kişi gösteriliyor. Aramayı daraltın.</p>' : ''}</div>`;
+    }
+    function tablePanel(it) {
+        const arr = C.seatMap(plan).get(it.id);
+        const used = arr.filter(Boolean).length;
+        const T = C.TYPES[it.type];
+        const menus = {};
+        for (const g of arr) if (g?.menu) menus[g.menu] = (menus[g.menu] ?? 0) + 1;
+        const m = Object.entries(menus).map(([k, v]) => `${v} ${k.toLocaleLowerCase('tr-TR')}`).join(', ');
+        return `<div class="ph" style="padding-bottom:4px"><div class="row sp"><button class="lnk row" data-do="deselect">${ic('back')}Davetliler</button><button class="lnk" data-do="clear-table" ${used ? '' : 'disabled'}>Masayı boşalt</button></div></div>
+<div class="scroll tp"><div class="row"><div class="fld" style="flex:1"><span>Masa adı</span><input id="tlabel" value="${esc(it.label)}" maxlength="30" autocomplete="off"></div><div class="fld"><span>Koltuk</span><div class="step"><button data-seats="-1" aria-label="Koltuk azalt" ${it.seats <= T.min ? 'disabled' : ''}>${ic('minus')}</button><b>${it.seats}</b><button data-seats="1" aria-label="Koltuk ekle" ${it.seats >= T.max ? 'disabled' : ''}>${ic('plus')}</button></div></div></div>
+<div class="fld"><span>Kim oturuyor? ${used} / ${it.seats}</span>${used < it.seats ? `<form id="tf" class="row"><input id="tadd" list="opts" placeholder="İsim yazıp Enter" aria-label="Bu masaya davetli ekle" autocomplete="off" enterkeyhint="done"><button class="btn hot" style="flex:none;padding:0 14px" aria-label="Ekle">${ic('plus')}</button></form><datalist id="opts">${plan.guests.filter((g) => !g.t && g.rsvp !== 'no').slice(0, 300).map((g) => `<option value="${esc(g.name)}">${esc(g.group)}</option>`).join('')}</datalist>` : ''}
+<div class="seats">${arr.map((g, i) => (g ? `<div class="g"><button class="pick" data-pick="${g.id}"><span class="no">${i + 1}</span>${avatar(g)}<span class="nm2"><b>${esc(g.name)}</b><small>${esc(sub(g) || C.EVENTS[plan.event].sides[g.side])}</small></span></button><button class="ib" data-edit="${g.id}" aria-label="${esc(g.name)} bilgilerini düzenle">${ic('edit')}</button><button class="ib" data-unseat="${g.id}" aria-label="${esc(g.name)} masadan kalksın">${ic('x')}</button></div>` : '')).join('')}</div>${m ? `<p class="mut">Özel menü: ${esc(m)}</p>` : ''}</div>
+<label class="fld"><span>Masa notu</span><textarea id="tnote" maxlength="400" placeholder="Servis, konum ya da özel istek">${esc(it.note ?? '')}</textarea></label>
+<div class="fld"><span>Renk</span><div class="cols">${B.COLORS.map((c, i) => `<button data-color="${i}" aria-pressed="${(it.color ?? 0) === i}" aria-label="${['Beyaz', 'Pembe', 'Mavi', 'Sarı', 'Yeşil', 'Mor'][i]}" style="background:${c || '#fff'}"></button>`).join('')}</div></div></div>`;
+    }
+    const pickGroup = (k) => plan.guests.filter((g) => C.low(g.group) === k && !g.t && g.rsvp !== 'no').map((g) => g.id);
+    panelEl.addEventListener('pointerdown', (e) => {
+        const p = e.target.closest('[data-pick]');
+        const gr = e.target.closest('[data-group]');
+        if (!p && !gr) return;
+        const ids = gr ? pickGroup(gr.dataset.group) : arm.has(p.dataset.pick) ? [...arm] : [p.dataset.pick];
+        if (!ids.length || guestOf(ids[0]).rsvp === 'no') return;
+        lift(e, { begin: () => startGhost(ids), move: (x, y) => moveGhost(x, y, 1), end: (x, y) => dropGuests(ids, x, y) });
+    });
+    panelEl.addEventListener('click', (e) => {
+        const b = e.target.closest('button');
+        if (!b) return;
+        const d = b.dataset;
+        if (d.pick) {
+            const g = guestOf(d.pick);
+            if (theOne()) { guestDialog(g); return; }
+            if (g.rsvp === 'no') { guestDialog(g); return; }
+            // Oturan davetli: yerini göster. Oturmayan: seç, sonra masaya dokun.
+            if (g.t && !arm.size) { sel.clear(); if (narrow()) sheet(null); locate(g); mark(); renderPanel(); return; }
+            found = null;
+            if (arm.has(g.id)) arm.delete(g.id); else arm.add(g.id);
+            mark();
+            renderPanel();
+            if (narrow() && arm.size === 1 && arm.has(g.id)) sheet(null);
+        } else if (d.group != null) {
+            const ids = pickGroup(d.group);
+            const all = ids.every((id) => arm.has(id));
+            for (const id of ids) if (all) arm.delete(id); else arm.add(id);
+            mark();
+            renderPanel();
+            if (narrow() && !all) sheet(null);
+        } else if (d.edit) guestDialog(guestOf(d.edit));
+        else if (d.unseat) unseat([d.unseat]);
+        else if (d.tab) { ui.tab = d.tab; renderPanel(); }
+        else if (d.seats) commit((p) => { const i = p.items.find((q) => q.id === theOne().id); const n = { ...i, seats: i.seats + +d.seats }; if (+d.seats > 0 && !C.fits(n, p.items, C.venueOf(p))) { const s = C.freeSpot(n, p.items, C.venueOf(p), i); if (!s) { toast('Masa büyüyünce buraya sığmıyor.'); return; } Object.assign(n, s); } Object.assign(i, n); });
+        else if (d.color != null) commit((p) => { const i = p.items.find((q) => q.id === theOne().id); if (+d.color) i.color = +d.color; else delete i.color; });
+    });
+    /** Davetlinin koltuğuna gider */
+    function locate(g) {
+        if (!g.t) return;
+        found = g.id;
+        flyTo(boxOf([itemOf(g.t)], 2.5), true, 0.9);
+    }
+    panelEl.addEventListener('input', (e) => { if (e.target.id === 'q') { ui.q = e.target.value; renderPanel(); } });
+    panelEl.addEventListener('change', (e) => {
+        const it = theOne();
+        if (!it) return;
+        if (e.target.id === 'tlabel') {
+            const v = e.target.value.trim().slice(0, 30);
+            if (!v || plan.items.some((i) => i.id !== it.id && C.isTable(i) && C.low(i.label) === C.low(v))) { if (v) toast(`“${v}” adında başka bir masa var.`); e.target.value = it.label; return; }
+            commit((p) => { p.items.find((q) => q.id === it.id).label = v; }, { panel: false });
+        } else if (e.target.id === 'tnote') commit((p) => { const i = p.items.find((q) => q.id === it.id); const v = e.target.value.trim(); if (v) i.note = v; else delete i.note; }, { panel: false });
+    });
+    panelEl.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const input = $('input', e.target);
+        const text = input.value;
+        if (!text.trim()) return;
+        input.value = '';
+        if (e.target.id === 'qf') { addGuests(C.parseList(text, plan.event)); $('#q')?.blur(); return; }
+        const it = theOne();
+        const hit = plan.guests.find((g) => !g.t && g.rsvp !== 'no' && C.low(g.name) === C.low(text));
+        if (hit) { seatThem([hit.id], it.id); return; }
+        const fresh = C.parseList(text, plan.event).map(C.guest);
+        if (!fresh.length) { toast('İsim en az iki harf olmalı.'); return; }
+        commit((p) => { p.guests.push(...fresh); const n = C.seat(p, fresh.map((g) => g.id), it.id); if (n < fresh.length) toast(`${fresh.length - n} kişi sığmadı, oturmayanlar listesine eklendi.`); });
+    });
+    function addGuests(list) {
+        const room = 2000 - plan.guests.length;
+        const fresh = list.slice(0, Math.max(0, room)).map(C.guest);
+        if (!fresh.length) { toast('Eklenecek isim bulunamadı.'); return 0; }
+        const tables = new Map(plan.items.filter(C.isTable).map((i) => [C.low(i.label), i.id]));
+        commit((p) => { p.guests.push(...fresh); list.forEach((g, i) => { const t = tables.get(C.low(g.table)); if (t && fresh[i]) C.seat(p, [fresh[i].id], t); }); });
+        return fresh.length;
+    }
+
+    /* ---------- Pencereler ---------- */
+    const opts = (list, cur) => list.map(([v, t, off]) => `<option value="${esc(v)}" ${v === cur ? 'selected' : ''} ${off ? 'disabled' : ''}>${esc(t)}</option>`).join('');
+    function guestDialog(g = null) {
+        const map = C.seatMap(plan);
+        const cur = g ?? { name: '', side: 2, group: '', tel: '', menu: '', rsvp: 'wait', note: '', t: theOne() && C.isTable(theOne()) ? theOne().id : '' };
+        const tables = plan.items.filter(C.isTable).sort((a, b) => C.collator.compare(a.label, b.label)).map((t) => { const f = map.get(t.id).filter((x) => !x).length; return [t.id, `${t.label} · ${f ? `${f} boş` : 'dolu'}`, !f && t.id !== cur.t]; });
+        const groups = [...new Set(plan.guests.map((x) => x.group).filter(Boolean))].sort(C.collator.compare);
+        openDlg(g ? 'Davetli bilgileri' : 'Davetli ekle', `<form id="gf" style="display:contents"><label class="fld">Ad soyad<input id="gname" value="${esc(cur.name)}" maxlength="80" required autocomplete="off"></label>
+<div class="fld"><span>Taraf</span><div class="seg" role="radiogroup" id="gside">${C.EVENTS[plan.event].sides.map((s, i) => `<button type="button" role="radio" aria-checked="${cur.side === i}" data-v="${i}">${esc(s)}</button>`).join('')}</div></div>
+<div class="two"><label class="fld">Grup<input id="ggroup" list="groups" value="${esc(cur.group)}" maxlength="40" placeholder="Aile, iş, okul" autocomplete="off"></label><label class="fld">Masa<select id="gtable">${opts([['', 'Henüz oturmadı'], ...tables], cur.t)}</select></label></div><datalist id="groups">${groups.map((x) => `<option value="${esc(x)}">`).join('')}</datalist>
+<div class="two"><label class="fld">Menü<select id="gmenu">${opts(C.MENUS.map((m) => [m, m]), cur.menu || C.MENUS[0])}</select></label><label class="fld">Katılım<select id="grsvp">${opts(Object.entries(C.RSVP), cur.rsvp)}</select></label></div>
+<label class="fld">Telefon<input id="gtel" type="tel" value="${esc(cur.tel)}" maxlength="30" autocomplete="off"></label><label class="fld">Not<input id="gnote" value="${esc(cur.note)}" maxlength="300" placeholder="Alerji, bebek sandalyesi, ulaşım" autocomplete="off"></label></form>`,
+        `${g ? '<button class="btn danger" id="gdel">Sil</button>' : ''}<button class="btn hot" form="gf">${g ? 'Kaydet' : 'Ekle'}</button>`);
+        $('#gside').onclick = (e) => { const b = e.target.closest('button'); if (b) for (const x of $$('#gside button')) x.setAttribute('aria-checked', x === b); };
+        if (!g) $('#gname').focus();
+        $('#gf').onsubmit = (e) => {
+            e.preventDefault();
+            const name = $('#gname').value.trim().replace(/\s+/g, ' ');
+            if (name.length < 2) { $('#gname').focus(); return; }
+            const menu = $('#gmenu').value;
+            const v = { name, side: +$('#gside [aria-checked=true]').dataset.v, group: $('#ggroup').value.trim(), tel: $('#gtel').value.trim(), menu: menu === C.MENUS[0] ? '' : menu, rsvp: $('#grsvp').value, note: $('#gnote').value.trim() };
+            const t = $('#gtable').value;
+            dlg.close();
+            commit((p) => {
+                let x = g && p.guests.find((q) => q.id === g.id);
+                if (!x) { x = C.guest(v); p.guests.push(x); }
+                Object.assign(x, v);
+                if (t && x.t !== t) C.seat(p, [x.id], t);
+                else if (!t) { x.t = ''; x.s = -1; }
+            });
+        };
+        if (g) $('#gdel').onclick = () => { dlg.close(); commit((p) => { p.guests = p.guests.filter((q) => q.id !== g.id); }); undoable(`${g.name} silindi.`); };
+    }
+    function pasteDialog() {
+        openDlg('Davetli listesini yapıştırın', `<p class="mut">Her satıra bir kişi. Grup, taraf, telefon ve menüyü virgülle ekleyebilirsiniz. Excel’den sütunları kopyalamak da olur.</p><textarea id="ptext" rows="8" aria-label="Davetli listesi" placeholder="Ayşe Yılmaz, Teyzemler, ${esc(C.EVENTS[plan.event].sides[0])}&#10;Mehmet Demir +2, İş arkadaşları&#10;Zeynep Kaya, 0555 000 00 00, Vegan"></textarea><label class="btn" style="cursor:pointer">CSV ya da metin dosyası seç<input type="file" id="pfile" accept=".csv,.txt,text/*" hidden></label><label class="chk"><input type="checkbox" id="pauto" checked>Ekledikten sonra masalara otomatik oturt</label>`, '<button class="btn hot" id="pgo" disabled>Listeyi ekle</button>');
+        const t = $('#ptext');
+        const read = () => C.parseList(t.value, plan.event);
+        t.oninput = () => { const n = read().length; $('#pgo').disabled = !n; $('#pgo').textContent = n ? `${n} kişiyi ekle` : 'Listeyi ekle'; };
+        t.focus();
+        $('#pfile').onchange = async (e) => { const f = e.target.files[0]; if (!f) return; if (f.size > 2e6) { toast('Dosya çok büyük (en fazla 2 MB).'); return; } t.value = await f.text(); t.oninput(); };
+        $('#pgo').onclick = () => {
+            const auto = $('#pauto').checked;
+            const n = addGuests(read());
+            dlg.close();
+            if (n && auto) autoSeat(); else if (n) undoable(`${n} davetli eklendi.`);
+        };
+    }
+    function autoSeat() {
+        if (!plan.guests.length) { pasteDialog(); return; }
+        const r = commit((p) => C.autoSeat(p));
+        if (r.open && !r.placed) toast(`Boş koltuk yok. ${r.open} kişi için masa ekleyin.`, ['Düzeni büyüt', setup]);
+        else if (r.open) toast(`${r.placed} kişi oturdu, ${r.open} kişiye yer kalmadı.`, ['Düzeni büyüt', setup]);
+        else if (!r.placed) toast('Herkes zaten oturuyor.');
+        else undoable(`${r.placed} kişi oturdu.${r.split ? ` ${r.split} grup birden fazla masaya bölündü.` : ' Gruplar bir arada.'}`);
+    }
+
+    /** Kurulum: üç bilgiyle canlı plan. Hem yeni plan hem düzen yenileme için. */
+    function setup() {
+        if (readOnly()) { toast(LOCKED); return; }
+        const base = plan;
+        const has = base.items?.find((i) => i.type === 'long' && C.isTable(i));
+        const st = { event: base.event, venue: { ...base.venue }, target: Math.max(20, base.target, C.stats(plan).guests), date: base.date, style: has ? 'long' : base.items?.some((i) => i.type === 'cocktail') ? 'cocktail' : 'round', seats: base.items?.find((i) => i.type === 'round')?.seats ?? 10 };
+        let layout = false; // yalnızca masaları etkileyen bir şey değişirse yeniden kurulur
+        const box = $('#setup');
+        const radio = (name, list, cur) => `<div class="chips" role="radiogroup" data-r="${name}">${list.map(([v, t]) => `<button role="radio" aria-checked="${String(v) === String(cur)}" data-v="${v}">${esc(t)}</button>`).join('')}</div>`;
+        box.innerHTML = `<div class="dh"><h2 id="sett">Davet ve düzen</h2><button class="x" data-do="setup-close" aria-label="Kapat">${ic('x')}</button></div><div class="db">
+<div class="fld"><span>Ne kutluyorsunuz?</span>${radio('event', Object.entries(C.EVENTS).map(([k, e]) => [k, e.name]), st.event)}</div>
+<div class="fld"><label for="sn">Kaç kişi bekliyorsunuz?</label><div class="big"><input type="range" id="sr" aria-label="Kişi sayısı" min="20" step="10"><input type="number" id="sn" min="2" inputmode="numeric"></div><p class="mut" id="smsg"></p></div>
+<div class="fld"><span>Masa düzeni</span>${radio('style', [['round', 'Yuvarlak'], ['long', 'Uzun'], ['cocktail', 'Kokteyl']], st.style)}</div>
+<div class="fld"><span>Yuvarlak masada kaç kişi?</span>${radio('seats', [[8, '8'], [10, '10'], [12, '12']], st.seats)}</div>
+<div class="fld" ${me.role === 'admin' ? '' : 'hidden'}><span>Mekan</span>${radio('venue', Object.entries(C.VENUES).map(([k, v]) => [k, v.name]), st.venue.id)}<div class="two" id="ssize"><label class="fld">En (m)<input type="number" id="sw" min="6" max="80" inputmode="decimal"></label><label class="fld">Boy (m)<input type="number" id="sd" min="6" max="80" inputmode="decimal"></label></div></div>
+<label class="fld">Tarih (isteğe bağlı)<input type="date" id="sdate" value="${esc(st.date)}"></label></div>
+<div class="df"><button class="btn hot" id="sgo">Uygula</button></div>`;
+        box.setAttribute('aria-labelledby', 'sett');
+        const opt = () => ({ style: st.style, seats: st.seats });
+        let done = false;
+        const draw = (refit) => {
+            const V = C.VENUES[st.venue.id];
+            $('#ssize').hidden = !!V.fixed;
+            const probe = { event: st.event, venue: st.venue };
+            const max = C.capacity(probe, opt());
+            $('#sr').max = Math.ceil(max / 10) * 10;
+            $('#sr').value = st.target;
+            if (document.activeElement !== $('#sn')) $('#sn').value = st.target;
+            const items = layout ? C.autoLayout({ ...probe, target: st.target }, opt()) : null;
+            preview = { ...plan, event: st.event, venue: st.venue, target: st.target, date: st.date, items: items ?? plan.items, guests: structuredClone(plan.guests) };
+            if (items) { preview.items = plan.items; C.replaceItems(preview, items); }
+            C.clean(preview);
+            const s = C.stats(preview);
+            $('#smsg').textContent = s.main < st.target && layout ? `Bu düzende en fazla ${s.main} kişi oturur. Masa başına kişi sayısını artırın ya da uzun masa deneyin.` : `${s.tables} masa, ${s.main} koltuk${max > s.main ? `. Bu mekan bu düzende ${max} kişiye kadar alır.` : '.'}`;
+            render({ panel: false });
+            if (refit) fit(true);
+        };
+        $$('[data-r]', box).forEach((r) => { r.onclick = (e) => {
+            const b = e.target.closest('button');
+            if (!b) return;
+            for (const x of $$('button', r)) x.setAttribute('aria-checked', x === b);
+            const v = b.dataset.v;
+            if (r.dataset.r === 'venue') { st.venue = C.VENUES[v].fixed ? { id: v } : { id: v, w: C.VENUES[v].w, d: C.VENUES[v].d }; $('#sw').value = st.venue.w ?? ''; $('#sd').value = st.venue.d ?? ''; }
+            else st[r.dataset.r] = r.dataset.r === 'seats' ? +v : v;
+            layout = true;
+            draw(true);
+        }; });
+        $('#sw').value = st.venue.w ?? '';
+        $('#sd').value = st.venue.d ?? '';
+        const size = () => { const w = +$('#sw').value; const d = +$('#sd').value; if (w >= 6 && d >= 6 && w <= 80 && d <= 80) { st.venue = { ...st.venue, w, d }; layout = true; draw(true); } };
+        $('#sw').oninput = size;
+        $('#sd').oninput = size;
+        const count = (e) => { const v = Math.round(+e.target.value); if (v >= 2 && v <= 2000) { st.target = v; layout = true; draw(false); } };
+        $('#sr').oninput = count;
+        $('#sn').oninput = count;
+        $('#sr').onchange = $('#sn').onchange = () => fit(true);
+        $('#sdate').onchange = (e) => { st.date = e.target.value; };
+        const finish = (make) => { done = true; preview = null; box.close(); make(); };
+        $('#sgo').onclick = () => finish(() => {
+            let lost = 0;
+            commit((p) => {
+                if (p.title === C.EVENTS[p.event].title) p.title = C.EVENTS[st.event].title;
+                Object.assign(p, { event: st.event, venue: st.venue, target: st.target, date: st.date });
+                if (layout) lost = C.replaceItems(p, C.autoLayout(p, opt()));
+            });
+            fit();
+            if (layout) undoable(lost ? `Düzen yenilendi. ${lost} kişi yeniden oturtulmalı.` : 'Düzen yenilendi, herkes aynı numaralı masada.');
+        });
+        box.onclose = () => { if (done) return; preview = null; render(); fit(); };
+        if (!box.open) box.showModal();
+        sheet(null);
+        $('.db', box).scrollTop = 0;
+        $('.x', box).focus({ preventScroll: true });
+        draw(false);
+        fit(false);
+    }
+    /* ---------- Dışa aktarma ---------- */
+    const fileName = (ext) => `${C.low(plan.title).replace(/ı/g, 'i').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'plan'}.${ext}`;
+    async function save(name, data, type) {
+        const blob = data instanceof Blob ? data : new Blob([data], { type });
+        if (PREVIEW) {
+            try {
+                const d = await window.claude.use('downloads');
+                if (!d) throw 0;
+                await d.save({ filename: name, data: blob });
+            } catch { toast('Dosya bu önizlemede indirilemedi.'); }
+            return;
+        }
+        const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: name });
+        document.body.append(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+    }
+    function png() {
+        const svg = B.standalone(plan);
+        const img = new Image();
+        img.onload = () => {
+            const c = Object.assign(document.createElement('canvas'), { width: img.width, height: img.height });
+            c.getContext('2d').drawImage(img, 0, 0);
+            c.toBlob((b) => (b ? save(fileName('png'), b) : toast('Görsel oluşturulamadı.')), 'image/png');
+        };
+        img.onerror = () => toast('Görsel oluşturulamadı.');
+        img.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+    }
+    function printHtml() {
+        const s = C.stats(plan);
+        const map = C.seatMap(plan);
+        const tables = plan.items.filter(C.isTable).sort((a, b) => (a.type === 'couple' ? -1 : b.type === 'couple' ? 1 : C.collator.compare(a.label, b.label)));
+        const label = new Map(plan.items.map((i) => [i.id, i.label]));
+        const menus = Object.entries(s.menus).map(([k, v]) => `${v} ${esc(k)}`).join(' · ');
+        return `<style>.pr{font:13px/1.4 Figtree,system-ui,sans-serif;color:#000}.pr h1{font-size:26px;margin:0}.pr h2{font-size:18px;margin:22px 0 8px;break-after:avoid}.pr svg{width:100%;height:auto;max-height:225mm;display:block;margin:10px auto}.pr .tt{columns:3;column-gap:20px}.pr section{break-inside:avoid;margin:0 0 14px;border-top:2px solid #000;padding-top:4px}.pr ol,.pr ul{margin:2px 0;padding-left:20px}.pr ul{list-style:none;padding:0}.pr ul li{display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid #ddd;padding:3px 0;break-inside:avoid}.pr i{color:#555}.pr .pb{break-before:page}</style><div class="pr"><h1>${esc(plan.title)}</h1><p>${esc([C.EVENTS[plan.event].name, C.venueOf(plan).name, plan.date ? day(plan.date) : '', `${s.tables} masa`, `${s.guests} davetli, ${s.seated} oturdu`].filter(Boolean).join(' · '))}</p>${B.standalone(plan, { width: 1600 })}${s.guests ? `<h2 class="pb">Kapı listesi (alfabetik)</h2><ul class="tt">${plan.guests.filter((g) => g.rsvp !== 'no').sort((a, b) => C.collator.compare(a.name, b.name)).map((g) => `<li><span>${esc(g.name)}</span><b>${esc(label.get(g.t) ?? '—')}</b></li>`).join('')}</ul><h2 class="pb">Masa listesi</h2><p>Mutfak: ${menus}</p><div class="tt">${tables.map((t) => { const a = map.get(t.id); const n = a.filter(Boolean).length; return n || t.note ? `<section><b>${esc(t.label)}</b> ${n}/${a.length}${t.note ? `<br><i>${esc(t.note)}</i>` : ''}<ol>${a.filter(Boolean).map((g) => `<li>${esc(g.name)}${g.menu || g.note ? ` <i>(${esc([g.menu, g.note].filter(Boolean).join(', '))})</i>` : ''}</li>`).join('')}</ol></section>` : ''; }).join('')}</div>` : ''}</div>`;
+    }
+    function shareDialog() {
+        const act = (id, i, t, d) => `<button class="act" data-x="${id}">${ic(i)}<span><b>${t}</b><small>${d}</small></span></button>`;
+        openDlg('Paylaş ve indir', `${act('png', 'table', 'Plan görseli (PNG)', 'WhatsApp’tan göndermek için')}${act('print', 'list', PREVIEW ? 'Yazdırılabilir sayfa' : 'Yazdır ya da PDF', 'Plan, kapı listesi ve mutfak için masa listesi')}${act('csv', 'people', 'Davetli listesi (Excel)', 'Masa, koltuk, menü ve iletişim bilgileriyle')}${act('json', 'folder', 'Yedek dosyası', 'Planın bugünkü hâlini bilgisayarınızda saklayın')}${readOnly() ? '' : `<label class="act" style="cursor:pointer">${ic('undo')}<span><b>Yedekten geri yükle</b><small>Masalar ve davetliler yedekteki hâline döner</small></span><input type="file" id="bfile" accept=".json,application/json" hidden></label>`}`);
+        if ($('#bfile')) $('#bfile').onchange = async (e) => {
+            let p = null;
+            try { p = C.sanitize(JSON.parse(await e.target.files[0].text())); } catch { /* okunamadı */ }
+            if (!p) { toast('Bu dosya bir plan yedeği değil.'); return; }
+            dlg.close();
+            commit((q) => Object.assign(q, p, { id: q.id, venue: me.role === 'admin' ? p.venue : q.venue }));
+            fit();
+            undoable('Yedek geri yüklendi.');
+        };
+        $('.db', dlg).onclick = async (e) => {
+            const x = e.target.closest('[data-x]')?.dataset.x;
+            if (x === 'png') png();
+            else if (x === 'csv') save(fileName('csv'), C.toCsv(plan), 'text/csv;charset=utf-8');
+            else if (x === 'json') save(fileName('json'), JSON.stringify(plan), 'application/json');
+            else if (x === 'print') {
+                if (PREVIEW) { save(fileName('html'), `<!DOCTYPE html><html lang="tr"><meta charset="utf-8"><title>${esc(plan.title)}</title><body>${printHtml()}</body></html>`, 'text/html'); return; }
+                dlg.close();
+                $('#print').innerHTML = printHtml();
+                setTimeout(() => window.print(), 60);
+            }
+        };
+    }
+
+    /* ---------- Seçili öğe işlemleri ---------- */
+    function rotate(deg = null) {
+        const V = C.venueOf(plan);
+        const step = deg ?? ([...sel].map(itemOf).every((i) => C.shape(i).r) ? 15 : 45);
+        const rest = new Set(sel);
+        for (let a = step; a < 360; a += step) {
+            const next = [...sel].map((id) => ({ ...itemOf(id), r: (itemOf(id).r + a) % 360 }));
+            if (next.every((n) => C.fits(n, plan.items, V, rest))) { commit((p) => { for (const n of next) p.items.find((i) => i.id === n.id).r = n.r; }); return; }
+        }
+        toast('Döndürmek için yeterli yer yok.');
+    }
+    function copy() {
+        const V = C.venueOf(plan);
+        const made = [];
+        commit((p) => {
+            for (const id of sel) {
+                const o = p.items.find((i) => i.id === id);
+                const n = { ...o, id: C.uid() };
+                const s = C.freeSpot(n, p.items, V, { x: o.x + C.foot(o).ex * 2 + 0.5, z: o.z });
+                if (!s) continue;
+                Object.assign(n, s, C.isTable(o) ? { label: o.type === 'couple' ? `${o.label} 2`.slice(0, 30) : C.nextLabel(p.items, o.type) } : {});
+                p.items.push(n);
+                made.push(n.id);
+            }
+        });
+        if (made.length) select(made); else toast('Kopya için boş yer kalmadı.');
+    }
+    function del() {
+        const ids = new Set(sel);
+        const n = plan.guests.filter((g) => ids.has(g.t)).length;
+        const name = theOne()?.label ?? `${ids.size} öğe`;
+        commit((p) => { p.items = p.items.filter((i) => !ids.has(i.id)); });
+        undoable(`${name} silindi.${n ? ` ${n} kişi oturmayanlar listesine döndü.` : ''}`);
+    }
+    function nudge(dx, dz) {
+        const V = C.venueOf(plan);
+        if ([...sel].every((id) => C.fits({ ...itemOf(id), x: itemOf(id).x + dx, z: itemOf(id).z + dz }, plan.items, V, sel))) commit((p) => { for (const i of p.items) if (sel.has(i.id)) { i.x = C.r2(i.x + dx); i.z = C.r2(i.z + dz); } });
+    }
+    function resizeDialog() {
+        const it = theOne();
+        const T = C.TYPES[it.type];
+        openDlg(esc(it.label), `<div class="two"><label class="fld">En (m)<input type="number" id="iw" min="${T.min}" max="${T.max}" step="0.5" value="${it.w ?? T.w}" inputmode="decimal"></label><label class="fld">Derinlik (m)<input type="number" id="id" min="0.5" max="${T.max}" step="0.5" value="${it.d ?? T.d}" inputmode="decimal"></label></div><label class="fld">Ad<input id="il" value="${esc(it.label)}" maxlength="30"></label>`, '<button class="btn hot" id="iok">Uygula</button>');
+        $('#iok').onclick = () => {
+            const w = Math.max(T.min, Math.min(T.max, +$('#iw').value || T.w));
+            const d = Math.max(0.5, Math.min(T.max, +$('#id').value || T.d));
+            const n = { ...it, w, d, label: $('#il').value.trim() || T.name };
+            const s = C.freeSpot(n, plan.items, C.venueOf(plan), it);
+            if (!s) { toast('Bu boyut plana sığmıyor.'); return; }
+            dlg.close();
+            commit((p) => { Object.assign(p.items.find((i) => i.id === it.id), n, s); });
+        };
+    }
+
+    const actions = {
+        undo, redo, setup, share: shareDialog, auto: autoSeat, paste: pasteDialog, 'guest-new': () => guestDialog(),
+        save: async () => { if (!readOnly() && await flush()) toast('Plan kaydedildi. Her değişiklik kendiliğinden kaydedilir.'); },
+        home: () => Account.home(), account: () => Account.menu(),
+        zin: () => { const r = stage.getBoundingClientRect(); zoomAt(r.width / 2, r.height / 2, 1.4); }, zout: () => { const r = stage.getBoundingClientRect(); zoomAt(r.width / 2, r.height / 2, 1 / 1.4); },
+        fit: () => { fit(true, wholeNext); wholeNext = !wholeNext; },
+        close: () => sheet(null), 'open-tray': () => sheet($('#tray').classList.contains('open') ? null : 'tray'), 'open-panel': () => { const o = panelEl.classList.contains('open'); if (!o) select([]); sheet(o ? null : 'panel'); },
+        'dlg-close': () => dlg.close(), 'setup-close': () => $('#setup').close(), disarm: () => { arm.clear(); found = null; mark(); renderPanel(); }, deselect: () => select([]),
+        'seat-here': () => { if (narrow()) sheet('panel'); $('#tadd')?.focus(); if (!$('#tadd')) toast('Bu masa dolu. Koltuk ekleyebilirsiniz.'); },
+        'clear-table': () => unseat(C.seatMap(plan).get(theOne().id).filter(Boolean).map((g) => g.id)),
+        'move-found': () => { const id = found; found = null; arm.clear(); arm.add(id); fit(); mark(); renderPanel(); },
+        rotate: () => rotate(), copy, del, resize: resizeDialog,
+    };
+    document.addEventListener('click', (e) => { const b = e.target.closest('[data-do]'); if (b && !b.disabled) actions[b.dataset.do]?.(); });
+    $('#title').addEventListener('change', (e) => { const v = e.target.value.trim(); if (v) commit((p) => { p.title = v; }, { panel: false }); else e.target.value = plan.title; });
+    $('#title').addEventListener('keydown', (e) => { if (e.key === 'Enter') e.target.blur(); });
+
+    document.addEventListener('keydown', (e) => {
+        if (!acct || document.querySelector('dialog[open]')) return;
+        const k = e.key.toLowerCase();
+        const mod = e.ctrlKey || e.metaKey;
+        if (mod && k === 's') { e.preventDefault(); actions.save(); return; }
+        if (e.target.matches('input,textarea,select')) { if (e.key === 'Escape') e.target.blur(); return; }
+        if (mod && k === 'z') { e.preventDefault(); if (e.shiftKey) redo(); else undo(); }
+        else if (mod && k === 'y') { e.preventDefault(); redo(); }
+        else if (mod && k === 'a') { e.preventDefault(); select(plan.items.map((i) => i.id)); }
+        else if (mod && k === 'd' && sel.size) { e.preventDefault(); copy(); }
+        else if (mod) return;
+        else if (e.key === 'Escape') { if (drag?.on) cancelDrag(); else if (arm.size || found) actions.disarm(); else select([]); }
+        else if ((e.key === 'Enter' || e.key === ' ') && e.target.closest?.('.it')) { e.preventDefault(); tap({ id: e.target.closest('.it').dataset.id, shift: e.shiftKey }); }
+        else if ((e.key === 'Delete' || e.key === 'Backspace') && sel.size) { e.preventDefault(); del(); }
+        else if (k === 'r' && sel.size) rotate();
+        else if (k === '+' || k === '=') actions.zin();
+        else if (k === '-') actions.zout();
+        else if (k === '0') fit();
+        else if (e.key.startsWith('Arrow') && e.target.closest?.('#stage, body') && !e.target.closest('.sheet')) {
+            e.preventDefault();
+            const d = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key];
+            if (sel.size) nudge(d[0] * 0.25, d[1] * 0.25);
+            else { cam.x -= d[0] * 60; cam.y -= d[1] * 60; place(); }
+        }
+    });
+
+    /* Hesap ekranlarının (account.js) kullandığı parçalar */
+    window.App = {
+        show(r, user) { me = user; document.body.classList.add('in-app'); document.body.dataset.role = user.role; show(r); },
+        hide() { acct = null; plan = null; world.innerHTML = ''; panelEl.innerHTML = ''; document.body.classList.remove('in-app'); if (dlg.open) dlg.close(); },
+        flush, openDlg, ask, toast, dlg, ic, day,
+        get busy() { return dirty || !!saving; },
+        get who() { return me; },
+    };
+})();
+</script>
+<script>
+/** Giriş ekranı, yöneticinin müşteri listesi ve hesap işlemleri. */
+(function () {
+    'use strict';
+    const C = Core;
+    const { openDlg, ask, toast, dlg, ic, day } = App;
+    const { esc } = Board;
+    const $ = (s, r = document) => r.querySelector(s);
+    const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+    const gate = $('#gate');
+    const brand = `<div class="brand">${$('.mark').outerHTML}RuyaWedding</div>`;
+    let me = null;
+    let users = [];
+    let query = '';
+
+    /** Formu gönderir; hata olursa formun içinde gösterir. */
+    function bind(form, send) {
+        const err = document.createElement('p');
+        err.className = 'err';
+        err.setAttribute('role', 'alert');
+        err.hidden = true;
+        form.append(err);
+        form.onsubmit = async (e) => {
+            e.preventDefault();
+            const btn = form.querySelector('button:not([type=button])') ?? $(`button[form="${form.id}"]`);
+            if (btn.disabled) return;
+            btn.disabled = true;
+            err.hidden = true;
+            try { await send(); } catch (x) {
+                if (x.status == null) console.error(x);
+                err.textContent = x.message;
+                err.hidden = false;
+                if (x.status === 419) Api.call('me').catch(() => {}); // yeni güvenlik anahtarı alınır, ikinci deneme geçer
+            } finally { btn.disabled = false; }
+        };
+    }
+    const pw = (id, label, auto) => `<div class="fld"><label for="${id}">${label}</label><div class="pw"><input type="password" id="${id}" autocomplete="${auto}" required maxlength="72"><button type="button" data-eye="${id}">Göster</button></div></div>`;
+    document.addEventListener('click', (e) => {
+        const b = e.target.closest('[data-eye]');
+        if (!b) return;
+        const i = document.getElementById(b.dataset.eye);
+        i.type = i.type === 'password' ? 'text' : 'password';
+        b.textContent = i.type === 'password' ? 'Göster' : 'Gizle';
+    });
+    const uname = (id, v = '') => `<label class="fld">Kullanıcı adı<input id="${id}" value="${esc(v)}" autocomplete="username" autocapitalize="none" spellcheck="false" required maxlength="40"></label>`;
+
+    /* ---------- Giriş ---------- */
+    function picture() {
+        const p = C.newPlan({ target: 220 });
+        p.guests = Array.from({ length: 150 }, (_, i) => C.guest({ name: `A${i} B`, side: Math.floor(i / 5) % 3, group: `${Math.floor(i / 5)}` }));
+        C.autoSeat(p);
+        return Board.standalone(p, { zoom: 'z0', bg: '#b6d18f' }).replace('<svg ', '<svg aria-hidden="true" preserveAspectRatio="xMidYMid slice" ').replace(/ (tabindex|role|aria-label|data-id|data-g)="[^"]*"/g, '').replace(/<text.*?<\/text>/g, '');
+    }
+    function login() {
+        me = null;
+        App.hide();
+        gate.innerHTML = `<div class="login"><div class="pic">${picture()}</div><div class="card">${brand}<div><h2>Giriş yapın</h2><p class="mut">Masa ve oturma planınız sizi bekliyor.</p></div><form class="fs" id="lf">${uname('lu')}${pw('lp', 'Şifre', 'current-password')}<button class="btn hot full">Giriş yap</button></form><p class="mut">${Api.demo ?? 'Bilgilerinizi bilmiyorsanız organizasyon yetkilinize sorun.'}</p></div></div>`;
+        bind($('#lf'), async () => { await enter(await Api.call('login', { username: $('#lu').value, password: $('#lp').value })); });
+        $('#lu').focus();
+    }
+    function install() {
+        App.hide();
+        gate.innerHTML = `<div class="login"><div class="pic">${picture()}</div><div class="card">${brand}<div><h2>Yönetici hesabı</h2><p class="mut">Kurulum kodu sunucunuzdaki <b>api/data/kurulum-kodu.php</b> dosyasında yazar. Dosyayı hosting panelinizden açın.</p></div><form class="fs" id="inf"><label class="fld">Kurulum kodu<input id="ic" required autocomplete="off" autocapitalize="characters"></label><label class="fld">Adınız<input id="in" required maxlength="120" autocomplete="name"></label>${uname('iu')}${pw('ip', 'Şifre (en az 8 karakter)', 'new-password')}<button class="btn hot full">Hesabı oluştur</button></form></div></div>`;
+        bind($('#inf'), async () => { await enter(await Api.call('setup', { code: $('#ic').value.trim(), name: $('#in').value, username: $('#iu').value, password: $('#ip').value })); });
+        $('#ic').focus();
+    }
+    async function enter(r) {
+        me = r.user;
+        if (me.role === 'admin') await home();
+        else App.show(await Api.call('plan.get'), me);
+    }
+    /** Oturum düştüğünde plan ekranda kalır; aynı kişi girince kayıt devam eder. */
+    let again = false;
+    function expired(then) {
+        if (again) return;
+        again = true;
+        const who = me;
+        openDlg('Oturumunuz sona erdi', `<p class="mut">Değişiklikleriniz ekranda duruyor. Kaydetmek için yeniden giriş yapın.</p><form class="fs" id="rf">${uname('ru', who.username)}${pw('rp', 'Şifre', 'current-password')}<button class="btn hot full">Giriş yap ve kaydet</button></form>`);
+        dlg.onclose = () => { again = false; };
+        Api.call('me').catch(() => {});
+        bind($('#rf'), async () => {
+            const r = await Api.call('login', { username: $('#ru').value, password: $('#rp').value });
+            dlg.close();
+            if (r.user.id === who.id) { me = r.user; then(); } else enter(r);
+        });
+    }
+
+    /* ---------- Yönetici: müşteriler ---------- */
+    async function leave() {
+        return !App.busy || await App.flush() || ask('Kaydedilmemiş değişiklik var', 'Son değişiklikler sunucuya gönderilemedi. Yine de çıkarsanız kaybolur.', 'Yine de çık');
+    }
+    async function home() {
+        if (!await leave()) return;
+        App.hide();
+        gate.innerHTML = `<header class="ahead">${brand}<button class="tb" data-do="account" aria-label="Hesabım" title="Hesabım">${ic('user')}</button></header><div class="awrap"><div class="atop"><h1>Müşteriler</h1><div class="search"><svg><use href="#i-search"/></svg><input id="cq" type="search" placeholder="İsim ya da kullanıcı adı ara" aria-label="Müşteri ara" value="${esc(query)}"></div><button class="btn hot" id="cnew">${ic('addp')}Müşteri ekle</button></div><div class="cl" id="cl"><p class="mut">Yükleniyor</p></div></div>`;
+        $('#cq').oninput = (e) => { query = e.target.value; list(); };
+        $('#cnew').onclick = () => customer();
+        try { users = (await Api.call('users')).users; list(); } catch (x) {
+            if (x.status === 401) { login(); return; }
+            $('#cl').innerHTML = `<p class="err">${esc(x.message)}</p>`;
+        }
+    }
+    const today = () => { const d = new Date(); return new Date(d - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10); };
+    const ago = (t) => { if (!t) return 'Henüz girmedi'; const n = Math.round((new Date(today()) - new Date(new Date(t * 1000 - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 10))) / 864e5); return n <= 0 ? 'Bugün girdi' : n === 1 ? 'Dün girdi' : `${n} gün önce girdi`; };
+    function list() {
+        const q = C.low(query);
+        // Yaklaşan davetler önce, sonra tarihsizler, en sonda geçmişler
+        const rank = (u) => { const d = u.summary.date || ''; return !d ? `1${String(1e9 - u.id)}` : d >= today() ? `0${d}` : `2${d}`; };
+        const shown = users.filter((u) => C.low(`${u.name} ${u.username} ${u.phone}`).includes(q)).sort((a, b) => (rank(a) < rank(b) ? -1 : 1));
+        $('#cl').innerHTML = shown.map((u) => {
+            const s = u.summary;
+            return `<article class="cu ${u.active ? '' : 'off'}"><div><b>${esc(u.name)}${u.locked ? '<span class="tag">Kilitli</span>' : ''}${u.active ? '' : '<span class="tag">Kapalı</span>'}</b><small>${esc(u.username)} · ${ago(u.login_at)}</small></div><div><small>${esc(C.EVENTS[s.event]?.name ?? 'Davet')}</small>${s.date ? esc(day(s.date)) : 'Tarih yok'}</div><div><small>${s.guests ? `${+s.seated} / ${+s.guests} kişi oturdu` : `${+s.target || 0} kişilik, liste boş`}</small><div class="meter"><i style="width:${s.guests ? (s.seated / s.guests) * 100 : 0}%"></i></div></div><div class="row"><button class="btn" data-edit="${u.id}">Hesap</button><button class="btn hot" data-open="${u.id}">Planı aç</button></div></article>`;
+        }).join('') || `<div class="empty"><h2>${users.length ? 'Eşleşen müşteri yok' : 'İlk müşterinizi ekleyin'}</h2><p class="mut">${users.length ? 'Aramayı değiştirin.' : 'Her müşteri kendi kullanıcı adıyla girer ve yalnızca kendi planını görür.'}</p></div>`;
+    }
+    gate.addEventListener('click', async (e) => {
+        const b = e.target.closest('[data-edit],[data-open]');
+        if (!b) return;
+        if (b.dataset.edit) { customer(users.find((u) => u.id === +b.dataset.edit)); return; }
+        b.disabled = true;
+        try { App.show(await Api.call('plan.get', { id: +b.dataset.open }), me); } catch (x) { b.disabled = false; if (x.status === 401) login(); else toast(x.message); }
+    });
+    const slug = (s) => C.low(s).replace(/ı/g, 'i').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '.').replace(/^\.+|\.+$/g, '').slice(0, 30);
+    function freshPassword() {
+        const abc = 'abcdefghjkmnpqrstuvwxyz23456789';
+        const n = crypto.getRandomValues(new Uint32Array(12));
+        return Array.from(n, (v, i) => (i && i % 4 === 0 ? '-' : '') + abc[v % abc.length]).join('');
+    }
+    function customer(u = null) {
+        const ev = Object.entries(C.EVENTS).map(([k, v]) => `<option value="${k}">${esc(v.name)}</option>`).join('');
+        const ve = Object.entries(C.VENUES).map(([k, v]) => `<option value="${k}">${esc(v.name)}</option>`).join('');
+        openDlg(u ? 'Müşteri hesabı' : 'Müşteri ekle', `<form id="cf" style="display:contents"><label class="fld">Müşteri adı<input id="cn" value="${esc(u?.name ?? '')}" required maxlength="120" placeholder="Elif & Kerem" autocomplete="off"></label>
+<div class="two st"><label class="fld">Kullanıcı adı<input id="cu" value="${esc(u?.username ?? '')}" required maxlength="40" autocomplete="off" autocapitalize="none" spellcheck="false"></label><label class="fld">Telefon<input id="cp" type="tel" value="${esc(u?.phone ?? '')}" maxlength="40" autocomplete="off"></label></div>
+${u ? '<label class="chk"><input type="checkbox" id="creset">Yeni şifre ver</label>' : `<div class="two"><label class="fld">Etkinlik<select id="ce">${ev}</select></label><label class="fld">Kişi sayısı<input id="ct" type="number" min="2" max="2000" value="160" required inputmode="numeric"></label></div><div class="two"><label class="fld">Tarih<input id="cd" type="date"></label><label class="fld">Mekan<select id="cv">${ve}</select></label></div><div class="two" id="csize" hidden><label class="fld">En (m)<input id="cw" type="number" min="6" max="80" step="0.5"></label><label class="fld">Boy (m)<input id="cl2" type="number" min="6" max="80" step="0.5"></label></div>`}
+<label class="fld">Not (yalnızca siz görürsünüz)<textarea id="cnote" maxlength="1000">${esc(u?.note ?? '')}</textarea></label>
+<div><label class="chk"><input type="checkbox" id="cedit" ${u?.locked ? '' : 'checked'}>Müşteri planı değiştirebilsin</label><label class="chk"><input type="checkbox" id="cact" ${u && !u.active ? '' : 'checked'}>Müşteri giriş yapabilsin</label></div></form>`,
+        `${u ? '<button class="btn danger" id="cdel">Sil</button>' : ''}<button class="btn hot" form="cf">${u ? 'Kaydet' : 'Hesabı oluştur'}</button>`);
+        if (!u) {
+            let typed = false;
+            $('#cu').oninput = () => { typed = true; };
+            $('#cn').oninput = (e) => { if (!typed) $('#cu').value = slug(e.target.value); };
+            $('#cv').onchange = (e) => { const v = C.VENUES[e.target.value]; $('#csize').hidden = !!v.fixed; $('#cw').value = v.w; $('#cl2').value = v.d; };
+            $('#cn').focus();
+        }
+        bind($('#cf'), async () => {
+            const body = { id: u?.id, name: $('#cn').value.trim(), username: $('#cu').value.trim().toLowerCase(), phone: $('#cp').value, note: $('#cnote').value, locked: !$('#cedit').checked, active: $('#cact').checked };
+            const pass = !u || $('#creset').checked ? freshPassword() : '';
+            if (pass) body.password = pass;
+            if (!u) {
+                const v = $('#cv').value;
+                body.plan = C.newPlan({ title: body.name, event: $('#ce').value, date: $('#cd').value, target: +$('#ct').value, venue: C.VENUES[v].fixed ? { id: v } : { id: v, w: +$('#cw').value, d: +$('#cl2').value } });
+            }
+            const r = await Api.call('user.save', body);
+            users = [r.user, ...users.filter((x) => x.id !== r.user.id)];
+            list();
+            dlg.close();
+            if (pass) credentials(r.user, pass); else toast('Hesap kaydedildi.');
+        });
+        if (u) $('#cdel').onclick = async () => {
+            if (!await ask('Müşteri silinsin mi?', `${u.name} hesabı, planı ve ${u.summary.guests || 0} davetlisi kalıcı olarak silinecek. Geri alınamaz.`, 'Kalıcı olarak sil')) return;
+            try { await Api.call('user.delete', { id: u.id }); users = users.filter((x) => x.id !== u.id); list(); toast(`${u.name} silindi.`); } catch (x) { toast(x.message); }
+        };
+    }
+    function credentials(u, pass) {
+        const text = `${u.name}, oturma planınız hazır.\n\nAdres: ${location.href.split('#')[0]}\nKullanıcı adı: ${u.username}\nŞifre: ${pass}`;
+        openDlg('Giriş bilgileri', `<p class="mut">Müşterinize gönderin. Şifre güvenlik için saklanmaz, bu pencereyi kapatınca bir daha görünmez.</p><pre class="cred">${esc(text)}</pre>`, '<button class="btn hot" id="ccopy">Bilgileri kopyala</button>');
+        $('#ccopy').onclick = async (e) => {
+            try { await navigator.clipboard.writeText(text); e.target.textContent = 'Kopyalandı'; } catch { getSelection().selectAllChildren($('.cred')); e.target.textContent = 'Seçildi, Ctrl+C ile kopyalayın'; }
+        };
+    }
+
+    /* ---------- Hesabım ---------- */
+    function menu() {
+        openDlg(esc(me.name), `<p class="mut">Kullanıcı adı: ${esc(me.username)}</p><form class="fs" id="pf"><h3>Şifre değiştir</h3>${pw('po', 'Şu anki şifre', 'current-password')}${pw('pn', 'Yeni şifre (en az 8 karakter)', 'new-password')}<button class="btn">Şifreyi değiştir</button></form>`, '<button class="btn danger" id="out">Çıkış yap</button>');
+        bind($('#pf'), async () => { await Api.call('password', { old: $('#po').value, password: $('#pn').value }); dlg.close(); toast('Şifreniz değişti. Diğer cihazlardaki oturumlar kapandı.'); });
+        $('#out').onclick = async () => {
+            dlg.close();
+            if (!await leave()) return;
+            try { await Api.call('logout'); } catch (x) { toast(x.message); return; }
+            login();
+        };
+    }
+
+    window.Account = { home, menu, expired };
+
+    (async () => {
+        if (location.protocol === 'http:' && !/^(localhost|127\.|\[?::1|.*\.(localhost|test)$)/.test(location.hostname)) { location.protocol = 'https:'; return; }
+        try {
+            const r = await Api.call('me');
+            if (r.user) await enter(r); else if (r.setup) install(); else login();
+        } catch (x) {
+            gate.innerHTML = `<div class="login"><div class="pic">${picture()}</div><div class="card">${brand}<h2>Şu anda açılamıyor</h2><p>${esc(x.message)}</p><button class="btn hot" onclick="location.reload()">Yeniden dene</button></div></div>`;
+        }
+    })();
+})();
+</script>
+</body>
+</html>
